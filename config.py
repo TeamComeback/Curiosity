@@ -96,6 +96,10 @@ AGENTS = {
                "style": "Control group. Picks random stocks with random size and holding period under the "
                         "same rules. Not racing; if a firm can't beat it, the firm has no edge."},
 }
+# Snapback Partners: skip an entry whose stop is farther away than LOSS_CAP_MULT times the firm's own average winning
+# trade (percent), once it has MIN_WINS closed winners to measure from (owner-approved in HQ, Nov 29 2026).
+# Skips, never widens or tightens the stop. Set LOSS_CAP_MULT to None to turn it off.
+MEANREV_LOSS_CAP = {"mult": 1.5, "min_wins": 8}
 # Index ETFs plus cheaper, liquid ETFs with $1 strikes so one spread doesn't tie up the whole account
 VOL_UNDERLYINGS = ["SPY", "QQQ", "IWM", "XLF", "XLE", "EEM", "GDX", "SLV", "TLT"]
 # Black Swan's toolkit and the Crash Radar's inputs
