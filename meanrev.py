@@ -3,7 +3,7 @@ from datetime import date
 
 import pandas as pd
 
-import store
+import config, store
 from indicators import enrich, rsi, sma
 from common import manage_long_option, split_today
 
@@ -13,9 +13,26 @@ def _live(hist, price):
     return float(rsi(closes, 2).iloc[-1]), float(sma(closes, 5).iloc[-1])
 
 
+def avg_win_pct(ledger):
+    """Average return (percent) of Snapback's fully closed winning trades, and how many there are."""
+    wins = [t["return_pct"] for t in ledger if t.get("type") == "trade_closed" and t.get("agent") == "meanrev"
+            and not t.get("partial") and (t.get("pnl") or 0) > 0 and t.get("return_pct") is not None]
+    return (sum(wins) / len(wins) if wins else None), len(wins)
+
+
+def stop_cap_pct(ledger, rule=None):
+    """Widest stop distance (percent of price) an entry may have: mult times the firm's average win. None = no cap yet."""
+    rule = rule or config.MEANREV_LOSS_CAP
+    if not rule or not rule.get("mult"):
+        return None
+    avg, n = avg_win_pct(ledger)
+    return rule["mult"] * avg if avg and n >= rule.get("min_wins", 8) else None
+
+
 def entries(ctx):
     p = ctx["params"]["meanrev"]
     out = []
+    cap = stop_cap_pct(store.load("ledger.json", []))
     for sym in ctx["candidates"]:
         df, price = ctx["bars"].get(sym), ctx["prices"].get(sym)
         if df is None or price is None:
@@ -28,6 +45,8 @@ def entries(ctx):
         if not (price > last["sma200"] and r2 < p["rsi_entry"]):
             continue
         atr = float(last["atr20"])
+        if cap is not None and p["stop_atr"] * atr / price * 100 > cap:
+            continue          # reward-to-risk below the cap: skip the entry, don't move the stop
         out.append({"agent": "meanrev", "symbol": sym, "direction": "long", "price": price,
                     "stop": round(price - p["stop_atr"] * atr, 2), "atr": round(atr, 3),
                     "target_hint": round(s5, 2),

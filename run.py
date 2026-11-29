@@ -125,6 +125,15 @@ def _available_qty(err):
     return float(m.group(1)) if m and "40310000" in str(err) else None
 
 
+def fill_within_limit(fill, limit):
+    """A limit order never fills above its limit. A reported fill above it is bad data (Black Swan's ALNY spread
+    was approved for $54, reported filled at 4.15 on a ~0.3 limit, and booked $850: its cash went to -$411).
+    Returns (price to book, the bad reported price or None)."""
+    if fill > limit + 0.005:
+        return limit, fill
+    return fill, None
+
+
 def open_trade(b, state, aid, cand, order, ctx):
     agent = state["agents"][aid]
     inst = order["instrument"]
@@ -205,7 +214,11 @@ def open_trade(b, state, aid, cand, order, ctx):
             return store.journal({"type": "unfilled", "agent": aid, "symbol": cand["symbol"],
                                   "note": f"debit {limit} not filled"})
         n = int(float(o["filled_qty"]))
-        fill = abs(float(o.get("filled_avg_price") or limit))
+        fill, clamped = fill_within_limit(abs(float(o.get("filled_avg_price") or limit)), limit)
+        if clamped:
+            store.journal({"type": "reconcile", "agent": aid, "symbol": cand["symbol"],
+                           "note": f"broker reported a fill of {clamped:.2f} on a {limit:.2f} limit order; "
+                                   f"a limit order cannot fill above its limit, so the spread is booked at {limit:.2f}"})
         slip = round(min(sp["half_spread"], 0.10) * 100 * n, 2) if SLIP else 0
         pos = {"kind": "debit_spread", "symbol": cand["symbol"], "underlying": cand["symbol"], "qty": n,
                "legs": legs, "structure": "bear put spread", "expiry": sp["expiry"], "entry": fill, "mark": fill,
