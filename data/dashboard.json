@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:08-05:00",
+ "updated": "2026-11-30T14:38-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -137,7 +137,7 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 890.5,
+   "equity": 891.5,
    "cash": 913.5,
    "available": 813.5,
    "settling": 0,
@@ -166,15 +166,15 @@
    "notes": [
     {
      "date": "2026-11-30",
+     "note": "Passed: the only candidate is TLT, which duplicates the open TLT bull put and would be blocked. Keep the existing spread under default exits and wait for a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
      "note": "Only candidate is TLT, which duplicates the open TLT bull put. Passing and holding under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
     },
     {
      "date": "2026-11-30",
      "note": "Passed on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Crash radar is 44 (warning) with SPY below its 200-day. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying, ideally with crash radar under 40."
-    },
-    {
-     "date": "2026-11-30",
-     "note": "Passing on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
     }
    ],
    "thesis_review": null
@@ -186,7 +186,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 949.29,
+   "equity": 949.12,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -138.26,
+   "equity": -145.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.14,
-   "progress_pct": -1.38,
+   "multiple": -0.15,
+   "progress_pct": -1.45,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -804,10 +804,10 @@
    "agents": {
     "trend": 569.02,
     "meanrev": 983.82,
-    "volsell": 890.5,
-    "baseline": 949.29,
+    "volsell": 891.5,
+    "baseline": 949.12,
     "monkey": 814.04,
-    "blackswan": -138.26,
+    "blackswan": -145.26,
     "scalper": 998.66,
     "hyper": 999.71
    }
@@ -825,7 +825,7 @@
    "qty": 1,
    "entry": 0.2,
    "last": null,
-   "mark": 0.23,
+   "mark": 0.22,
    "stop": 0,
    "expiry": "2026-12-24",
    "opened": "2026-11-24T11:37:51-05:00",
@@ -846,7 +846,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 733.87,
+   "last": 733.74,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -868,7 +868,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 733.87,
+   "last": 733.74,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -890,7 +890,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 733.87,
+   "last": 733.74,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -913,7 +913,7 @@
    "qty": 1,
    "entry": 3.3,
    "last": null,
-   "mark": 1.07,
+   "mark": 1.06,
    "stop": 111.61,
    "expiry": "2026-12-18",
    "opened": "2026-10-16T13:06:53-04:00",
@@ -935,7 +935,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.83,
+   "mark": 0.8,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -948,6 +948,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-11-30T14:38:05-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "MU, NVDA, ANT",
+   "note": "defensive: MU, NVDA and ANT are the only names above VWAP on an up 1-minute trend and above the opening range, so I'll allow VWAP bounces at half size with one slice. The 25-minute hold keeps every trade clear of the 3:50 flat time, and the tight stop limits damage given the morning loss."
+  },
+  {
+   "time": "2026-11-30T14:37:54-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-81%) (tried 0.75, 0.50, 0.25, 0.01; mark 0.80, natural -2.08)"
+  },
+  {
+   "time": "2026-11-30T14:36:31-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-68%) (tried 1.01, 0.67, 0.34, 0.01; mark 1.06, natural -0.73)"
+  },
   {
    "time": "2026-11-30T14:08:03-05:00",
    "type": "playbook",
@@ -1369,27 +1390,6 @@
    "opened": "2026-11-24T12:06:58-05:00",
    "confidence": 3,
    "thesis": "VALE broke below its 40-day low at 9.46 on 3.9x relative volume, 36.9% under its 200-day SMA, so the trend-breakdown rule is met; the 10.12 underlying stop (2 ATR) caps the thesis, and the put limits the loss to premium."
-  },
-  {
-   "time": "2026-11-27T12:07:22-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "ANT, SNDK",
-   "note": "stand_down: The crash radar is at warning (49), SPY is below its 200-day with a -7.2% 20-day rate of change, and most candidates are trending down, so I'm standing aside per the overnight plan. ANT and SNDK are the only strong uptrends, but both are extended well beyond the 0.875% max-extension limit, so I'm ju"
-  },
-  {
-   "time": "2026-11-27T12:07:10-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-97%) (tried 0.08, 0.06, 0.03, 0.01; mark 0.13, natural -3.64)"
-  },
-  {
-   "time": "2026-11-27T12:05:47-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-99%) (tried 0.01; mark 0.02, natural -1.39)"
   }
  ],
  "reviews": [
@@ -3891,13 +3891,13 @@
   "now": {
    "score": 38,
    "tier": "calm",
-   "market_score": 46,
+   "market_score": 47,
    "economy_score": 12,
    "parts": {
     "trend": 35,
     "drawdown": 41,
     "volatility": 87,
-    "breadth": 45,
+    "breadth": 47,
     "credit": 68,
     "safety": 7,
     "economy": 12
@@ -3908,7 +3908,7 @@
     "spy_off_high_pct": 6.1,
     "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 32.0,
-    "pct_above_50d": 46.9,
+    "pct_above_50d": 46.1,
     "breadth_sample": 505,
     "junk_vs_treasuries_20d_pct": -1.73,
     "havens_vs_spy_20d_pct": 0.6
@@ -3922,7 +3922,7 @@
     "junk_bond_spread_pct": 3.77,
     "sahm_indicator": 0.0
    },
-   "at": "2026-11-30T14:05-05:00"
+   "at": "2026-11-30T14:35-05:00"
   },
   "history": [
    {
@@ -4114,18 +4114,18 @@
  "playbooks": {
   "scalper": {
    "date": "2026-11-30",
-   "made_at": "2026-11-30T14:08-05:00",
+   "made_at": "2026-11-30T14:38-05:00",
    "watch": [
-    "SPY",
-    "GOOGL",
-    "AAPL"
+    "MU",
+    "NVDA",
+    "ANT"
    ],
-   "aggression": "stand_down",
-   "why": "With about 1h40m left, most candidates are trading below their 1-minute trend with no live setups, and the only trade today was stopped out. SPY and GOOGL are the cleanest uptrends, and AAPL is near VWAP, so I'm keeping them on watch for a reclaim but not trading until one appears.",
+   "aggression": "defensive",
+   "why": "MU, NVDA and ANT are the only names above VWAP on an up 1-minute trend and above the opening range, so I'll allow VWAP bounces at half size with one slice. The 25-minute hold keeps every trade clear of the 3:50 flat time, and the tight stop limits damage given the morning loss.",
    "slices": 1,
    "target_pct": 0.4,
    "stop_pct": 0.3,
-   "max_hold_min": 30
+   "max_hold_min": 25
   },
   "hyper": {
    "date": "2026-10-29",

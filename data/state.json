@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.23,
+     "mark": 0.22,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.055
+     "exit_half_spread": 0.035
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passed on the TLT 79.5/78.5 bull put again: it duplicates the open TLT spread at the same expiry, crash radar is 47 (warning) with SPY below its 200-day. Hold the current position under default exits and look for a non-duplicate rich-vol setup on another underlying once crash radar is below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passed on the TLT 79.5/78.5 bull put: it duplicates the open TLT 80/79 at the same expiry, and crash radar is 47 (warning) with SPY below its 200-day. Hold the existing spread under default exits and wait for a non-duplicate rich-vol setup on another underlying, or crash radar below 40."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Only candidate is TLT, which duplicates the open TLT bull put. Passing and holding under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Passed: the only candidate is TLT, which duplicates the open TLT bull put and would be blocked. Keep the existing spread under default exits and wait for a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 84.0,
+   "min_trade_seen": 73.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 733.87
+     "last": 733.74
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.87
+     "last": 733.74
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.87
+     "last": 733.74
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.07,
+     "mark": 1.06,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.845,
+     "exit_half_spread": 1.795,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2921,7 +2921,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.83,
+     "mark": 0.8,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.89,
+     "exit_half_spread": 2.88,
      "peak_mark": 1.09
     }
    },
@@ -3518,18 +3518,18 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T14:08-05:00",
+    "made_at": "2026-11-30T14:38-05:00",
     "watch": [
-     "SPY",
-     "GOOGL",
-     "AAPL"
+     "MU",
+     "NVDA",
+     "ANT"
     ],
-    "aggression": "stand_down",
-    "why": "With about 1h40m left, most candidates are trading below their 1-minute trend with no live setups, and the only trade today was stopped out. SPY and GOOGL are the cleanest uptrends, and AAPL is near VWAP, so I'm keeping them on watch for a reclaim but not trading until one appears.",
+    "aggression": "defensive",
+    "why": "MU, NVDA and ANT are the only names above VWAP on an up 1-minute trend and above the opening range, so I'll allow VWAP bounces at half size with one slice. The 25-minute hold keeps every trade clear of the 3:50 flat time, and the tight stop limits damage given the morning loss.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 25
    },
    "scalp_day": {
     "date": "2026-11-30",
