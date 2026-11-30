@@ -2071,7 +2071,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.28,
+     "mark": 0.29,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2093,7 +2093,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.015
+     "exit_half_spread": 0.04
     }
    },
    "status": "active",
@@ -2104,10 +2104,6 @@
    "peak": 1000.0,
    "max_dd": 0.1195,
    "notes": [
-    {
-     "date": "2026-11-23",
-     "note": "Passed on the TLT 79.5/78.5 duplicate. It would double the open TLT 78/77 at the same expiry (about $164 combined max loss, roughly 18% of equity) while SPY trends down and crash radar sits at 47. Holding the existing spread under default exits (take-profit near 0.065 mark, stop at 2x credit). Next "
-    },
     {
      "date": "2026-11-23",
      "note": "Passed on the TLT 79.5/78.5 duplicate: it would stack a second same-expiry TLT bull put on the open 78/77 (about $164 combined max loss, roughly 18% of equity) while SPY trends down and crash radar is 47. Hold the existing spread under default exits and wait for a non-duplicate rich-vol setup with c"
@@ -2263,6 +2259,10 @@
     {
      "date": "2026-11-30",
      "note": "Passing on the TLT 79/78 bull put: it duplicates our open TLT spread, which the system blocks, and crash radar is 45 (warning) with SPY below its 200-day. Holding the existing TLT spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Holding the TLT bull put (mark 0.29 vs 0.20 entry) under default exits. The only candidate duplicates TLT and is blocked, and crash radar is 45 with SPY below its 200-day. Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2298,7 +2298,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 84.0,
+   "min_trade_seen": 81.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2760,7 +2760,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 731.94
+     "last": 730.89
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2776,7 +2776,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.94
+     "last": 730.89
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2792,7 +2792,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.94
+     "last": 730.89
     }
    },
    "status": "active",
@@ -2807,31 +2807,13 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 531.33,
+   "cash": 814.04,
    "reserved": 0.0,
-   "positions": {
-    "pos-6d974b93d5": {
-     "kind": "stock",
-     "symbol": "DLTR",
-     "qty": 1.9214,
-     "entry": 155.0,
-     "cost": 297.82,
-     "hold_days": 6,
-     "direction": "long",
-     "stop": 142.41,
-     "atr": 5.34,
-     "opened": "2026-11-24T10:09:12-05:00",
-     "thesis": "Dart landed on DLTR",
-     "confidence": 0,
-     "signals": {},
-     "sector": "Consumer Staples",
-     "last": 147.22
-    }
-   },
+   "positions": {},
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 14,
+   "closed": 15,
    "wins": 7,
    "peak": 1000.67,
    "max_dd": 0.1933,
@@ -2849,7 +2831,8 @@
     "TQQQ": "2026-11-20",
     "CBRS": "2026-11-27",
     "FISV": "2026-11-27",
-    "AMGN": "2026-11-30"
+    "AMGN": "2026-11-30",
+    "DLTR": "2026-11-30"
    },
    "joined": "2026-10-13T19:21:59-04:00",
    "unsettled": [
@@ -2857,6 +2840,11 @@
      "amount": 84.05,
      "settles": "2026-12-01",
      "note": "sold AMGN"
+    },
+    {
+     "amount": 282.71,
+     "settles": "2026-12-01",
+     "note": "sold DLTR"
     }
    ]
   },
@@ -2886,7 +2874,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.09,
+     "mark": 1.08,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2906,7 +2894,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.825,
+     "exit_half_spread": 1.855,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2931,7 +2919,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 1.0,
+     "mark": 0.96,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2951,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.675,
+     "exit_half_spread": 2.83,
      "peak_mark": 1.09
     }
    },
@@ -3522,16 +3510,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T09:38-05:00",
+    "made_at": "2026-11-30T10:08-05:00",
     "watch": [
-     "ANT",
-     "MU",
      "SPCX",
-     "SNDK",
-     "CRWV"
+     "MU",
+     "CRWV",
+     "ANT",
+     "SNDK"
     ],
     "aggression": "stand_down",
-    "why": "SPY is in a downtrend (-5.3% 20-day ROC) with crash radar at 45, and no candidate meets the overnight plan's Industrials or Staples requirement. ANT, MU, SPCX, SNDK and CRWV are on watch in case a clean breakout on at least 1.5x relative volume appears.",
+    "why": "SPY is still in a downtrend with crash radar at 45, and none of the candidates is an Industrials or Staples name, so the overnight plan still says to stand aside. SPCX, MU and CRWV are the strongest movers if a clean breakout on at least 1.5x relative volume appears and the regime improves.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
