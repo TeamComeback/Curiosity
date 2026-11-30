@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.29,
+     "mark": 0.28,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.02
+     "exit_half_spread": 0.015
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Crash radar 48 is above my self-imposed 40 threshold, so I sized to one contract (about 9% of cash at risk) and will hold to default exits and the 80.0 underlying stop."
-    },
     {
      "date": "2026-11-24",
      "note": "Passed on the TLT 80/79 bull put: it duplicates the open 80/79 spread at the same expiry, and crash radar is 48 (warning) with SPY below its 200-day. Hold the existing position under default exits and look for a non-duplicate rich-vol setup on another underlying once crash radar drops below 40."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Pass on the only candidate: it duplicates the open TLT bull put and would be blocked. Crash radar is 45 with SPY below its 200-day. Hold the TLT spread under default exits (mark 0.29 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Passing on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 85.0,
+   "min_trade_seen": 82.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 732.45
+     "last": 734.06
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 732.45
+     "last": 734.06
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 732.45
+     "last": 734.06
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.1,
+     "mark": 1.11,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.83,
+     "exit_half_spread": 1.84,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2921,7 +2921,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.81,
+     "mark": 0.86,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.935,
+     "exit_half_spread": 2.93,
      "peak_mark": 1.09
     }
    },
@@ -3518,15 +3518,17 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T12:41-05:00",
+    "made_at": "2026-11-30T13:08-05:00",
     "watch": [
      "NVDA",
      "MU",
-     "AVGO"
+     "AVGO",
+     "GOOGL",
+     "QQQ"
     ],
-    "aggression": "stand_down",
-    "why": "SPY is still in a downtrend (-5.3% 20-day rate of change) with a crash radar at 45, and the only slice is spent on a TSM stop. IWM's VWAP bounce is only +0.07% above VWAP and below its opening range, which is too weak to justify a second slice in this tape.",
-    "slices": 1,
+    "aggression": "defensive",
+    "why": "SPY has turned up and the crash radar is calm at 38, so I'm moving from stand-down to defensive. The one slice was spent on a stopped TSM trade, so I'm adding a second, and I'm limiting new entries to VWAP bounces at half size in strong leaders like NVDA, MU, and AVGO.",
+    "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
     "max_hold_min": 30
