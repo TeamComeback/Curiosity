@@ -2093,7 +2093,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.015
+     "exit_half_spread": 0.04
     }
    },
    "status": "active",
@@ -2104,10 +2104,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passed on the TLT 79.5/78.5 duplicate again: it stacks a second same-expiry TLT bull put on the open 78/77, SPY is trending down, and crash radar is 49 (warning). Holding the existing spread under default exits; wait for a non-duplicate rich-vol setup with crash radar below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on the TLT 79.5/78.5 duplicate kept risk low, but the firm still has zero realized wins. Next, look for a rich-vol setup on a different underlying once crash radar is below 40."
@@ -2263,6 +2259,10 @@
     {
      "date": "2026-11-30",
      "note": "Only candidate duplicates the open TLT bull put, which the system blocks, and crash radar is 45 with SPY below its 200-day. Holding the TLT spread under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate duplicates the open TLT bull put, which the system blocks. Holding under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2298,7 +2298,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 79.0,
+   "min_trade_seen": 80.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2760,7 +2760,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 729.9
+     "last": 730.885
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2776,7 +2776,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.9
+     "last": 730.885
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2792,7 +2792,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.9
+     "last": 730.885
     }
    },
    "status": "active",
@@ -2874,7 +2874,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.08,
+     "mark": 1.07,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2894,7 +2894,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.85,
+     "exit_half_spread": 1.845,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2919,7 +2919,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.89,
+     "mark": 0.83,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2939,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.815,
+     "exit_half_spread": 2.9,
      "peak_mark": 1.09
     }
    },
@@ -3510,16 +3510,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T10:37-05:00",
+    "made_at": "2026-11-30T11:07-05:00",
     "watch": [
+     "TSM",
+     "SOXX",
+     "NVDA",
      "GOOGL",
-     "MSFT",
-     "AMZN",
-     "MU",
-     "SPCX"
+     "MU"
     ],
-    "aggression": "stand_down",
-    "why": "SPY is still in a downtrend with crash radar at 45 and no candidate shows a live setup, so I'm staying flat. GOOGL, MSFT and AMZN are the only names trending up above their opening range, and I'd only re-engage on a clean VWAP pullback or breakout with at least 1.5x relative volume if SPY turns up.",
+    "aggression": "defensive",
+    "why": "TSM and SOXX are showing live VWAP pullback bounces in uptrends, which is the setup defensive sizing suits given SPY is still down with crash radar at 45. NVDA, GOOGL and MU are trending up near VWAP and are the next candidates if they pull back cleanly.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
