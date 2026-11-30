@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.22,
+     "mark": 0.27,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.035
+     "exit_half_spread": 0.02
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passed on the TLT 79.5/78.5 bull put: it duplicates the open TLT 80/79 at the same expiry, and crash radar is 47 (warning) with SPY below its 200-day. Hold the existing spread under default exits and wait for a non-duplicate rich-vol setup on another underlying, or crash radar below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on TLT 79.5/78.5 again: it stacks a second same-expiry TLT bull put on the open position, and crash radar is 48 (warning) with SPY below its 200-day. Hold the open spread under default exits and wait for a non-duplicate rich-vol setup or crash radar below 40."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Passed: the only candidate is TLT, which duplicates the open TLT bull put and would be blocked. Keep the existing spread under default exits and wait for a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Passed on the only candidate: it is TLT again, which duplicates the open 80/79 bull put, and the sole candidate is not a new underlying. Keep the existing spread under default exits and look for a rich-vol setup on a different underlying."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 73.0,
+   "min_trade_seen": 82.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 733.74
+     "last": 733.465
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.74
+     "last": 733.465
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.74
+     "last": 733.465
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.06,
+     "mark": 1.07,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.795,
+     "exit_half_spread": 1.845,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.88,
+     "exit_half_spread": 2.925,
      "peak_mark": 1.09
     }
    },
@@ -3518,18 +3518,16 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T14:38-05:00",
+    "made_at": "2026-11-30T15:08-05:00",
     "watch": [
-     "MU",
-     "NVDA",
      "ANT"
     ],
-    "aggression": "defensive",
-    "why": "MU, NVDA and ANT are the only names above VWAP on an up 1-minute trend and above the opening range, so I'll allow VWAP bounces at half size with one slice. The 25-minute hold keeps every trade clear of the 3:50 flat time, and the tight stop limits damage given the morning loss.",
+    "aggression": "stand_down",
+    "why": "Only 40 minutes remain before the 3:50 flat time, and the one slice is already used by the morning TSM loss. The setup I'd want, a clean VWAP pullback, isn't present: EWZ is a lone bounce and is outside the Industrials/Staples plan, and ANT is 2.6% above VWAP and extended, so I'm standing down.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 25
+    "max_hold_min": 15
    },
    "scalp_day": {
     "date": "2026-11-30",
