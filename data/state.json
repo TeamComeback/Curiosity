@@ -2071,7 +2071,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.29,
+     "mark": 0.36,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2093,7 +2093,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.04
+     "exit_half_spread": 0.015
     }
    },
    "status": "active",
@@ -2102,12 +2102,8 @@
    "closed": 7,
    "wins": 1,
    "peak": 1000.0,
-   "max_dd": 0.1195,
+   "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-23",
-     "note": "Passed on the TLT 79.5/78.5 duplicate: it would stack a second same-expiry TLT bull put on the open 78/77 (about $164 combined max loss, roughly 18% of equity) while SPY trends down and crash radar is 47. Hold the existing spread under default exits and wait for a non-duplicate rich-vol setup with c"
-    },
     {
      "date": "2026-11-24",
      "note": "Passed on the TLT 79.5/78.5 duplicate again: it stacks a second same-expiry TLT bull put on the open 78/77, SPY is trending down, and crash radar is 49 (warning). Holding the existing spread under default exits; wait for a non-duplicate rich-vol setup with crash radar below 40."
@@ -2263,6 +2259,10 @@
     {
      "date": "2026-11-30",
      "note": "Holding the TLT bull put (mark 0.29 vs 0.20 entry) under default exits. The only candidate duplicates TLT and is blocked, and crash radar is 45 with SPY below its 200-day. Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate duplicates the open TLT bull put, which the system blocks, and crash radar is 45 with SPY below its 200-day. Holding the TLT spread under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2298,7 +2298,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 81.0,
+   "min_trade_seen": 79.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2760,7 +2760,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 730.89
+     "last": 729.9
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2776,7 +2776,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 730.89
+     "last": 729.9
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2792,7 +2792,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 730.89
+     "last": 729.9
     }
    },
    "status": "active",
@@ -2894,7 +2894,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.855,
+     "exit_half_spread": 1.85,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2919,7 +2919,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.96,
+     "mark": 0.89,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2939,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.83,
+     "exit_half_spread": 2.815,
      "peak_mark": 1.09
     }
    },
@@ -3510,16 +3510,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T10:08-05:00",
+    "made_at": "2026-11-30T10:37-05:00",
     "watch": [
-     "SPCX",
+     "GOOGL",
+     "MSFT",
+     "AMZN",
      "MU",
-     "CRWV",
-     "ANT",
-     "SNDK"
+     "SPCX"
     ],
     "aggression": "stand_down",
-    "why": "SPY is still in a downtrend with crash radar at 45, and none of the candidates is an Industrials or Staples name, so the overnight plan still says to stand aside. SPCX, MU and CRWV are the strongest movers if a clean breakout on at least 1.5x relative volume appears and the regime improves.",
+    "why": "SPY is still in a downtrend with crash radar at 45 and no candidate shows a live setup, so I'm staying flat. GOOGL, MSFT and AMZN are the only names trending up above their opening range, and I'd only re-engage on a clean VWAP pullback or breakout with at least 1.5x relative volume if SPY turns up.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,

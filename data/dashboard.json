@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:08-05:00",
+ "updated": "2026-11-30T10:37-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -0.3,
+  "spy_vs_sma200_pct": -0.5,
   "spy_roc20_pct": -5.3,
   "crash_radar": 45
  },
@@ -137,18 +137,18 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 884.5,
+   "equity": 877.5,
    "cash": 913.5,
    "available": 813.5,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.88,
-   "progress_pct": 8.85,
+   "progress_pct": 8.77,
    "open": 1,
    "closed": 7,
    "win_rate": 14.3,
-   "max_dd_pct": 11.9,
+   "max_dd_pct": 12.2,
    "win_loss": {
     "win": {
      "n": 1,
@@ -162,8 +162,12 @@
     },
     "ratio": 0.3
    },
-   "risk_adj": -0.97,
+   "risk_adj": -1.0,
    "notes": [
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate duplicates the open TLT bull put, which the system blocks, and crash radar is 45 with SPY below its 200-day. Holding the TLT spread under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
     {
      "date": "2026-11-30",
      "note": "Holding the TLT bull put (mark 0.29 vs 0.20 entry) under default exits. The only candidate duplicates TLT and is blocked, and crash radar is 45 with SPY below its 200-day. Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
@@ -171,10 +175,6 @@
     {
      "date": "2026-11-30",
      "note": "Passing on the TLT 79/78 bull put: it duplicates our open TLT spread, which the system blocks, and crash radar is 45 (warning) with SPY below its 200-day. Holding the existing TLT spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
-    },
-    {
-     "date": "2026-11-27",
-     "note": "No candidates and the only open TLT spread is a duplicate-underlying block. Holding under default exits (mark 0.30 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 945.46,
+   "equity": 944.18,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.95,
-   "progress_pct": 9.45,
+   "multiple": 0.94,
+   "progress_pct": 9.44,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.5,
+   "risk_adj": -0.51,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -111.26,
+   "equity": -125.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.11,
-   "progress_pct": -1.11,
+   "multiple": -0.13,
+   "progress_pct": -1.25,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -271,7 +271,7 @@
     },
     "ratio": 0.02
    },
-   "risk_adj": -0.79,
+   "risk_adj": -0.8,
    "notes": [
     {
      "date": "2026-11-09",
@@ -804,10 +804,10 @@
    "agents": {
     "trend": 569.02,
     "meanrev": 983.82,
-    "volsell": 884.5,
-    "baseline": 945.46,
+    "volsell": 877.5,
+    "baseline": 944.18,
     "monkey": 814.04,
-    "blackswan": -111.26,
+    "blackswan": -125.26,
     "scalper": 1001.35,
     "hyper": 999.71
    }
@@ -825,7 +825,7 @@
    "qty": 1,
    "entry": 0.2,
    "last": null,
-   "mark": 0.29,
+   "mark": 0.36,
    "stop": 0,
    "expiry": "2026-12-24",
    "opened": "2026-11-24T11:37:51-05:00",
@@ -846,7 +846,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 730.89,
+   "last": 729.9,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -868,7 +868,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 730.89,
+   "last": 729.9,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -890,7 +890,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 730.89,
+   "last": 729.9,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -935,7 +935,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.96,
+   "mark": 0.89,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -948,6 +948,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-11-30T10:37:56-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "GOOGL, MSFT, AMZN, MU, SPCX",
+   "note": "stand_down: SPY is still in a downtrend with crash radar at 45 and no candidate shows a live setup, so I'm staying flat. GOOGL, MSFT and AMZN are the only names trending up above their opening range, and I'd only re-engage on a clean VWAP pullback or breakout with at least 1.5x relative volume if SPY turns up."
+  },
+  {
+   "time": "2026-11-30T10:37:48-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-79%) (tried 0.84, 0.56, 0.28, 0.01; mark 0.89, natural -1.92)"
+  },
+  {
+   "time": "2026-11-30T10:36:27-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-67%) (tried 1.03, 0.68, 0.35, 0.01; mark 1.08, natural -0.77)"
+  },
   {
    "time": "2026-11-30T10:07:53-05:00",
    "type": "exit_unfilled",
@@ -1379,26 +1400,6 @@
    "agent": "scalper",
    "note": "Evening check-in: keep. Tonight's scan has no Industrials or Consumer Staples names, so the standing filter still finds nothing to trade. The Technology selloff (NVDA -4%, MU -4.7%, SNDK -5.6%) and the NVDA CreditWatch Negative and ASEAN shipment halt reinforce the avoid list, and crash radar at 47 (warning) argues against adding risk.",
    "symbol": ""
-  },
-  {
-   "time": "2026-11-26T20:10:12-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Evening check-in: keep. Nothing new arrived since the last plan: the fresh scan and news are empty, there are no open positions, and crash radar is still in the warning zone at 47. Financials remains the only sector with real evidence (5 of 6 wins, +10.25).",
-   "symbol": ""
-  },
-  {
-   "time": "2026-11-25T16:40:28-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "After-close review: keep. Today's scan has no Industrials or Consumer Staples names, so the plan's only entry condition cannot be met. The 4-11% Technology moves on headlines and the crash radar at 47 (warning) support standing aside.",
-   "symbol": ""
-  },
-  {
-   "time": "2026-11-25T16:40:28-05:00",
-   "type": "focus",
-   "agent": "scalper",
-   "note": "Leaning into Industrials, Consumer Staples; avoiding Technology, Consumer Discretionary, Communication Services. Industrials is positive (+$1.90 over 10 trades, 50% win rate) and Consumer Staples is positive (+$1.03 over 7 trades, 57% win rate). Both samples are small, so the staples lean-in is a weak signal. Technology, Consumer Discretionary, and Communication Services are all negative or near zero over mean"
   }
  ],
  "reviews": [
@@ -3904,20 +3905,20 @@
    "economy_score": 12,
    "parts": {
     "trend": 75,
-    "drawdown": 43,
+    "drawdown": 44,
     "volatility": 87,
-    "breadth": 49,
+    "breadth": 52,
     "credit": 68,
     "safety": 7,
     "economy": 12
    },
    "facts": {
-    "spy_vs_sma50_pct": -3.5,
-    "spy_vs_sma200_pct": -0.3,
-    "spy_off_high_pct": 6.5,
-    "spy_iv_pct": 18.1,
+    "spy_vs_sma50_pct": -3.6,
+    "spy_vs_sma200_pct": -0.5,
+    "spy_off_high_pct": 6.6,
+    "spy_iv_pct": 17.8,
     "spy_realized_vol_pct": 32.0,
-    "pct_above_50d": 45.3,
+    "pct_above_50d": 44.2,
     "breadth_sample": 505,
     "junk_vs_treasuries_20d_pct": -1.73,
     "havens_vs_spy_20d_pct": 0.6
@@ -3931,7 +3932,7 @@
     "junk_bond_spread_pct": 3.77,
     "sahm_indicator": 0.0
    },
-   "at": "2026-11-30T10:05-05:00"
+   "at": "2026-11-30T10:35-05:00"
   },
   "history": [
    {
@@ -4123,16 +4124,16 @@
  "playbooks": {
   "scalper": {
    "date": "2026-11-30",
-   "made_at": "2026-11-30T10:08-05:00",
+   "made_at": "2026-11-30T10:37-05:00",
    "watch": [
-    "SPCX",
+    "GOOGL",
+    "MSFT",
+    "AMZN",
     "MU",
-    "CRWV",
-    "ANT",
-    "SNDK"
+    "SPCX"
    ],
    "aggression": "stand_down",
-   "why": "SPY is still in a downtrend with crash radar at 45, and none of the candidates is an Industrials or Staples name, so the overnight plan still says to stand aside. SPCX, MU and CRWV are the strongest movers if a clean breakout on at least 1.5x relative volume appears and the regime improves.",
+   "why": "SPY is still in a downtrend with crash radar at 45 and no candidate shows a live setup, so I'm staying flat. GOOGL, MSFT and AMZN are the only names trending up above their opening range, and I'd only re-engage on a clean VWAP pullback or breakout with at least 1.5x relative volume if SPY turns up.",
    "slices": 1,
    "target_pct": 0.4,
    "stop_pct": 0.3,
