@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:38-05:00",
+ "updated": "2026-11-30T14:08-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -9,10 +9,10 @@
   "start_balance": 1000.0
  },
  "regime": {
-  "spy_trend": "down",
-  "spy_vs_sma200_pct": -0.0,
+  "spy_trend": "up",
+  "spy_vs_sma200_pct": 0.1,
   "spy_roc20_pct": -5.3,
-  "crash_radar": 44
+  "crash_radar": 38
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -137,14 +137,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 889.5,
+   "equity": 890.5,
    "cash": 913.5,
    "available": 813.5,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.89,
-   "progress_pct": 8.89,
+   "progress_pct": 8.91,
    "open": 1,
    "closed": 7,
    "win_rate": 14.3,
@@ -162,8 +162,12 @@
     },
     "ratio": 0.3
    },
-   "risk_adj": -0.9,
+   "risk_adj": -0.89,
    "notes": [
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate is TLT, which duplicates the open TLT bull put. Passing and holding under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
+    },
     {
      "date": "2026-11-30",
      "note": "Passed on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Crash radar is 44 (warning) with SPY below its 200-day. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying, ideally with crash radar under 40."
@@ -171,10 +175,6 @@
     {
      "date": "2026-11-30",
      "note": "Passing on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
-    },
-    {
-     "date": "2026-11-30",
-     "note": "Pass on the only candidate: it duplicates the open TLT bull put and would be blocked. Crash radar is 45 with SPY below its 200-day. Hold the TLT spread under default exits (mark 0.29 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "thesis_review": null
@@ -186,7 +186,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 948.54,
+   "equity": 949.29,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -133.26,
+   "equity": -138.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.13,
-   "progress_pct": -1.33,
+   "multiple": -0.14,
+   "progress_pct": -1.38,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -271,7 +271,7 @@
     },
     "ratio": 0.02
    },
-   "risk_adj": -0.8,
+   "risk_adj": -0.81,
    "notes": [
     {
      "date": "2026-11-09",
@@ -804,10 +804,10 @@
    "agents": {
     "trend": 569.02,
     "meanrev": 983.82,
-    "volsell": 889.5,
-    "baseline": 948.54,
+    "volsell": 890.5,
+    "baseline": 949.29,
     "monkey": 814.04,
-    "blackswan": -133.26,
+    "blackswan": -138.26,
     "scalper": 998.66,
     "hyper": 999.71
    }
@@ -825,7 +825,7 @@
    "qty": 1,
    "entry": 0.2,
    "last": null,
-   "mark": 0.24,
+   "mark": 0.23,
    "stop": 0,
    "expiry": "2026-12-24",
    "opened": "2026-11-24T11:37:51-05:00",
@@ -846,7 +846,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 733.29,
+   "last": 733.87,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -868,7 +868,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 733.29,
+   "last": 733.87,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -890,7 +890,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 733.29,
+   "last": 733.87,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -913,7 +913,7 @@
    "qty": 1,
    "entry": 3.3,
    "last": null,
-   "mark": 1.08,
+   "mark": 1.07,
    "stop": 111.61,
    "expiry": "2026-12-18",
    "opened": "2026-10-16T13:06:53-04:00",
@@ -935,7 +935,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.85,
+   "mark": 0.83,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -948,6 +948,33 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-11-30T14:08:03-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "SPY, GOOGL, AAPL",
+   "note": "stand_down: With about 1h40m left, most candidates are trading below their 1-minute trend with no live setups, and the only trade today was stopped out. SPY and GOOGL are the cleanest uptrends, and AAPL is near VWAP, so I'm keeping them on watch for a reclaim but not trading until one appears."
+  },
+  {
+   "time": "2026-11-30T14:07:53-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.06)"
+  },
+  {
+   "time": "2026-11-30T14:06:30-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-68%) (tried 1.02, 0.68, 0.34, 0.01; mark 1.07, natural -0.77)"
+  },
+  {
+   "time": "2026-11-30T14:05:07-05:00",
+   "type": "radar",
+   "agent": "blackswan",
+   "note": "Crash Radar moved from warning to CALM (38/100). Biggest signals: Volatility 87, Credit stress 68"
+  },
   {
    "time": "2026-11-30T13:38:05-05:00",
    "type": "playbook",
@@ -1359,34 +1386,6 @@
   },
   {
    "time": "2026-11-27T12:05:47-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-99%) (tried 0.01; mark 0.02, natural -1.39)"
-  },
-  {
-   "time": "2026-11-27T12:05:27-05:00",
-   "type": "exit_unfilled",
-   "agent": "trend",
-   "symbol": "VALE261224P00009500",
-   "note": "trailing stop on underlying"
-  },
-  {
-   "time": "2026-11-27T11:37:01-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "SPY, QQQ, META, AMZN, TSLA",
-   "note": "defensive: SPY and QQQ are holding above VWAP and their opening ranges intraday, but the crash radar is at warning (49) and SPY is still below its 200-day, so I'm allowing only half-size VWAP bounces in the most liquid uptrending names. One slice and tight stops keep the account protected while the regime stay"
-  },
-  {
-   "time": "2026-11-27T11:36:49-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-98%) (tried 0.03, 0.02, 0.01; mark 0.08, natural -3.74)"
-  },
-  {
-   "time": "2026-11-27T11:35:47-05:00",
    "type": "exit_unfilled",
    "agent": "blackswan",
    "symbol": "AGCO",
@@ -3890,26 +3889,26 @@
  ],
  "radar": {
   "now": {
-   "score": 44,
-   "tier": "warning",
-   "market_score": 55,
+   "score": 38,
+   "tier": "calm",
+   "market_score": 46,
    "economy_score": 12,
    "parts": {
-    "trend": 75,
+    "trend": 35,
     "drawdown": 41,
     "volatility": 87,
-    "breadth": 46,
+    "breadth": 45,
     "credit": 68,
     "safety": 7,
     "economy": 12
    },
    "facts": {
-    "spy_vs_sma50_pct": -3.2,
-    "spy_vs_sma200_pct": -0.0,
-    "spy_off_high_pct": 6.2,
-    "spy_iv_pct": 17.1,
+    "spy_vs_sma50_pct": -3.1,
+    "spy_vs_sma200_pct": 0.1,
+    "spy_off_high_pct": 6.1,
+    "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 32.0,
-    "pct_above_50d": 46.5,
+    "pct_above_50d": 46.9,
     "breadth_sample": 505,
     "junk_vs_treasuries_20d_pct": -1.73,
     "havens_vs_spy_20d_pct": 0.6
@@ -3923,7 +3922,7 @@
     "junk_bond_spread_pct": 3.77,
     "sahm_indicator": 0.0
    },
-   "at": "2026-11-30T13:35-05:00"
+   "at": "2026-11-30T14:05-05:00"
   },
   "history": [
    {
@@ -4093,8 +4092,8 @@
    },
    {
     "date": "2026-11-30",
-    "score": 44,
-    "tier": "warning"
+    "score": 38,
+    "tier": "calm"
    }
   ],
   "labels": {
@@ -4115,15 +4114,15 @@
  "playbooks": {
   "scalper": {
    "date": "2026-11-30",
-   "made_at": "2026-11-30T13:38-05:00",
+   "made_at": "2026-11-30T14:08-05:00",
    "watch": [
-    "NVDA",
-    "MU",
-    "AVGO"
+    "SPY",
+    "GOOGL",
+    "AAPL"
    ],
    "aggression": "stand_down",
-   "why": "SPY is still in a down trend with 20-day momentum at -5.3% and the crash radar in warning at 44, and the only trade today was stopped out. Most leaders are trading below their 1-minute trend with no live setups, so I'm standing down and keeping the leaders on watch for a clean VWAP reclaim later.",
-   "slices": 2,
+   "why": "With about 1h40m left, most candidates are trading below their 1-minute trend with no live setups, and the only trade today was stopped out. SPY and GOOGL are the cleanest uptrends, and AAPL is near VWAP, so I'm keeping them on watch for a reclaim but not trading until one appears.",
+   "slices": 1,
    "target_pct": 0.4,
    "stop_pct": 0.3,
    "max_hold_min": 30
