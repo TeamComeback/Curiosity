@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-12T09:38:18-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-96%) (tried 0.10, 0.07, 0.04, 0.01; mark 0.15, natural -3.93)"
- },
- {
-  "time": "2026-11-12T09:38:37-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "NVDA, AMD, AVGO, MU, TSM",
-  "note": "normal: Crash radar is calm and SPY is in an uptrend, so I'm trading normally. Semis lead on real dollar volume (NVDA, AMD, AVGO, MU, TSM), with META and AAPL added from the overnight plan for diversification. Tight 0.6%/0.3% bracket with a 45-minute limit fits the choppy intraday tape."
- },
- {
   "time": "2026-11-12T09:50:51-05:00",
   "type": "skip",
   "agent": "scalper",
@@ -6054,5 +6040,19 @@
   "type": "param_change",
   "agent": "scalper",
   "note": "target_pct: 0.5 -> 0.4 (Gains are peaking around 0.3-0.35% before reversing, and several time-limit exits sit near 0%. A 0.4% target against a 0.3% stop still gives a ~1.33 reward-to-risk, which breaks even at ~43% win rate,)"
+ },
+ {
+  "time": "2026-11-30T07:40:13-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "Pre-market call: keep. Nothing in the fresh scan changes the plan. IQV's RSI(2) of 23.3 is far above the 10 entry threshold, there is no news, and crash radar is in warning territory at 49, so staying in cash still holds.",
+  "symbol": ""
+ },
+ {
+  "time": "2026-11-30T07:40:21-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "Pre-market call: keep. Today's scan has no Industrials or Consumer Staples names, which are the only lean-in sectors with a positive record. The scan is dominated by Technology (54 trades, -$1.30), crash radar is in warning at 49 with volatility at 83, and the edge is still too thin to justify forcing trades.",
+  "symbol": ""
  }
 ]
