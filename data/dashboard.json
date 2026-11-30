@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:08-05:00",
+ "updated": "2026-11-30T12:37-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -137,14 +137,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 878.5,
+   "equity": 881.5,
    "cash": 913.5,
    "available": 813.5,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.88,
-   "progress_pct": 8.79,
+   "progress_pct": 8.82,
    "open": 1,
    "closed": 7,
    "win_rate": 14.3,
@@ -162,8 +162,12 @@
     },
     "ratio": 0.3
    },
-   "risk_adj": -0.99,
+   "risk_adj": -0.97,
    "notes": [
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate is TLT, which duplicates the open TLT bull put and would be blocked. Holding under default exits. Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
     {
      "date": "2026-11-30",
      "note": "Only candidate is TLT, which duplicates the open TLT bull put and is blocked. Hold under default exits; next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
@@ -171,10 +175,6 @@
     {
      "date": "2026-11-30",
      "note": "Only candidate duplicates the open TLT bull put, which the system blocks, and crash radar is 45 (warning) with SPY below its 200-day. Holding TLT under default exits; next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
-    },
-    {
-     "date": "2026-11-30",
-     "note": "Only candidate duplicates the open TLT bull put, which the system blocks. Holding under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "thesis_review": null
@@ -186,7 +186,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 946.85,
+   "equity": 947.1,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -136.26,
+   "equity": -140.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.14,
-   "progress_pct": -1.36,
+   "progress_pct": -1.4,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -804,10 +804,10 @@
    "agents": {
     "trend": 569.02,
     "meanrev": 983.82,
-    "volsell": 878.5,
-    "baseline": 946.85,
+    "volsell": 881.5,
+    "baseline": 947.1,
     "monkey": 814.04,
-    "blackswan": -136.26,
+    "blackswan": -140.26,
     "scalper": 998.66,
     "hyper": 999.71
    }
@@ -825,7 +825,7 @@
    "qty": 1,
    "entry": 0.2,
    "last": null,
-   "mark": 0.35,
+   "mark": 0.32,
    "stop": 0,
    "expiry": "2026-12-24",
    "opened": "2026-11-24T11:37:51-05:00",
@@ -846,7 +846,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 731.97,
+   "last": 732.165,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -868,7 +868,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 731.97,
+   "last": 732.165,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -890,7 +890,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 731.97,
+   "last": 732.165,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -935,7 +935,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.83,
+   "mark": 0.81,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -948,6 +948,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-11-30T12:37:56-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "NVDA, MU, AVGO",
+   "note": "stand_down: SPY is still in a downtrend below its VWAP with a 45 crash-radar warning, and the one slice is already spent on a TSM stop. Strong single names like ANT and CRWV are tempting, but a choppy tape with an unconfirmed index doesn't justify a second slice, so I'm staying flat and only re-checking NVDA, M"
+  },
+  {
+   "time": "2026-11-30T12:37:48-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-80%) (tried 0.76, 0.51, 0.26, 0.01; mark 0.81, natural -2.12)"
+  },
+  {
+   "time": "2026-11-30T12:36:26-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.77)"
+  },
   {
    "time": "2026-11-30T12:07:48-05:00",
    "type": "exit_unfilled",
@@ -1372,33 +1393,6 @@
    "agent": "scalper",
    "symbol": "XLP",
    "note": "defensive: SPY is below its 200-day average with crash radar at 51, so risk stays small. XLP is the only consumer-staples name trending up and above its opening range, so I'm allowing one slice at half size, and the code should still require relative volume of at least 1.5 before entering."
-  },
-  {
-   "time": "2026-11-27T10:07:22-05:00",
-   "type": "open",
-   "agent": "monkey",
-   "symbol": "AMGN",
-   "instrument": "stock",
-   "qty": 0.178,
-   "price": 470.904,
-   "cost": 83.82,
-   "stop": 446.35,
-   "thesis": "Dart landed on AMGN",
-   "confidence": 0
-  },
-  {
-   "time": "2026-11-27T10:07:12-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-95%) (tried 0.14, 0.10, 0.05, 0.01; mark 0.19, natural -3.67)"
-  },
-  {
-   "time": "2026-11-27T10:05:50-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.39)"
   }
  ],
  "reviews": [
@@ -3915,7 +3909,7 @@
     "spy_vs_sma50_pct": -3.3,
     "spy_vs_sma200_pct": -0.2,
     "spy_off_high_pct": 6.3,
-    "spy_iv_pct": 17.8,
+    "spy_iv_pct": 17.5,
     "spy_realized_vol_pct": 32.0,
     "pct_above_50d": 44.6,
     "breadth_sample": 505,
@@ -3931,7 +3925,7 @@
     "junk_bond_spread_pct": 3.77,
     "sahm_indicator": 0.0
    },
-   "at": "2026-11-30T12:05-05:00"
+   "at": "2026-11-30T12:35-05:00"
   },
   "history": [
    {
@@ -4123,14 +4117,14 @@
  "playbooks": {
   "scalper": {
    "date": "2026-11-30",
-   "made_at": "2026-11-30T12:08-05:00",
+   "made_at": "2026-11-30T12:37-05:00",
    "watch": [
-    "GOOGL",
     "NVDA",
+    "MU",
     "AVGO"
    ],
    "aggression": "stand_down",
-   "why": "SPY's regime is still down (-5.3% 20-day ROC, crash radar 45 in warning) and the morning TSM stop showed the tape isn't clean. The one slice is already used, so I'm staying flat and only re-checking GOOGL, NVDA, and AVGO for a VWAP pullback if SPY turns up.",
+   "why": "SPY is still in a downtrend below its VWAP with a 45 crash-radar warning, and the one slice is already spent on a TSM stop. Strong single names like ANT and CRWV are tempting, but a choppy tape with an unconfirmed index doesn't justify a second slice, so I'm staying flat and only re-checking NVDA, M",
    "slices": 1,
    "target_pct": 0.4,
    "stop_pct": 0.3,
