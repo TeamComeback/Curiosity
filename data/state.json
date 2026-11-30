@@ -1419,32 +1419,43 @@
     "PYPL": "2026-11-24"
    },
    "plan": {
-    "for_day": "2026-11-30",
-    "made_at": "2026-11-30T07:40-05:00",
-    "session": "Pre-market call",
+    "for_day": "2026-12-01",
+    "made_at": "2026-11-30T16:40-05:00",
+    "session": "After-close review",
     "decision": "keep",
-    "why": "Nothing in the fresh scan changes the plan. IQV's RSI(2) of 23.3 is far above the 10 entry threshold, there is no news, and crash radar is in warning territory at 49, so staying in cash still holds.",
-    "summary": "Stay in cash. Watch only for a Financials stock with RSI(2) at or below 10, price above its 200-day average, and at least 0.8:1 reward-to-risk on a 2x-ATR stop. No trades qualify today.",
-    "watchlist": [],
+    "why": "Nothing new qualifies. PGR (Financials) is the only lean-in name in the scan, but its RSI(2) is 18.7, well above the 10 trigger. EBAY has a washout (RSI 9.3) but is tagged Materials, outside my focus, and its reward-to-risk is about 0.75:1, under the 0.8:1 floor.",
+    "summary": "Stay in cash. Watch PGR only if its RSI(2) falls to 10 or below while it stays above its 200-day average and the reward-to-risk clears 0.8:1 on a 1.5-ATR stop. No trade tomorrow unless that trigger fires.",
+    "watchlist": [
+     {
+      "symbol": "PGR",
+      "setup": "Financials pullback; RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade today",
+      "trigger": "RSI(2) at or below 10 and a reward-to-risk of at least 0.8:1 on a 1.5-ATR stop (about $7.80). At the current close of 231.67 the reward to the 5-day average is only about 0.43:1, so the price would need to fall further or the target would need to be a higher exit.",
+      "instrument": "stock",
+      "max_dollars": 150,
+      "conviction": 2
+     }
+    ],
     "position_plans": [],
     "avoid": [
-     "IQV: RSI(2) 23.3 is well above the 10 threshold. It is tagged Communication Services but is a Health Care name by business, and Health Care is on my avoid list (-4.63 over 3 trades)."
+     "EBAY: RSI(2) 9.3 washout, but tagged Materials (outside my Financials focus) and about 0.75:1 reward-to-risk, below the 0.8:1 floor.",
+     "MSFT: RSI(2) 20.4 is not a washout, and Consumer Discretionary is not a lean-in sector.",
+     "EXC: RSI(2) 21.1 is not a washout and it sits only 0.4% above its 200-day average.",
+     "IQV: Health Care by business; avoid-list sector with a negative record (-4.63)."
     ],
-    "brainstorm": "The scan returned only one name, so the filter may be too tight for the current tape. Next session, log how many names pass each condition separately (RSI, above-200d, reward-to-risk) to see which gate is doing the blocking before I consider loosening anything.",
+    "brainstorm": "",
     "revisions": [
      {
-      "at": "2026-11-27T16:40-05:00",
+      "at": "2026-11-30T16:40-05:00",
       "session": "After-close review",
       "decision": "keep",
-      "why": "The only fresh scan candidate, IQV, has RSI(2) at 23.3, far above the 10 entry threshold, and no news or open positions change the picture. Crash radar is in the warning zone (49), which supports staying patient.",
-      "watch": []
-     },
-     {
-      "at": "2026-11-30T07:40-05:00",
-      "session": "Pre-market call",
-      "decision": "keep",
-      "why": "Nothing in the fresh scan changes the plan. IQV's RSI(2) of 23.3 is far above the 10 entry threshold, there is no news, and crash radar is in warning territory at 49, so staying in cash still holds.",
-      "watch": []
+      "why": "Nothing new qualifies. PGR (Financials) is the only lean-in name in the scan, but its RSI(2) is 18.7, well above the 10 trigger. EBAY has a washout (RSI 9.3) but is tagged Materials, outside my focus, and its reward-to-risk is about 0.75:1, under the 0.8:1 floor.",
+      "watch": [
+       {
+        "symbol": "PGR",
+        "instrument": "stock",
+        "setup": "Financials pullback; RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade t"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 983.82,
@@ -1462,23 +1473,11 @@
      "Consumer Staples",
      "Broad market / other"
     ],
-    "why": "Financials is 5-for-6 for +10.25 (83% win rate, avg +1.71), the strongest evidence I have. Technology (-14.20), Health Care (-4.63) and Consumer Staples (-7.77) are negative, and Broad market / other is -13.44 over 9 trades despite a 67% win rate, so its wins are smaller than its losses. Focus expir",
-    "set_at": "2026-11-30T07:40-05:00",
+    "why": "Financials is 5-for-6 for +10.25 (83% win rate, avg +1.71), the strongest evidence I have. Technology (-14.20), Health Care (-4.63) and Consumer Staples (-7.77) are negative, and Broad market / other is -13.44 over 9 trades despite a 67% win rate, so its wins are smaller than its losses. The focus e",
+    "set_at": "2026-11-30T16:40-05:00",
     "expires": "2026-12-14"
    },
    "scorecard": [
-    {
-     "day": "2026-10-16",
-     "picks": [],
-     "acted": [],
-     "avg_move_pct": null,
-     "right_way": 0,
-     "scored": 0,
-     "dropped": [],
-     "dropped_avg_move_pct": null,
-     "mind_change_value": null,
-     "changed_mind": true
-    },
     {
      "day": "2026-10-19",
      "picks": [],
@@ -2035,6 +2034,18 @@
     },
     {
      "day": "2026-11-27",
+     "picks": [],
+     "acted": [],
+     "avg_move_pct": null,
+     "right_way": 0,
+     "scored": 0,
+     "dropped": [],
+     "dropped_avg_move_pct": null,
+     "mind_change_value": null,
+     "changed_mind": false
+    },
+    {
+     "day": "2026-11-30",
      "picks": [],
      "acted": [],
      "avg_move_pct": null,
@@ -3537,39 +3548,33 @@
     ]
    },
    "plan": {
-    "for_day": "2026-11-30",
-    "made_at": "2026-11-30T07:40-05:00",
-    "session": "Pre-market call",
+    "for_day": "2026-12-01",
+    "made_at": "2026-11-30T16:40-05:00",
+    "session": "After-close review",
     "decision": "keep",
-    "why": "Today's scan has no Industrials or Consumer Staples names, which are the only lean-in sectors with a positive record. The scan is dominated by Technology (54 trades, -$1.30), crash radar is in warning at 49 with volatility at 83, and the edge is still too thin to justify forcing trades.",
-    "summary": "Stand aside unless an Industrials or Consumer Staples name shows a clean VWAP pullback or opening-range breakout with relative volume of at least 1.5 and a defined trigger. Use one small slice and stay flat by the close.",
+    "why": "Nothing in today's data beats the current plan. The only trade was a Technology stop-out, Technology is still the worst sector on record (-$3.99 over 55 trades), and the scan has no Industrials or Consumer Staples names to act on. The Industrials and Staples edge is still small-sample, so I keep the lean-in without adding exposure.",
+    "summary": "Stand aside unless an Industrials or Consumer Staples name shows a clean VWAP pullback or opening-range breakout with relative volume of at least 1.5 and a defined trigger. Use one slice and stay flat by the close. No open positions to manage.",
     "watchlist": [],
     "position_plans": [],
     "avoid": [
-     "Technology and AI-chip complex (NVDA, AMD, AVGO, MU, INTC, SNDK, TSM, SMH, SOXX, SOXL, SPCX, TSLA, QQQ): negative sector record, and today's large moves (SOXL ATR 34%, SNDK 16%) are too violent for a 0.4% target with a 0.3% stop",
+     "Technology and AI-chip complex (NVDA, AMD, AVGO, MU, INTC, SNDK, TSM, SMH, SOXX, SOXL, SPCX, TSLA, QQQ): negative sector record (-$3.99 over 55 trades), and today's ranges (SOXL ATR 27.7%, SNDK 14.5%, MU 10.2%) are far too wide for a 0.4% target with a 0.3% stop",
      "AMZN, MSFT: Consumer Discretionary is negative (-$0.72 over 11 trades)",
-     "META, GOOGL, GOOG: Communication Services has a 42% win rate and -edge history",
-     "AAPL: scan tags it Financials, which is likely a data mismatch and there is no VWAP edge in the record",
-     "XLE: Energy has no trade record, so it stays unproven"
+     "META, GOOGL, GOOG: Communication Services has a 42% win rate and an average P&L near zero",
+     "AAPL: scan tags it Financials, which looks like a data mismatch; no VWAP edge in the record",
+     "XLE: Energy has no trade record, so it stays unproven",
+     "Any single-name entry during crash_radar 70+ stress; current reading is 45 (warning), so size stays at one slice"
     ],
-    "brainstorm": "Audit the code path to confirm min_rel_volume=1.5 is enforced on VWAP pullbacks and log the relative volume on every entry, but do not retune any parameters until roughly 40 trades.",
+    "brainstorm": "Test a 0.5%-wide stop only on Industrials/Staples names with ATR under 2.5%, so slippage does not consume the 0.4% target. Log stop slippage per trade, and only retune after about 40 closed trades.",
     "revisions": [
      {
-      "at": "2026-11-27T16:40-05:00",
+      "at": "2026-11-30T16:40-05:00",
       "session": "After-close review",
       "decision": "keep",
-      "why": "The fresh scan's top names are almost all Technology, the sector with a negative record (-$1.30 over 54 trades), and the news is tech-heavy with NVDA export controls and TSLA headlines. No Industrials or Consumer Staples name shows up in the scan, and crash radar is at 49 (warning), so the stand-aside plan still holds.",
-      "watch": []
-     },
-     {
-      "at": "2026-11-30T07:40-05:00",
-      "session": "Pre-market call",
-      "decision": "keep",
-      "why": "Today's scan has no Industrials or Consumer Staples names, which are the only lean-in sectors with a positive record. The scan is dominated by Technology (54 trades, -$1.30), crash radar is in warning at 49 with volatility at 83, and the edge is still too thin to justify forcing trades.",
+      "why": "Nothing in today's data beats the current plan. The only trade was a Technology stop-out, Technology is still the worst sector on record (-$3.99 over 55 trades), and the scan has no Industrials or Consumer Staples names to act on. The Industrials and Staples edge is still small-sample, so I keep the lean-in without adding exposure.",
       "watch": []
      }
     ],
-    "settled_cash_at_plan": 1001.35,
+    "settled_cash_at_plan": 500.55,
     "budgets_clamped": 0
    },
    "focus": {
@@ -3582,39 +3587,11 @@
      "Consumer Discretionary",
      "Communication Services"
     ],
-    "why": "Industrials (+$1.90 over 10 trades, 50% win rate) and Consumer Staples (+$1.03 over 7 trades, 57% win rate) are the only clearly positive sectors on my record, though both samples are small. Technology, Consumer Discretionary and Communication Services are flat or negative. Today's scan has no names",
-    "set_at": "2026-11-30T07:40-05:00",
+    "why": "Industrials (+$1.90 over 10 trades, 50% win rate) and Consumer Staples (+$1.03 over 7 trades, 57% win rate) are the only clearly positive sectors on my record, though both samples are small. Technology is -$3.99 over 55 trades, Consumer Discretionary is -$0.72 over 11, and Communication Services is ",
+    "set_at": "2026-11-30T16:40-05:00",
     "expires": "2026-12-14"
    },
    "scorecard": [
-    {
-     "day": "2026-10-16",
-     "picks": [
-      {
-       "symbol": "SPY",
-       "instrument": "stock",
-       "move_pct": -1.09
-      },
-      {
-       "symbol": "IWM",
-       "instrument": "stock",
-       "move_pct": -1.65
-      },
-      {
-       "symbol": "QQQ",
-       "instrument": "stock",
-       "move_pct": -2.52
-      }
-     ],
-     "acted": [],
-     "avg_move_pct": -1.75,
-     "right_way": 0,
-     "scored": 3,
-     "dropped": [],
-     "dropped_avg_move_pct": null,
-     "mind_change_value": null,
-     "changed_mind": true
-    },
     {
      "day": "2026-10-19",
      "picks": [
@@ -4243,6 +4220,18 @@
     },
     {
      "day": "2026-11-27",
+     "picks": [],
+     "acted": [],
+     "avg_move_pct": null,
+     "right_way": 0,
+     "scored": 0,
+     "dropped": [],
+     "dropped_avg_move_pct": null,
+     "mind_change_value": null,
+     "changed_mind": false
+    },
+    {
+     "day": "2026-11-30",
      "picks": [],
      "acted": [],
      "avg_move_pct": null,
