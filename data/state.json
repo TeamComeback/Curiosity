@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.28,
+     "mark": 0.24,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.015
+     "exit_half_spread": 0.035
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passed on the TLT 80/79 bull put: it duplicates the open 80/79 spread at the same expiry, and crash radar is 48 (warning) with SPY below its 200-day. Hold the existing position under default exits and look for a non-duplicate rich-vol setup on another underlying once crash radar drops below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on the TLT 79.5/78.5 bull put: it would stack a second same-expiry TLT spread on the open 80/79, crash radar is 47 with SPY below its 200-day, and I'm holding a single contract under the 80.0 underlying stop and default exits."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Passing on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Passed on the only candidate: it is TLT, which duplicates the open TLT bull put and would be blocked. Crash radar is 44 (warning) with SPY below its 200-day. Holding the existing spread under default exits. Next entry needs a rich-vol setup on a non-TLT underlying, ideally with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 82.0,
+   "min_trade_seen": 85.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 734.06
+     "last": 733.29
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 734.06
+     "last": 733.29
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 734.06
+     "last": 733.29
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.11,
+     "mark": 1.08,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.84,
+     "exit_half_spread": 1.855,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2921,7 +2921,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.86,
+     "mark": 0.85,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.93,
+     "exit_half_spread": 2.935,
      "peak_mark": 1.09
     }
    },
@@ -3518,16 +3518,14 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T13:08-05:00",
+    "made_at": "2026-11-30T13:38-05:00",
     "watch": [
      "NVDA",
      "MU",
-     "AVGO",
-     "GOOGL",
-     "QQQ"
+     "AVGO"
     ],
-    "aggression": "defensive",
-    "why": "SPY has turned up and the crash radar is calm at 38, so I'm moving from stand-down to defensive. The one slice was spent on a stopped TSM trade, so I'm adding a second, and I'm limiting new entries to VWAP bounces at half size in strong leaders like NVDA, MU, and AVGO.",
+    "aggression": "stand_down",
+    "why": "SPY is still in a down trend with 20-day momentum at -5.3% and the crash radar in warning at 44, and the only trade today was stopped out. Most leaders are trading below their 1-minute trend with no live setups, so I'm standing down and keeping the leaders on watch for a clean VWAP reclaim later.",
     "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
