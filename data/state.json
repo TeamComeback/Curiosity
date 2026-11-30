@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.36,
+     "mark": 0.32,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.04
+     "exit_half_spread": 0.02
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passing on the TLT 79.5/78.5 duplicate kept risk low, but the firm still has zero realized wins. Next, look for a rich-vol setup on a different underlying once crash radar is below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on the TLT 79.5/78.5 bull put again: it stacks a second same-expiry TLT spread on the open 78/77, SPY is in a downtrend, and crash radar is 47 (warning). Wait for a non-duplicate rich-vol setup on a different underlying, or for crash radar below 40."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Only candidate duplicates the open TLT bull put, which the system blocks. Holding under default exits (mark 0.36 vs 0.20 entry, stop near 0.40). Next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Only candidate duplicates the open TLT bull put, which the system blocks, and crash radar is 45 (warning) with SPY below its 200-day. Holding TLT under default exits; next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 80.0,
+   "min_trade_seen": 82.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 731.67
+     "last": 731.22
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.67
+     "last": 731.22
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.67
+     "last": 731.22
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.07,
+     "mark": 1.04,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.845,
+     "exit_half_spread": 1.815,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2921,7 +2921,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.83,
+     "mark": 0.79,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.9,
+     "exit_half_spread": 2.91,
      "peak_mark": 1.09
     }
    },
@@ -3518,20 +3518,18 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T11:07-05:00",
+    "made_at": "2026-11-30T11:37-05:00",
     "watch": [
-     "TSM",
-     "SOXX",
-     "NVDA",
      "GOOGL",
-     "MU"
+     "AVGO",
+     "NVDA"
     ],
-    "aggression": "defensive",
-    "why": "TSM and SOXX are showing live VWAP pullback bounces in uptrends, which is the setup defensive sizing suits given SPY is still down with crash radar at 45. NVDA, GOOGL and MU are trending up near VWAP and are the next candidates if they pull back cleanly.",
+    "aggression": "stand_down",
+    "why": "SPY is trending down with crash radar at 45, and most candidates are below VWAP on down 1-minute trends, so the tape is too choppy for scalping. The morning TSM stop also argues against adding risk, so I'm standing down and will re-check GOOGL and AVGO for a clean pullback before reconsidering.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 30
    },
    "scalp_day": {
     "date": "2026-11-30",
