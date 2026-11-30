@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-11-12T09:50:51-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AAPL",
-  "note": "VWAP pullback bounce skipped: 0.63x volume < 1.5x"
- },
- {
-  "time": "2026-11-12T09:52:53-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AMD",
-  "note": "VWAP pullback bounce skipped: 0.61x volume < 1.5x"
- },
- {
-  "time": "2026-11-12T09:52:53-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "TSM",
-  "note": "VWAP pullback bounce skipped: 0.52x volume < 1.5x"
- },
- {
-  "time": "2026-11-12T10:07:00-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-57%)"
- },
- {
-  "time": "2026-11-12T10:07:22-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.01)"
- },
- {
-  "time": "2026-11-12T10:08:45-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-98%) (tried 0.04, 0.03, 0.02, 0.01; mark 0.09, natural -3.94)"
- },
- {
   "time": "2026-11-12T10:09:04-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6054,5 +6012,53 @@
   "agent": "scalper",
   "note": "Pre-market call: keep. Today's scan has no Industrials or Consumer Staples names, which are the only lean-in sectors with a positive record. The scan is dominated by Technology (54 trades, -$1.30), crash radar is in warning at 49 with volatility at 83, and the edge is still too thin to justify forcing trades.",
   "symbol": ""
+ },
+ {
+  "time": "2026-11-30T09:35:27-05:00",
+  "type": "exit_unfilled",
+  "agent": "monkey",
+  "symbol": "DLTR",
+  "note": "random holding period over (6 days)"
+ },
+ {
+  "time": "2026-11-30T09:35:27-05:00",
+  "type": "close",
+  "agent": "monkey",
+  "symbol": "AMGN",
+  "qty": 0.178,
+  "entry": 470.904,
+  "exit": 472.186,
+  "pnl": 0.23,
+  "note": "random holding period over (3 days)",
+  "opened": "2026-11-27T10:07:22-05:00",
+  "confidence": 0,
+  "thesis": "Dart landed on AMGN"
+ },
+ {
+  "time": "2026-11-30T09:36:50-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.73)"
+ },
+ {
+  "time": "2026-11-30T09:38:12-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-76%) (tried 0.95, 0.63, 0.32, 0.01; mark 1.00, natural -1.68)"
+ },
+ {
+  "time": "2026-11-30T09:38:37-05:00",
+  "type": "unfilled",
+  "agent": "monkey",
+  "symbol": "ETHA"
+ },
+ {
+  "time": "2026-11-30T09:38:40-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "ANT, MU, SPCX, SNDK, CRWV",
+  "note": "stand_down: SPY is in a downtrend (-5.3% 20-day ROC) with crash radar at 45, and no candidate meets the overnight plan's Industrials or Staples requirement. ANT, MU, SPCX, SNDK and CRWV are on watch in case a clean breakout on at least 1.5x relative volume appears."
  }
 ]
