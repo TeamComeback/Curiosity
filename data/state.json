@@ -2073,7 +2073,7 @@
      "structure": "bull put spread",
      "expiry": "2026-12-24",
      "credit": 0.2,
-     "mark": 0.27,
+     "mark": 0.22,
      "entry": 0.2,
      "width": 1.0,
      "short_strike": 80.0,
@@ -2095,7 +2095,7 @@
       "dte": 30
      },
      "sector": "Consumer Staples",
-     "exit_half_spread": 0.02
+     "exit_half_spread": 0.035
     }
    },
    "status": "active",
@@ -2106,10 +2106,6 @@
    "peak": 1000.0,
    "max_dd": 0.1225,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passing on TLT 79.5/78.5 again: it stacks a second same-expiry TLT bull put on the open position, and crash radar is 48 (warning) with SPY below its 200-day. Hold the open spread under default exits and wait for a non-duplicate rich-vol setup or crash radar below 40."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on the TLT 79.5/78.5 bull put: it would stack a second same-expiry TLT spread on the open 78/77 position, which is the same directional bet on one name. Crash radar is 47 with SPY below its 200-day. Wait for a non-duplicate rich-vol setup on a different underlying."
@@ -2265,6 +2261,10 @@
     {
      "date": "2026-11-30",
      "note": "Passed on the only candidate: it is TLT again, which duplicates the open 80/79 bull put, and the sole candidate is not a new underlying. Keep the existing spread under default exits and look for a rich-vol setup on a different underlying."
+    },
+    {
+     "date": "2026-11-30",
+     "note": "Passed the only candidate (TLT 79/78 bull put). It duplicates the open TLT 80/79 spread, so it would be blocked and would concentrate risk in one underlying. Holding under default exits; next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "last_exits": {
@@ -2300,7 +2300,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 82.0,
+   "min_trade_seen": 85.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2762,7 +2762,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 733.465
+     "last": 734.34
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2778,7 +2778,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.465
+     "last": 734.34
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2794,7 +2794,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 733.465
+     "last": 734.34
     }
    },
    "status": "active",
@@ -2876,7 +2876,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.07,
+     "mark": 1.11,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2896,7 +2896,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.845,
+     "exit_half_spread": 1.84,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2921,7 +2921,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.8,
+     "mark": 0.82,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2941,7 +2941,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.925,
+     "exit_half_spread": 2.9,
      "peak_mark": 1.09
     }
    },
@@ -3518,12 +3518,12 @@
    ],
    "playbook": {
     "date": "2026-11-30",
-    "made_at": "2026-11-30T15:08-05:00",
+    "made_at": "2026-11-30T15:38-05:00",
     "watch": [
-     "ANT"
+     "AAPL"
     ],
     "aggression": "stand_down",
-    "why": "Only 40 minutes remain before the 3:50 flat time, and the one slice is already used by the morning TSM loss. The setup I'd want, a clean VWAP pullback, isn't present: EWZ is a lone bounce and is outside the Industrials/Staples plan, and ANT is 2.6% above VWAP and extended, so I'm standing down.",
+    "why": "Only about 12 minutes remain before the 3:50 PM flat time, which is too little room for a 15-minute hold, and the one slice is already spent on the morning TSM loss. AAPL shows a VWAP pullback but sits only 0.11% above VWAP with no clean trigger, so I'm standing down for the rest of the day.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
