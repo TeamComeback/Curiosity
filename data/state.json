@@ -27,10 +27,6 @@
    "notes": [
     {
      "date": "2026-11-20",
-     "note": "Passed on SA (Broad market/other, -$221 over 11 trades, SPY in a down trend) and GS (Consumer Discretionary, on the avoid list). No positions. Keep settled cash for Communication Services triggers: IBN above 35.06, DIS above 123.34, or a confirmed NFLX/SE put with a 30-60 DTE ask at or under budget."
-    },
-    {
-     "date": "2026-11-20",
      "note": "No trade today: both live candidates (SA, GS) sit in sectors my own record flags as losers, and SPY is in a downtrend with crash radar at 46. Stay in settled cash for a Communication Services trigger (IBN above 35.06 or DIS above 123.34 on 2.5x+ volume)."
     },
     {
@@ -184,6 +180,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed on CRMT: Broad market/other is on the avoid list (2-for-11, -$221 there), and the 0.45 stop is about 200% above the 0.15 price, too wide to size on $569. Keep cash settled for a Communication Services breakout or breakdown at 3x+ volume."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed on CRMT again: the 0.45 stop is about 183% above the 0.159 price, too wide to size on $569, and Broad market/other is on the avoid list. Keep cash settled for a Communication Services trigger at 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1220,10 +1220,6 @@
    "notes": [
     {
      "date": "2026-11-23",
-     "note": "15:07: all six candidates fail the 0.8:1 floor (best is EOG at about 0.43:1), SCHD is not a candidate so its 33.94 trigger can't be verified, and RSP is already closed. Hold the nine open stock positions to their stops and targets and keep the $138 settled cash."
-    },
-    {
-     "date": "2026-11-23",
      "note": "All six live candidates fail the 0.8:1 reward-to-risk floor (best is EOG at about 0.49:1 on the hints). SCHD is not a candidate, so its 33.94 trigger can't be verified. Hold the nine open stock positions to their stops and targets and keep the $138 settled cash."
     },
     {
@@ -1377,6 +1373,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed KO: RSI(2) 6.7 is a washout, but reward-to-risk is about 0.62:1 (1.68 to the 96.80 target vs 2.69 to the 92.43 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed all three candidates. KO is at about 0.80:1 on the hint target, but Consumer Staples is on the avoid list and the earlier KO check computed about 0.6:1. MCK (~0.43:1) and CAH (~0.69:1) fail the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup (PGR if it refreshes) that clears 0.8:1"
     }
    ],
    "last_exits": {
@@ -2747,7 +2747,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 736.5
+     "last": 736.36
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2763,7 +2763,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 736.5
+     "last": 736.36
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2779,7 +2779,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 736.5
+     "last": 736.36
     }
    },
    "status": "active",
@@ -2915,7 +2915,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.155,
+     "exit_half_spread": 2.21,
      "peak_mark": 1.09
     }
    },
@@ -3486,17 +3486,17 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T10:07-05:00",
+    "made_at": "2026-12-01T10:37-05:00",
     "watch": [
+     "NVDA",
      "AMZN",
-     "GOOGL",
      "META",
+     "AMD",
      "AVGO",
-     "QQQ",
-     "AMD"
+     "QQQ"
     ],
     "aggression": "defensive",
-    "why": "Mega-cap tech names are trending up above their opening ranges with decent dollar volume, while SPY is still flat and choppy, so I'm moving off stand-down to defensive (VWAP bounces at half size only). The overnight PG/KO/GE plan doesn't match today's candidate list or volume, so I'm dropping it.",
+    "why": "Crash radar is calm and SPY and QQQ are trending up, but SPY is flat and equity is slightly down, so I'm keeping defensive sizing. I'm focusing on the liquid AI and mega-cap names that are above their opening ranges or showing VWAP pullbacks, and dropping the stale PG/KO/GE plan and the down-trendin",
     "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
@@ -3507,7 +3507,8 @@
     "equity": 998.66,
     "low_volume_skips": [
      "AMD",
-     "AVGO"
+     "AVGO",
+     "QQQ"
     ]
    },
    "plan": {
