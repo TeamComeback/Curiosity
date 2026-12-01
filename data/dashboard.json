@@ -949,6 +949,20 @@
  ],
  "journal": [
   {
+   "time": "2026-12-01T07:40:34-05:00",
+   "type": "plan",
+   "agent": "scalper",
+   "note": "Pre-market call: keep. Nothing in the fresh scan or news changes the core picture: Technology is still deeply negative on my record (-$3.99 over 55 trades), and the crash radar is in warning territory at 45. The Burry headline on KO adds some event risk, so I'm cutting its conviction, but I'm not rebuilding the plan. The sector tags also look unreliable (AAPL as Financials, MSFT as Consumer Discretionary), so the sector",
+   "symbol": "PG, KO, GE"
+  },
+  {
+   "time": "2026-12-01T07:40:22-05:00",
+   "type": "plan",
+   "agent": "meanrev",
+   "note": "Pre-market call: keep. Neither fresh-scan name is a washout: MSFT (RSI(2) 20.4) and EXC (21.1, only 0.4% above its 200-day) are far from the 10 entry. PGR is absent from today's scan, so the plan still rests on the older evening data and the Financials focus stays the strongest evidence I have.",
+   "symbol": "PGR"
+  },
+  {
    "time": "2026-11-30T20:10:26-05:00",
    "type": "plan",
    "agent": "scalper",
@@ -1371,19 +1385,6 @@
    "agent": "scalper",
    "note": "Pre-market call: keep. Today's scan has no Industrials or Consumer Staples names, which are the only lean-in sectors with a positive record. The scan is dominated by Technology (54 trades, -$1.30), crash radar is in warning at 49 with volatility at 83, and the edge is still too thin to justify forcing trades.",
    "symbol": ""
-  },
-  {
-   "time": "2026-11-30T07:40:13-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Pre-market call: keep. Nothing in the fresh scan changes the plan. IQV's RSI(2) of 23.3 is far above the 10 entry threshold, there is no news, and crash radar is in warning territory at 49, so staying in cash still holds.",
-   "symbol": ""
-  },
-  {
-   "time": "2026-11-27T17:30:15-05:00",
-   "type": "param_change",
-   "agent": "scalper",
-   "note": "target_pct: 0.5 -> 0.4 (Gains are peaking around 0.3-0.35% before reversing, and several time-limit exits sit near 0%. A 0.4% target against a 0.3% stop still gives a ~1.33 reward-to-risk, which breaks even at ~43% win rate,)"
   }
  ],
  "reviews": [
@@ -3453,16 +3454,16 @@
   },
   "meanrev": {
    "for_day": "2026-12-01",
-   "made_at": "2026-11-30T20:10-05:00",
-   "session": "Evening check-in",
+   "made_at": "2026-12-01T07:40-05:00",
+   "session": "Pre-market call",
    "decision": "keep",
-   "why": "Today's scan has no new qualifying setup. PGR's RSI(2) is 18.7, well above the 10 trigger, and EBAY's washout (RSI 9.3) is in Materials, outside my Financials focus, with about 0.75:1 reward-to-risk, below the 0.8:1 floor. Crash radar is at warning (45), which argues against loosening rules.",
-   "summary": "Stay in cash. Watch PGR only if RSI(2) drops to 10 or below while it stays above its 200-day average and reward-to-risk clears 0.8:1 on a 1.5-ATR stop. No trade tomorrow unless that trigger fires.",
+   "why": "Neither fresh-scan name is a washout: MSFT (RSI(2) 20.4) and EXC (21.1, only 0.4% above its 200-day) are far from the 10 entry. PGR is absent from today's scan, so the plan still rests on the older evening data and the Financials focus stays the strongest evidence I have.",
+   "summary": "Stay in cash. Act only if PGR (or another Financials name above its 200-day) prints RSI(2) at or below 10 with at least 0.8:1 reward-to-risk on a 1.5-ATR stop, and crash radar stays under 70. Otherwise no trade.",
    "watchlist": [
     {
      "symbol": "PGR",
-     "setup": "Financials pullback; RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade (Nov 30), KBW raised target to $264",
-     "trigger": "RSI(2) at or below 10 with reward-to-risk of at least 0.8:1 on a 1.5-ATR stop (about $7.80); at the 231.67 close the reward to the 5-day average (235.02) is only about 0.43:1, so the setup needs a lower price or a higher target",
+     "setup": "Financials pullback; last seen RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade (Nov 30), KBW target $264. Not in today's scan, so refresh before acting.",
+     "trigger": "RSI(2) at or below 10 on fresh daily data, with reward to the 5-day average at least 0.8x a 1.5-ATR stop (about $7.80). At 231.67 the reward is only about 0.43:1, so it needs a lower entry or a higher target.",
      "instrument": "stock",
      "max_dollars": 150,
      "conviction": 2
@@ -3470,13 +3471,13 @@
    ],
    "position_plans": [],
    "avoid": [
-    "EBAY: RSI(2) 9.3 washout, but Materials is outside my Financials focus and reward-to-risk is about 0.75:1, below the 0.8:1 floor",
-    "MSFT: RSI(2) 20.4 is not a washout; Consumer Discretionary is not a lean-in sector",
-    "EXC: RSI(2) 21.1 is not a washout and it sits only 0.4% above its 200-day average",
-    "Technology, Energy, Health Care, Consumer Staples, Broad market / other: avoid-list sectors with negative or weak records",
-    "Trading into crash radar stress (70+) or a broad break below the 200-day average"
+    "MSFT: RSI(2) 20.4 is not a washout, and Consumer Discretionary is not a lean-in sector.",
+    "EXC: RSI(2) 21.1 is not a washout, and it sits only 0.4% above its 200-day average.",
+    "EBAY: washout, but Materials is outside the Financials focus and reward-to-risk is about 0.75:1, below the floor.",
+    "Technology, Energy, Health Care, Consumer Staples, Broad market / other: negative or weak records.",
+    "Any trade while crash radar is 70+ or the broad market breaks below its 200-day average (SPY is currently -0.2% vs its 200-day, so that line is close)."
    ],
-   "brainstorm": "Test whether a 5-day-average target is too tight for Financials RSI(2) setups; compare exits at the 5-day average versus RSI(2) above 70 using the 5-day hold cap, but only after more closed trades.",
+   "brainstorm": "Test a 3-day max hold on Financials setups only, since the weekly note says shorter holds may fix the payoff asymmetry. Log it as an experiment, not a rule change.",
    "revisions": [
     {
      "at": "2026-11-30T16:40-05:00",
@@ -3501,6 +3502,19 @@
        "symbol": "PGR",
        "instrument": "stock",
        "setup": "Financials pullback; RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade ("
+      }
+     ]
+    },
+    {
+     "at": "2026-12-01T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "keep",
+     "why": "Neither fresh-scan name is a washout: MSFT (RSI(2) 20.4) and EXC (21.1, only 0.4% above its 200-day) are far from the 10 entry. PGR is absent from today's scan, so the plan still rests on the older evening data and the Financials focus stays the strongest evidence I have.",
+     "watch": [
+      {
+       "symbol": "PGR",
+       "instrument": "stock",
+       "setup": "Financials pullback; last seen RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley d"
       }
      ]
     }
@@ -3630,11 +3644,11 @@
   },
   "scalper": {
    "for_day": "2026-12-01",
-   "made_at": "2026-11-30T20:10-05:00",
-   "session": "Evening check-in",
+   "made_at": "2026-12-01T07:40-05:00",
+   "session": "Pre-market call",
    "decision": "keep",
-   "why": "Today's only trade was a TSM stop (-$2.69), and the Technology-heavy scan is too wide for a 0.4% target with a 0.3% stop. The Industrials and Consumer Staples edge is still small but is the only positive evidence I have, so the plan holds.",
-   "summary": "Stand aside from the Technology/AI complex and stay at one 125-dollar slice. Look only for Consumer Staples or Industrials names with a VWAP pullback or opening-range breakout on at least 1.5x relative volume. Stay flat by the close and use the 0.4% target, 0.3% stop, and 45-minute time limit.",
+   "why": "Nothing in the fresh scan or news changes the core picture: Technology is still deeply negative on my record (-$3.99 over 55 trades), and the crash radar is in warning territory at 45. The Burry headline on KO adds some event risk, so I'm cutting its conviction, but I'm not rebuilding the plan. The sector tags also look unreliable (AAPL as Financials, MSFT as Consumer Discretionary), so the sector",
+   "summary": "Stand aside from Technology and the AI complex. Keep one 125-dollar slice and look only at PG, KO and GE for a VWAP pullback or opening-range breakout on at least 1.5x relative volume. Use the 0.4% target, 0.3% stop and 45-minute limit, and be flat by the close.",
    "watchlist": [
     {
      "symbol": "PG",
@@ -3647,10 +3661,10 @@
     {
      "symbol": "KO",
      "setup": "Consumer Staples opening-range breakout",
-     "trigger": "Break above the first 15-minute high on at least 1.5x relative volume, with price still above VWAP",
+     "trigger": "Break above the first 15-minute high on at least 1.5x relative volume, with price still above VWAP; skip if the opening range is already wide from Burry-headline volatility",
      "instrument": "stock",
      "max_dollars": 125,
-     "conviction": 2
+     "conviction": 1
     },
     {
      "symbol": "GE",
@@ -3663,14 +3677,14 @@
    ],
    "position_plans": [],
    "avoid": [
-    "TSM: stopped out today (-0.49%) and it is in the Technology sector with a negative record",
-    "NVDA, AVGO, MU, SNDK, SOXL, SPCX, AMD: the news flow is bullish, but Technology is -$3.99 over 55 trades and these ranges are too wide for the target and stop; chasing headlines has no edge on my record",
+    "TSM: stopped out today (-0.49%) in Technology, which has a negative record",
+    "NVDA, AVGO, MU, SNDK, SOXL, SPCX, AMD, INTC, SMH, SOXX: Technology is -$3.99 over 55 trades, and these ranges are too wide for a 0.4% target and 0.3% stop; bullish headlines are not an edge on my record",
     "AMZN, MSFT: Consumer Discretionary is negative over 11 trades",
     "META, GOOGL, GOOG: Communication Services is near breakeven with a 42% win rate",
-    "AAPL: scan tags it Financials, which conflicts with the usual classification, so I will not trade it until the mismatch is resolved",
-    "Any entry while crash_radar is 70 or higher; the current reading is 45, so keep size at one slice"
+    "AAPL: scan tags it Financials, which conflicts with its usual classification, so I'm not trading it until the mismatch is resolved",
+    "Any entry while crash_radar is 70 or higher; current reading is 45, so keep size at one slice"
    ],
-   "brainstorm": "Log relative volume on every fill and confirm the 1.5x minimum is enforced on VWAP pullbacks. If the Staples/Industrials record stays positive over the next 15 or more trades, consider adding one slice.",
+   "brainstorm": "Stops fill at about -0.35% against a 0.30% setting. Once there are 40 or more trades, test a 0.35% stop so the stated risk matches actual fills. Don't change it before then.",
    "revisions": [
     {
      "at": "2026-11-30T16:40-05:00",
@@ -3701,9 +3715,32 @@
        "setup": "Industrials VWAP pullback in a trending name"
       }
      ]
+    },
+    {
+     "at": "2026-12-01T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "keep",
+     "why": "Nothing in the fresh scan or news changes the core picture: Technology is still deeply negative on my record (-$3.99 over 55 trades), and the crash radar is in warning territory at 45. The Burry headline on KO adds some event risk, so I'm cutting its conviction, but I'm not rebuilding the plan. The sector tags also look unreliable (AAPL as Financials, MSFT as Consumer Discretionary), so the sector",
+     "watch": [
+      {
+       "symbol": "PG",
+       "instrument": "stock",
+       "setup": "Consumer Staples VWAP pullback bounce in an uptrend"
+      },
+      {
+       "symbol": "KO",
+       "instrument": "stock",
+       "setup": "Consumer Staples opening-range breakout"
+      },
+      {
+       "symbol": "GE",
+       "instrument": "stock",
+       "setup": "Industrials VWAP pullback in a trending name"
+      }
+     ]
     }
    ],
-   "settled_cash_at_plan": 500.55,
+   "settled_cash_at_plan": 998.66,
    "budgets_clamped": 0
   }
  },
@@ -3863,11 +3900,6 @@
  },
  "calendar": [
   {
-   "date": "2026-11-27",
-   "open": "09:30",
-   "close": "13:00"
-  },
-  {
    "date": "2026-11-30",
    "open": "09:30",
    "close": "16:00"
@@ -3944,6 +3976,11 @@
   },
   {
    "date": "2026-12-21",
+   "open": "09:30",
+   "close": "16:00"
+  },
+  {
+   "date": "2026-12-22",
    "open": "09:30",
    "close": "16:00"
   }
@@ -4242,9 +4279,9 @@
     "Consumer Staples",
     "Broad market / other"
    ],
-   "why": "Financials is 5-for-6 for +10.25 (83% win rate, avg +1.71), the strongest evidence I have. Technology (-14.20), Health Care (-4.63) and Consumer Staples (-7.77) are negative, and Broad market / other is -13.44 over 9 trades despite a 67% win rate, so its wins are smaller than its losses. Focus expir",
-   "set_at": "2026-11-30T20:10-05:00",
-   "expires": "2026-12-14"
+   "why": "Financials is 5 wins in 6 trades (+10.25, avg +1.71), the only clearly positive sector with real sample size. Technology (-14.20), Health Care (-4.63) and Consumer Staples (-7.77) are negative, and Broad market / other is -13.44 over 9 trades despite a 67% win rate, so its wins are smaller than its ",
+   "set_at": "2026-12-01T07:40-05:00",
+   "expires": "2026-12-15"
   },
   "volsell": {
    "lean_in": [],
@@ -4270,9 +4307,9 @@
     "Consumer Discretionary",
     "Communication Services"
    ],
-   "why": "Industrials (+$1.90 over 10 trades, 50% win rate) and Consumer Staples (+$1.03 over 7 trades, 57% win rate) are the only clearly positive sectors on my record, though the samples are small. Technology is -$3.99 over 55 trades, Consumer Discretionary is -$0.72 over 11, and Communication Services is r",
-   "set_at": "2026-11-30T20:10-05:00",
-   "expires": "2026-12-14"
+   "why": "Industrials (+$1.90 over 10 trades, 50% win rate) and Consumer Staples (+$1.03 over 7 trades, 57% win rate) are the only clearly positive sectors, though the samples are small. Technology (-$3.99 over 55), Consumer Discretionary (-$0.72 over 11) and Communication Services (42% win rate) are negative",
+   "set_at": "2026-12-01T07:40-05:00",
+   "expires": "2026-12-15"
   }
  },
  "sector_stats": {
@@ -4620,5 +4657,5 @@
   "core_size": 500
  },
  "recap_updated": "2026-11-30T16:40-05:00",
- "plans_updated": "2026-11-30T20:10-05:00"
+ "plans_updated": "2026-12-01T07:40-05:00"
 }

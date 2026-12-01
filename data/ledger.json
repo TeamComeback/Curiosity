@@ -24920,5 +24920,57 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-01T07:40:22-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-01",
+  "decision": "keep",
+  "why": "Neither fresh-scan name is a washout: MSFT (RSI(2) 20.4) and EXC (21.1, only 0.4% above its 200-day) are far from the 10 entry. PGR is absent from today's scan, so the plan still rests on the older evening data and the Financials focus stays the strongest evidence I have.",
+  "summary": "Stay in cash. Act only if PGR (or another Financials name above its 200-day) prints RSI(2) at or below 10 with at least 0.8:1 reward-to-risk on a 1.5-ATR stop, and crash radar stays under 70. Otherwise no trade.",
+  "watchlist": [
+   {
+    "symbol": "PGR",
+    "setup": "Financials pullback; last seen RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade (Nov 30), KBW target $264. Not in today's scan, so refresh before acting.",
+    "trigger": "RSI(2) at or below 10 on fresh daily data, with reward to the 5-day average at least 0.8x a 1.5-ATR stop (about $7.80). At 231.67 the reward is only about 0.43:1, so it needs a lower entry or a higher target.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-01T07:40:34-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-01",
+  "decision": "keep",
+  "why": "Nothing in the fresh scan or news changes the core picture: Technology is still deeply negative on my record (-$3.99 over 55 trades), and the crash radar is in warning territory at 45. The Burry headline on KO adds some event risk, so I'm cutting its conviction, but I'm not rebuilding the plan. The sector tags also look unreliable (AAPL as Financials, MSFT as Consumer Discretionary), so the sector",
+  "summary": "Stand aside from Technology and the AI complex. Keep one 125-dollar slice and look only at PG, KO and GE for a VWAP pullback or opening-range breakout on at least 1.5x relative volume. Use the 0.4% target, 0.3% stop and 45-minute limit, and be flat by the close.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend",
+    "trigger": "Price pulls back to VWAP on at least 1.5x relative volume and holds above it on the next 1-minute bar",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "KO",
+    "setup": "Consumer Staples opening-range breakout",
+    "trigger": "Break above the first 15-minute high on at least 1.5x relative volume, with price still above VWAP; skip if the opening range is already wide from Burry-headline volatility",
+    "instrument": "stock",
+    "conviction": 1
+   },
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name",
+    "trigger": "Pullback to VWAP that holds with at least 1.5x relative volume",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
