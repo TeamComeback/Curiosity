@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:37-05:00",
+ "updated": "2026-12-01T10:45-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 952.49,
+   "equity": 954.72,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.95,
-   "progress_pct": 9.52,
+   "progress_pct": 9.55,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.44,
+   "risk_adj": -0.42,
    "notes": [],
    "thesis_review": null
   },
@@ -295,15 +295,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 998.66,
-   "cash": 998.66,
-   "available": 998.66,
+   "equity": 998.64,
+   "cash": 748.93,
+   "available": 748.93,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
    "progress_pct": 9.99,
-   "open": 0,
+   "open": 1,
    "closed": 100,
    "win_rate": 45.0,
    "max_dd_pct": 0.8,
@@ -818,10 +818,10 @@
     "trend": 569.02,
     "meanrev": 983.82,
     "volsell": 866.0,
-    "baseline": 952.49,
+    "baseline": 954.72,
     "monkey": 814.04,
     "blackswan": -391.26,
-    "scalper": 998.66,
+    "scalper": 998.64,
     "hyper": 999.71
    }
   }
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 736.36,
+   "last": 738.09,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 736.36,
+   "last": 738.09,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 736.36,
+   "last": 738.09,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -936,9 +936,51 @@
    "realized": null,
    "play": "weak_stock",
    "width": 5.0
+  },
+  {
+   "agent": "scalper",
+   "position_id": "pos-0f809d5c01",
+   "kind": "stock",
+   "symbol": "NVDA",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 1.5709,
+   "entry": 158.97,
+   "last": 158.96,
+   "mark": null,
+   "stop": 158.44,
+   "expiry": null,
+   "opened": "2026-12-01T10:45:13-05:00",
+   "thesis": "VWAP pullback bounce on NVDA: 1.66x volume, +0.70% vs VWAP; target +0.4%, stop -0.3%",
+   "confidence": 3,
+   "cost": 249.73,
+   "realized": null,
+   "play": "scalp",
+   "width": null
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T10:45:13-05:00",
+   "type": "open",
+   "agent": "scalper",
+   "symbol": "NVDA",
+   "instrument": "stock",
+   "qty": 1.5709,
+   "price": 158.97,
+   "cost": 249.73,
+   "stop": 158.44,
+   "thesis": "VWAP pullback bounce on NVDA: 1.66x volume, +0.70% vs VWAP; target +0.4%, stop -0.3%",
+   "confidence": 3
+  },
+  {
+   "time": "2026-12-01T10:43:11-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "NVDA",
+   "note": "VWAP pullback bounce skipped: 1.34x volume < 1.5x"
+  },
   {
    "time": "2026-12-01T10:37:06-05:00",
    "type": "playbook",
@@ -1355,20 +1397,6 @@
    "agent": "scalper",
    "symbol": "MU",
    "note": "VWAP pullback bounce skipped: 1.19x volume < 1.5x"
-  },
-  {
-   "time": "2026-11-30T11:07:56-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "TSM, SOXX, NVDA, GOOGL, MU",
-   "note": "defensive: TSM and SOXX are showing live VWAP pullback bounces in uptrends, which is the setup defensive sizing suits given SPY is still down with crash radar at 45. NVDA, GOOGL and MU are trending up near VWAP and are the next candidates if they pull back cleanly."
-  },
-  {
-   "time": "2026-11-30T11:07:48-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.07)"
   }
  ],
  "reviews": [
@@ -4194,7 +4222,7 @@
   }
  },
  "compliance_today": {
-  "approved": 0,
+  "approved": 1,
   "denied": 0,
   "last_denied": null
  },
