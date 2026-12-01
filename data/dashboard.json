@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:07-05:00",
+ "updated": "2026-12-01T11:37-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "up",
-  "spy_vs_sma200_pct": 0.6,
+  "spy_vs_sma200_pct": 0.7,
   "spy_roc20_pct": -3.1,
   "crash_radar": 34
  },
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-01",
+     "note": "Passed KO (about 0.81:1), MCK (about 0.54:1) and CAH (about 0.87:1). All three are Consumer Staples, which is on the avoid list after -7.77, and KO and CAH only just touch the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1, such as PGR on a refreshed "
+    },
+    {
+     "date": "2026-12-01",
      "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
     },
     {
      "date": "2026-12-01",
      "note": "Passed all three candidates. KO is at about 0.80:1 on the hint target, but Consumer Staples is on the avoid list and the earlier KO check computed about 0.6:1. MCK (~0.43:1) and CAH (~0.69:1) fail the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup (PGR if it refreshes) that clears 0.8:1"
-    },
-    {
-     "date": "2026-12-01",
-     "note": "Passed KO: RSI(2) 6.7 is a washout, but reward-to-risk is about 0.62:1 (1.68 to the 96.80 target vs 2.69 to the 92.43 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1."
     }
    ],
    "thesis_review": null
@@ -166,15 +166,15 @@
    "notes": [
     {
      "date": "2026-12-01",
+     "note": "Passed XLF bull put: IV/RV 0.91 is below the 1.15 floor, so there is no rich-vol edge. Wait for IV/RV at or above 1.15 with calm crash radar; keep cash unspent until then."
+    },
+    {
+     "date": "2026-12-01",
      "note": "Passed XLF: IV/RV is 0.93, below my 1.15 floor, so there is no rich-vol edge even though crash radar is calm. Next entry needs IV/RV at or above 1.15 on a non-TLT underlying."
     },
     {
      "date": "2026-12-01",
      "note": "No candidates today, so no new entries. Holding the TLT 80/79 bull put under default exits (mark 0.35 vs 0.20 entry, stop near 0.40). The sector avoid list expires today and I'll reassess it with the next scan."
-    },
-    {
-     "date": "2026-11-30",
-     "note": "Passed the only candidate (TLT 79/78 bull put). It duplicates the open TLT 80/79 spread, so it would be blocked and would concentrate risk in one underlying. Holding under default exits; next entry needs a rich-vol setup on a non-TLT underlying with crash radar under 40."
     }
    ],
    "thesis_review": null
@@ -186,14 +186,14 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 955.05,
+   "equity": 955.51,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.96,
-   "progress_pct": 9.55,
+   "progress_pct": 9.56,
    "open": 3,
    "closed": 0,
    "win_rate": null,
@@ -818,7 +818,7 @@
     "trend": 569.02,
     "meanrev": 983.82,
     "volsell": 866.0,
-    "baseline": 955.05,
+    "baseline": 955.51,
     "monkey": 814.04,
     "blackswan": -393.26,
     "scalper": 997.37,
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 738.345,
+   "last": 738.7,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 738.345,
+   "last": 738.7,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 738.345,
+   "last": 738.7,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -939,6 +939,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T11:37:05-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "AMD, TSM, META, MU, SMH",
+   "note": "defensive: Crash radar is calm and SPY is in an uptrend, with AMD, TSM, META, MU, SMH, TSLA and INTC trading above their opening ranges and VWAP. I'm keeping defensive sizing and two slices, and widening the stop to 0.4% because the NVDA stop slipped past 0.35% and these names have wider intraday ranges."
+  },
+  {
+   "time": "2026-12-01T11:36:51-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.35)"
+  },
+  {
+   "time": "2026-12-01T11:36:30-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-95%) (tried 0.13, 0.09, 0.05, 0.01; mark 0.18, natural -0.77)"
+  },
   {
    "time": "2026-12-01T11:07:04-05:00",
    "type": "playbook",
@@ -1348,27 +1369,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.08)"
-  },
-  {
-   "time": "2026-11-30T12:06:26-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.77)"
-  },
-  {
-   "time": "2026-11-30T11:37:58-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "GOOGL, AVGO, NVDA",
-   "note": "stand_down: SPY is trending down with crash radar at 45, and most candidates are below VWAP on down 1-minute trends, so the tape is too choppy for scalping. The morning TSM stop also argues against adding risk, so I'm standing down and will re-check GOOGL and AVGO for a clean pullback before reconsidering."
-  },
-  {
-   "time": "2026-11-30T11:37:48-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-81%) (tried 0.74, 0.49, 0.25, 0.01; mark 0.79, natural -2.12)"
   }
  ],
  "reviews": [
@@ -3973,24 +3973,24 @@
   "now": {
    "score": 34,
    "tier": "calm",
-   "market_score": 42,
+   "market_score": 41,
    "economy_score": 13,
    "parts": {
     "trend": 35,
     "drawdown": 37,
     "volatility": 85,
-    "breadth": 46,
+    "breadth": 45,
     "credit": 47,
     "safety": 0,
     "economy": 13
    },
    "facts": {
     "spy_vs_sma50_pct": -2.4,
-    "spy_vs_sma200_pct": 0.6,
+    "spy_vs_sma200_pct": 0.7,
     "spy_off_high_pct": 5.5,
     "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 31.6,
-    "pct_above_50d": 46.5,
+    "pct_above_50d": 46.9,
     "breadth_sample": 514,
     "junk_vs_treasuries_20d_pct": -0.89,
     "havens_vs_spy_20d_pct": -0.4
@@ -4004,7 +4004,7 @@
     "junk_bond_spread_pct": 3.68,
     "sahm_indicator": 0.0
    },
-   "at": "2026-12-01T11:05-05:00"
+   "at": "2026-12-01T11:35-05:00"
   },
   "history": [
    {
@@ -4201,22 +4201,21 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-01",
-   "made_at": "2026-12-01T11:07-05:00",
+   "made_at": "2026-12-01T11:37-05:00",
    "watch": [
-    "NVDA",
     "AMD",
-    "AVGO",
-    "META",
     "TSM",
-    "SPY",
-    "QQQ",
-    "MU"
+    "META",
+    "MU",
+    "SMH",
+    "TSLA",
+    "INTC"
    ],
    "aggression": "defensive",
-   "why": "Crash radar is calm and SPY and QQQ are trending up, but the last NVDA stop cost about 0.54% against a 0.3% stop, so I'm widening the stop slightly and raising the target for a better reward-to-risk ratio. I'm keeping defensive sizing and two slices on liquid AI and mega-cap names above VWAP, and sk",
+   "why": "Crash radar is calm and SPY is in an uptrend, with AMD, TSM, META, MU, SMH, TSLA and INTC trading above their opening ranges and VWAP. I'm keeping defensive sizing and two slices, and widening the stop to 0.4% because the NVDA stop slipped past 0.35% and these names have wider intraday ranges.",
    "slices": 2,
-   "target_pct": 0.5,
-   "stop_pct": 0.35,
+   "target_pct": 0.6,
+   "stop_pct": 0.4,
    "max_hold_min": 40
   },
   "hyper": {

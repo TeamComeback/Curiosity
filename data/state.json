@@ -1222,10 +1222,6 @@
    "notes": [
     {
      "date": "2026-11-24",
-     "note": "No trade: all six live candidates fail the 0.8:1 reward-to-risk floor (COR ~0.18, ROP ~0.16, CAH ~0.26, MDT ~0.69, ABT ~0.15, COST ~0.44). BJ isn't in today's candidate list, so its trigger can't be verified. Hold the five stock positions to their stops and targets."
-    },
-    {
-     "date": "2026-11-24",
      "note": "No trade: MPC, PSX and VLO are Energy, my weakest sector, and fail the 0.8:1 floor (about 0.29, 0.19 and 0.18). BJ isn't in today's candidate list, so its trigger can't be checked. The positions list is empty, so the game plan's holds are stale. Keep the cash."
     },
     {
@@ -1379,6 +1375,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed KO (about 0.81:1), MCK (about 0.54:1) and CAH (about 0.87:1). All three are Consumer Staples, which is on the avoid list after -7.77, and KO and CAH only just touch the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1, such as PGR on a refreshed "
     }
    ],
    "last_exits": {
@@ -2095,10 +2095,6 @@
    "notes": [
     {
      "date": "2026-11-24",
-     "note": "Passing on the second same-expiry TLT bull put: it would double exposure to one name while the open spread is already under water (mark 0.29 vs 0.20 entry) and crash radar is 48 with SPY below its 200-day. Revisit when a non-duplicate rich-vol setup appears or crash radar falls below 40."
-    },
-    {
-     "date": "2026-11-24",
      "note": "Passing again on the TLT 79.5/78.5 bull put: it stacks a same-expiry TLT spread on the open position, which is already under water, with crash radar at 48. Next time a rich-vol setup on a different underlying appears with settled cash available, take it."
     },
     {
@@ -2252,6 +2248,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed XLF: IV/RV is 0.93, below my 1.15 floor, so there is no rich-vol edge even though crash radar is calm. Next entry needs IV/RV at or above 1.15 on a non-TLT underlying."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed XLF bull put: IV/RV 0.91 is below the 1.15 floor, so there is no rich-vol edge. Wait for IV/RV at or above 1.15 with calm crash radar; keep cash unspent until then."
     }
    ],
    "last_exits": {
@@ -2287,7 +2287,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 86.0,
+   "min_trade_seen": 68.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2749,7 +2749,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.345
+     "last": 738.7
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2765,7 +2765,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.345
+     "last": 738.7
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2781,7 +2781,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.345
+     "last": 738.7
     }
    },
    "status": "active",
@@ -2917,7 +2917,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.19,
+     "exit_half_spread": 2.15,
      "peak_mark": 1.09
     }
    },
@@ -3494,22 +3494,21 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T11:07-05:00",
+    "made_at": "2026-12-01T11:37-05:00",
     "watch": [
-     "NVDA",
      "AMD",
-     "AVGO",
-     "META",
      "TSM",
-     "SPY",
-     "QQQ",
-     "MU"
+     "META",
+     "MU",
+     "SMH",
+     "TSLA",
+     "INTC"
     ],
     "aggression": "defensive",
-    "why": "Crash radar is calm and SPY and QQQ are trending up, but the last NVDA stop cost about 0.54% against a 0.3% stop, so I'm widening the stop slightly and raising the target for a better reward-to-risk ratio. I'm keeping defensive sizing and two slices on liquid AI and mega-cap names above VWAP, and sk",
+    "why": "Crash radar is calm and SPY is in an uptrend, with AMD, TSM, META, MU, SMH, TSLA and INTC trading above their opening ranges and VWAP. I'm keeping defensive sizing and two slices, and widening the stop to 0.4% because the NVDA stop slipped past 0.35% and these names have wider intraday ranges.",
     "slices": 2,
-    "target_pct": 0.5,
-    "stop_pct": 0.35,
+    "target_pct": 0.6,
+    "stop_pct": 0.4,
     "max_hold_min": 40
    },
    "scalp_day": {
