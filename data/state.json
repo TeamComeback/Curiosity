@@ -27,10 +27,6 @@
    "notes": [
     {
      "date": "2026-11-20",
-     "note": "Passed on SA (Broad market/other, -$221 over 11 trades, and it is a 40-day breakdown in a down-trending SPY) and GS (Consumer Discretionary, avoid list). No open positions. Stay in settled cash for Communication Services triggers (IBN above 35.06, DIS above 123.34, NFLX/SE put confirmations)."
-    },
-    {
-     "date": "2026-11-20",
      "note": "Passed on SA (Broad market/other, -$221 over 11 trades, SPY in a down trend) and GS (Consumer Discretionary, on the avoid list). No positions. Keep settled cash for Communication Services triggers: IBN above 35.06, DIS above 123.34, or a confirmed NFLX/SE put with a 30-60 DTE ask at or under budget."
     },
     {
@@ -184,6 +180,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed on CRMT: Broad market/other is on the avoid list (2-for-11, -$221 there), and the 0.46 stop is about 177% above the 0.166 price, too wide to size on $569. Keep cash settled for a Communication Services breakout at 3x+ volume."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed on CRMT: Broad market/other is on the avoid list (2-for-11, -$221 there), and the 0.45 stop is about 200% above the 0.15 price, too wide to size on $569. Keep cash settled for a Communication Services breakout or breakdown at 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1220,10 +1220,6 @@
    "notes": [
     {
      "date": "2026-11-23",
-     "note": "14:37: all six candidates fail the 0.8:1 reward-to-risk floor (best is EOG at about 0.42:1), SCHD isn't a candidate so its 33.94 trigger can't be verified, and RSP already closed earlier. Hold the five open stock positions to their stops and targets and keep the $138 settled cash."
-    },
-    {
-     "date": "2026-11-23",
      "note": "15:07: all six candidates fail the 0.8:1 floor (best is EOG at about 0.43:1), SCHD is not a candidate so its 33.94 trigger can't be verified, and RSP is already closed. Hold the nine open stock positions to their stops and targets and keep the $138 settled cash."
     },
     {
@@ -1377,6 +1373,10 @@
     {
      "date": "2026-12-01",
      "note": "Pass on KO: RSI(2) 6.9 is a washout, but reward-to-risk is about 0.61:1 (1.64 to 96.81 target vs 2.69 risk to 92.48 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day clearing 0.8:1."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed KO: RSI(2) 6.7 is a washout, but reward-to-risk is about 0.62:1 (1.68 to the 96.80 target vs 2.69 to the 92.43 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -2080,68 +2080,17 @@
    ]
   },
   "volsell": {
-   "cash": 913.5,
-   "reserved": 100.0,
-   "positions": {
-    "pos-fc6fdcb7f0": {
-     "kind": "spread",
-     "symbol": "TLT",
-     "underlying": "TLT",
-     "qty": 1,
-     "legs": [
-      {
-       "symbol": "TLT261224P00080000",
-       "ratio_qty": "1",
-       "side": "sell",
-       "position_intent": "sell_to_open"
-      },
-      {
-       "symbol": "TLT261224P00079000",
-       "ratio_qty": "1",
-       "side": "buy",
-       "position_intent": "buy_to_open"
-      }
-     ],
-     "structure": "bull put spread",
-     "expiry": "2026-12-24",
-     "credit": 0.2,
-     "mark": 0.35,
-     "entry": 0.2,
-     "width": 1.0,
-     "short_strike": 80.0,
-     "long_strike": 79.0,
-     "cost": -19.0,
-     "play": "rich_vol",
-     "direction": "short_vol",
-     "stop": 0,
-     "atr": 0,
-     "opened": "2026-11-24T11:37:51-05:00",
-     "thesis": "TLT IV is 1.37x realized (15.3% vs 11.1%), so selling the 80/79 bull put for about 0.21 credit with 30 DTE and one contract risking $79 is a defined-risk bet on rich vol; crash radar is 48 with SPY in a downtrend, so I'm keeping size to one contract and taking the 0.15 credit floor.",
-     "confidence": 2,
-     "signals": {
-      "iv": 0.153,
-      "rv20": 0.111,
-      "iv_rv": 1.37,
-      "iv_rank": null,
-      "short_delta": -0.24,
-      "dte": 30
-     },
-     "sector": "Consumer Staples",
-     "exit_half_spread": 0.065
-    }
-   },
+   "cash": 866.0,
+   "reserved": 0.0,
+   "positions": {},
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 7,
+   "closed": 8,
    "wins": 1,
    "peak": 1000.0,
-   "max_dd": 0.1225,
+   "max_dd": 0.134,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Passed on the TLT 79.5/78.5 bull put: a second same-expiry TLT spread would double exposure to one name while crash radar is 48 and SPY is below its 200-day. Wait for a non-duplicate rich-vol setup on another underlying."
-    },
     {
      "date": "2026-11-24",
      "note": "Passing on the second same-expiry TLT bull put: it would double exposure to one name while the open spread is already under water (mark 0.29 vs 0.20 entry) and crash radar is 48 with SPY below its 200-day. Revisit when a non-duplicate rich-vol setup appears or crash radar falls below 40."
@@ -2297,12 +2246,16 @@
     {
      "date": "2026-12-01",
      "note": "No candidates today, so no new entries. Holding the TLT 80/79 bull put under default exits (mark 0.35 vs 0.20 entry, stop near 0.40). The sector avoid list expires today and I'll reassess it with the next scan."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed XLF: IV/RV is 0.93, below my 1.15 floor, so there is no rich-vol edge even though crash radar is calm. Next entry needs IV/RV at or above 1.15 on a non-TLT underlying."
     }
    ],
    "last_exits": {
     "XLF": "2026-11-04",
     "IWM": "2026-11-09",
-    "TLT": "2026-11-24"
+    "TLT": "2026-12-01"
    },
    "plan": {
     "for_day": "2026-11-18",
@@ -2332,7 +2285,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 85.0,
+   "min_trade_seen": 86.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2794,7 +2747,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 735.22
+     "last": 736.5
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2810,7 +2763,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 735.22
+     "last": 736.5
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2826,7 +2779,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 735.22
+     "last": 736.5
     }
    },
    "status": "active",
@@ -2897,7 +2850,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.18,
+     "mark": 0.2,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2917,7 +2870,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.905,
+     "exit_half_spread": 0.925,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2942,7 +2895,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.52,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2962,7 +2915,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.175,
+     "exit_half_spread": 2.155,
      "peak_mark": 1.09
     }
    },
@@ -3533,18 +3486,21 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T09:38-05:00",
+    "made_at": "2026-12-01T10:07-05:00",
     "watch": [
      "AMZN",
      "GOOGL",
-     "AAPL"
+     "META",
+     "AVGO",
+     "QQQ",
+     "AMD"
     ],
-    "aggression": "stand_down",
-    "why": "Most candidates are trending down or sitting below VWAP on thin dollar volume, and SPY's 0.29% range shows chop. The overnight PG/GE names aren't in today's candidate list, and KO's volume is too light to trade, so I'm standing down and will re-evaluate if the mega-cap uptrends (AMZN, GOOGL, AAPL) s",
-    "slices": 1,
+    "aggression": "defensive",
+    "why": "Mega-cap tech names are trending up above their opening ranges with decent dollar volume, while SPY is still flat and choppy, so I'm moving off stand-down to defensive (VWAP bounces at half size only). The overnight PG/KO/GE plan doesn't match today's candidate list or volume, so I'm dropping it.",
+    "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 40
    },
    "scalp_day": {
     "date": "2026-12-01",

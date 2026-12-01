@@ -1,31 +1,5 @@
 [
  {
-  "time": "2026-11-12T16:41:24-05:00",
-  "type": "plan",
-  "agent": "trend",
-  "note": "After-close review: revise. The Health Care and Real Estate watchlist names failed on volume and moved negative today, and the scan levels have shifted, so the old triggers are stale.",
-  "symbol": "EW, BDX, JNJ, AHR"
- },
- {
-  "time": "2026-11-12T16:41:24-05:00",
-  "type": "scorecard",
-  "agent": "meanrev",
-  "note": "Plan graded: 0 of 0 picks moved the planned way"
- },
- {
-  "time": "2026-11-12T16:41:33-05:00",
-  "type": "plan",
-  "agent": "meanrev",
-  "note": "After-close review: keep. Nothing changed enough to alter the plan. The scan's washouts (ABT, OTIS, TOST, NEM, ALC) still fail the 1:1 stop-to-target floor at live prices, and HALO and ALC are still inside their stops.",
-  "symbol": ""
- },
- {
-  "time": "2026-11-12T16:41:33-05:00",
-  "type": "scorecard",
-  "agent": "volsell",
-  "note": "Plan graded: 1 of 1 picks moved the planned way, avg +1.47%"
- },
- {
   "time": "2026-11-12T16:41:40-05:00",
   "type": "plan",
   "agent": "volsell",
@@ -6016,5 +5990,40 @@
   "agent": "scalper",
   "symbol": "AMZN, GOOGL, AAPL",
   "note": "stand_down: Most candidates are trending down or sitting below VWAP on thin dollar volume, and SPY's 0.29% range shows chop. The overnight PG/GE names aren't in today's candidate list, and KO's volume is too light to trade, so I'm standing down and will re-evaluate if the mega-cap uptrends (AMZN, GOOGL, AAPL) s"
+ },
+ {
+  "time": "2026-12-01T10:06:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-94%) (tried 0.15, 0.10, 0.06, 0.01; mark 0.20, natural -0.73)"
+ },
+ {
+  "time": "2026-12-01T10:06:51-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.36)"
+ },
+ {
+  "time": "2026-12-01T10:07:05-05:00",
+  "type": "close",
+  "agent": "volsell",
+  "symbol": "TLT",
+  "qty": 1,
+  "entry": 0.2,
+  "exit": 0.43,
+  "pnl": -28.5,
+  "note": "agent: TLT bull put mark 0.41 is through the 2x-credit stop of about 0.40. Exiting now rather than waiting on the automated exi",
+  "opened": "2026-11-24T11:37:51-05:00",
+  "confidence": 2,
+  "thesis": "TLT IV is 1.37x realized (15.3% vs 11.1%), so selling the 80/79 bull put for about 0.21 credit with 30 DTE and one contract risking $79 is a defined-risk bet on rich vol; crash radar is 48 with SPY in a downtrend, so I'm keeping size to one contract and taking the 0.15 credit floor."
+ },
+ {
+  "time": "2026-12-01T10:07:09-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "AMZN, GOOGL, META, AVGO, QQQ",
+  "note": "defensive: Mega-cap tech names are trending up above their opening ranges with decent dollar volume, while SPY is still flat and choppy, so I'm moving off stand-down to defensive (VWAP bounces at half size only). The overnight PG/KO/GE plan doesn't match today's candidate list or volume, so I'm dropping it."
  }
 ]
