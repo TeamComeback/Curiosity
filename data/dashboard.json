@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:07-05:00",
+ "updated": "2026-12-01T13:37-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "up",
-  "spy_vs_sma200_pct": 0.7,
+  "spy_vs_sma200_pct": 0.6,
   "spy_roc20_pct": -3.1,
-  "crash_radar": 35
+  "crash_radar": 34
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -88,14 +88,14 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 983.76,
+   "equity": 983.37,
    "cash": 883.77,
    "available": 883.77,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.98,
-   "progress_pct": 9.84,
+   "progress_pct": 9.83,
    "open": 1,
    "closed": 33,
    "win_rate": 57.6,
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 955.33,
+   "equity": 954.99,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.96,
+   "multiple": 0.95,
    "progress_pct": 9.55,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.41,
+   "risk_adj": -0.42,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -393.26,
+   "equity": -385.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.39,
-   "progress_pct": -3.93,
+   "progress_pct": -3.85,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -271,7 +271,7 @@
     },
     "ratio": 0.02
    },
-   "risk_adj": -0.99,
+   "risk_adj": -0.98,
    "notes": [
     {
      "date": "2026-11-09",
@@ -816,11 +816,11 @@
    "date": "2026-12-01",
    "agents": {
     "trend": 569.02,
-    "meanrev": 983.76,
+    "meanrev": 983.37,
     "volsell": 866.0,
-    "baseline": 955.33,
+    "baseline": 954.99,
     "monkey": 814.04,
-    "blackswan": -393.26,
+    "blackswan": -385.26,
     "scalper": 997.37,
     "hyper": 999.71
    }
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.375,
    "entry": 266.794,
-   "last": 266.65,
+   "last": 265.605,
    "mark": null,
    "stop": 257.5,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 738.565,
+   "last": 738.3,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 738.565,
+   "last": 738.3,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -903,7 +903,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 738.565,
+   "last": 738.3,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -926,7 +926,7 @@
    "qty": 1,
    "entry": 3.3,
    "last": null,
-   "mark": 0.18,
+   "mark": 0.26,
    "stop": 111.61,
    "expiry": "2026-12-18",
    "opened": "2026-10-16T13:06:53-04:00",
@@ -961,6 +961,20 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T13:36:52-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.3)"
+  },
+  {
+   "time": "2026-12-01T13:36:31-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-92%) (tried 0.21, 0.14, 0.08, 0.01; mark 0.26, natural -0.77)"
+  },
   {
    "time": "2026-12-01T13:07:10-05:00",
    "type": "playbook",
@@ -1386,19 +1400,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.06)"
-  },
-  {
-   "time": "2026-11-30T14:06:30-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-68%) (tried 1.02, 0.68, 0.34, 0.01; mark 1.07, natural -0.77)"
-  },
-  {
-   "time": "2026-11-30T14:05:07-05:00",
-   "type": "radar",
-   "agent": "blackswan",
-   "note": "Crash Radar moved from warning to CALM (38/100). Biggest signals: Volatility 87, Credit stress 68"
   }
  ],
  "reviews": [
@@ -4001,7 +4002,7 @@
  ],
  "radar": {
   "now": {
-   "score": 35,
+   "score": 34,
    "tier": "calm",
    "market_score": 42,
    "economy_score": 13,
@@ -4009,18 +4010,18 @@
     "trend": 35,
     "drawdown": 37,
     "volatility": 85,
-    "breadth": 47,
+    "breadth": 46,
     "credit": 47,
     "safety": 0,
     "economy": 13
    },
    "facts": {
     "spy_vs_sma50_pct": -2.4,
-    "spy_vs_sma200_pct": 0.7,
+    "spy_vs_sma200_pct": 0.6,
     "spy_off_high_pct": 5.5,
     "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 31.6,
-    "pct_above_50d": 46.1,
+    "pct_above_50d": 46.5,
     "breadth_sample": 514,
     "junk_vs_treasuries_20d_pct": -0.89,
     "havens_vs_spy_20d_pct": -0.4
@@ -4034,7 +4035,7 @@
     "junk_bond_spread_pct": 3.68,
     "sahm_indicator": 0.0
    },
-   "at": "2026-12-01T13:05-05:00"
+   "at": "2026-12-01T13:35-05:00"
   },
   "history": [
    {
@@ -4209,7 +4210,7 @@
    },
    {
     "date": "2026-12-01",
-    "score": 35,
+    "score": 34,
     "tier": "calm"
    }
   ],
