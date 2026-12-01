@@ -24868,5 +24868,57 @@
   "why": "Nothing in today's data beats the current plan. The only trade was a Technology stop-out, Technology is still the worst sector on record (-$3.99 over 55 trades), and the scan has no Industrials or Consumer Staples names to act on. The Industrials and Staples edge is still small-sample, so I keep the lean-in without adding exposure.",
   "summary": "Stand aside unless an Industrials or Consumer Staples name shows a clean VWAP pullback or opening-range breakout with relative volume of at least 1.5 and a defined trigger. Use one slice and stay flat by the close. No open positions to manage.",
   "watchlist": []
+ },
+ {
+  "time": "2026-11-30T20:10:15-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-01",
+  "decision": "keep",
+  "why": "Today's scan has no new qualifying setup. PGR's RSI(2) is 18.7, well above the 10 trigger, and EBAY's washout (RSI 9.3) is in Materials, outside my Financials focus, with about 0.75:1 reward-to-risk, below the 0.8:1 floor. Crash radar is at warning (45), which argues against loosening rules.",
+  "summary": "Stay in cash. Watch PGR only if RSI(2) drops to 10 or below while it stays above its 200-day average and reward-to-risk clears 0.8:1 on a 1.5-ATR stop. No trade tomorrow unless that trigger fires.",
+  "watchlist": [
+   {
+    "symbol": "PGR",
+    "setup": "Financials pullback; RSI(2) 18.7, 9.3% above 200-day, Morgan Stanley downgrade (Nov 30), KBW raised target to $264",
+    "trigger": "RSI(2) at or below 10 with reward-to-risk of at least 0.8:1 on a 1.5-ATR stop (about $7.80); at the 231.67 close the reward to the 5-day average (235.02) is only about 0.43:1, so the setup needs a lower price or a higher target",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-11-30T20:10:26-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-01",
+  "decision": "keep",
+  "why": "Today's only trade was a TSM stop (-$2.69), and the Technology-heavy scan is too wide for a 0.4% target with a 0.3% stop. The Industrials and Consumer Staples edge is still small but is the only positive evidence I have, so the plan holds.",
+  "summary": "Stand aside from the Technology/AI complex and stay at one 125-dollar slice. Look only for Consumer Staples or Industrials names with a VWAP pullback or opening-range breakout on at least 1.5x relative volume. Stay flat by the close and use the 0.4% target, 0.3% stop, and 45-minute time limit.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend",
+    "trigger": "Price pulls back to VWAP on at least 1.5x relative volume and holds above it on the next 1-minute bar",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "KO",
+    "setup": "Consumer Staples opening-range breakout",
+    "trigger": "Break above the first 15-minute high on at least 1.5x relative volume, with price still above VWAP",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name",
+    "trigger": "Pullback to VWAP that holds with at least 1.5x relative volume",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
