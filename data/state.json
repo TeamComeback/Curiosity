@@ -1222,10 +1222,6 @@
    "notes": [
     {
      "date": "2026-11-24",
-     "note": "No trade: MPC, VLO and PSX are Energy, my weakest sector, and fail the 0.8:1 floor (about 0.25, 0.18 and 0.16 on the 2x-ATR stops). BJ isn't in today's candidate list, so its trigger can't be checked. Positions are empty, so the stale hold plans are void. Keep the cash."
-    },
-    {
-     "date": "2026-11-24",
      "note": "No trade: MPC, PSX and VLO are Energy, my weakest sector, and fail the 0.8:1 reward-to-risk floor (about 0.25, 0.17 and 0.18 on the 2x-ATR stops). BJ isn't in today's candidates, so its trigger can't be checked. Positions are empty, so the game plan's holds are stale. Keep the cash."
     },
     {
@@ -1379,6 +1375,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed KO (0.74:1 live: 1.99 reward vs 2.69 risk), MCK (0.45:1) and CAH (0.81:1, but Consumer Staples is on the avoid list after -7.77). Stay in cash for a Financials RSI(2)<=10 setup such as PGR that clears 0.8:1 on a 1.5-ATR stop."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed all four candidates. KO (~0.77:1), MCK (~0.52:1) and CL (~0.49:1) fail the 0.8:1 floor. CAH computes near 1.0:1 on the hint numbers, but Consumer Staples is on the avoid list after -7.77 and my notes disagree on its ratio. Stay in cash for a Financials RSI(2)<=10 setup such as PGR that clears"
     }
    ],
    "last_exits": {
@@ -2749,7 +2749,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.59
+     "last": 738.17
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2765,7 +2765,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.59
+     "last": 738.17
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2781,7 +2781,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.59
+     "last": 738.17
     }
    },
    "status": "active",
@@ -2872,7 +2872,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.905,
+     "exit_half_spread": 0.945,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2917,7 +2917,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.095,
+     "exit_half_spread": 2.12,
      "peak_mark": 1.09
     }
    },
@@ -3494,17 +3494,19 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T12:07-05:00",
+    "made_at": "2026-12-01T12:37-05:00",
     "watch": [
-     "MU",
-     "INTC",
+     "SPY",
+     "QQQ",
      "AVGO",
      "TSM",
-     "AMD",
-     "TSLA"
+     "GOOGL",
+     "AMZN",
+     "INTC",
+     "META"
     ],
     "aggression": "defensive",
-    "why": "Semis are leading with MU, INTC and AVGO above VWAP and their opening ranges, and the crash radar is calm with SPY trending up. I'm keeping defensive sizing and two slices because the NVDA stop was an early loss and the 1-minute trends are mixed, so I'm dropping SOXL's wide, leveraged range.",
+    "why": "SPY and the large-cap leaders are trending up with 1-minute trends pointing up and calm crash radar (34), so I'm keeping defensive sizing after the NVDA stop. I'm using only names above VWAP and their opening ranges with real dollar volume, and I'm skipping the overextended ANT and the wide, leverag",
     "slices": 2,
     "target_pct": 0.6,
     "stop_pct": 0.4,
