@@ -1231,7 +1231,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 265.605
+     "last": 264.47
     }
    },
    "status": "active",
@@ -1242,10 +1242,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "No trade: MPC, VLO and PSX are Energy, my weakest sector, and fail the 0.8:1 reward-to-risk floor (about 0.26, 0.23 and 0.16 on the 2x-ATR stops). BJ is not a live candidate, so its trigger can't be verified. Positions are empty, so the stale game-plan holds are void. Keep the cash."
-    },
     {
      "date": "2026-11-24",
      "note": "No trade: MPC, VLO and PSX are Energy, a sector I avoid, and all fail the 0.8:1 reward-to-risk floor (about 0.29, 0.26 and 0.19 on the 2x-ATR stops). BJ is not a live candidate, so its trigger can't be verified. Positions are empty, so the game plan's holds are stale. Keep the cash."
@@ -1401,6 +1397,10 @@
     {
      "date": "2026-12-01",
      "note": "My prior CAH and KO ratios in notes were stale; recompute reward-to-risk from live candidate prices before passing on a setup."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed KO (0.92:1 live, but Consumer Staples is on our avoid list after -7.77) and AZO (0.90:1, not Financials). Other candidates fail the 0.8:1 floor. Holding CAH to its 257.50 stop and 278.66 target. Waiting for a Financials RSI(2)<=10 setup such as PGR."
     }
    ],
    "last_exits": {
@@ -2771,7 +2771,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.3
+     "last": 739.41
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2787,7 +2787,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.3
+     "last": 739.41
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2803,7 +2803,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.3
+     "last": 739.41
     }
    },
    "status": "active",
@@ -2874,7 +2874,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.26,
+     "mark": 0.35,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2894,7 +2894,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.025,
+     "exit_half_spread": 1.125,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2939,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.145,
+     "exit_half_spread": 2.15,
      "peak_mark": 1.09
     }
    },
@@ -3516,16 +3516,17 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T13:07-05:00",
+    "made_at": "2026-12-01T14:07-05:00",
     "watch": [
      "AMZN",
-     "GOOGL",
      "META",
-     "MSFT",
-     "SPY"
+     "MU",
+     "AVGO",
+     "AMD",
+     "SMH"
     ],
     "aggression": "defensive",
-    "why": "AMZN, GOOGL and META are trending up on the 1-minute chart and above VWAP, and the crash radar is calm at 35, so half-size VWAP bounces in those names are reasonable. I'm skipping the overnight PG/KO/GE plan because none of those names appear in today's candidate data, and I'm skipping ANT and the c",
+    "why": "Regime is still up with a calm crash radar (34), and AMZN, META, MU, AVGO and AMD are holding above VWAP and above their opening ranges with real dollar volume. Defensive sizing suits the 1h40m left after this morning's NVDA stop, and I'm ignoring the overnight PG/KO/GE plan because those names aren",
     "slices": 2,
     "target_pct": 0.6,
     "stop_pct": 0.4,
