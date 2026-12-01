@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:45-05:00",
+ "updated": "2026-12-01T10:51-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -186,14 +186,14 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 954.72,
+   "equity": 954.03,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.95,
-   "progress_pct": 9.55,
+   "progress_pct": 9.54,
    "open": 3,
    "closed": 0,
    "win_rate": null,
@@ -295,18 +295,18 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 998.64,
-   "cash": 748.93,
+   "equity": 997.37,
+   "cash": 997.37,
    "available": 748.93,
-   "settling": 0,
+   "settling": 248.44,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
-   "progress_pct": 9.99,
-   "open": 1,
-   "closed": 100,
-   "win_rate": 45.0,
-   "max_dd_pct": 0.8,
+   "progress_pct": 9.97,
+   "open": 0,
+   "closed": 101,
+   "win_rate": 44.6,
+   "max_dd_pct": 0.9,
    "win_loss": {
     "win": {
      "n": 45,
@@ -314,13 +314,13 @@
      "pct": 0.4
     },
     "loss": {
-     "n": 55,
-     "usd": -0.56,
+     "n": 56,
+     "usd": -0.57,
      "pct": -0.3
     },
-    "ratio": 1.18
+    "ratio": 1.16
    },
-   "risk_adj": -0.03,
+   "risk_adj": -0.05,
    "notes": [
     {
      "date": "2026-11-27",
@@ -818,10 +818,10 @@
     "trend": 569.02,
     "meanrev": 983.82,
     "volsell": 866.0,
-    "baseline": 954.72,
+    "baseline": 954.03,
     "monkey": 814.04,
     "blackswan": -391.26,
-    "scalper": 998.64,
+    "scalper": 997.37,
     "hyper": 999.71
    }
   }
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 738.09,
+   "last": 737.55,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 738.09,
+   "last": 737.55,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 738.09,
+   "last": 737.55,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -936,31 +936,23 @@
    "realized": null,
    "play": "weak_stock",
    "width": 5.0
-  },
-  {
-   "agent": "scalper",
-   "position_id": "pos-0f809d5c01",
-   "kind": "stock",
-   "symbol": "NVDA",
-   "underlying": null,
-   "structure": null,
-   "opt_type": null,
-   "qty": 1.5709,
-   "entry": 158.97,
-   "last": 158.96,
-   "mark": null,
-   "stop": 158.44,
-   "expiry": null,
-   "opened": "2026-12-01T10:45:13-05:00",
-   "thesis": "VWAP pullback bounce on NVDA: 1.66x volume, +0.70% vs VWAP; target +0.4%, stop -0.3%",
-   "confidence": 3,
-   "cost": 249.73,
-   "realized": null,
-   "play": "scalp",
-   "width": null
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T10:51:19-05:00",
+   "type": "close",
+   "agent": "scalper",
+   "symbol": "NVDA",
+   "qty": 1.5709,
+   "entry": 158.97,
+   "exit": 158.15,
+   "pnl": -1.29,
+   "note": "stop (-0.54%)",
+   "opened": "2026-12-01T10:45:13-05:00",
+   "confidence": 3,
+   "thesis": "VWAP pullback bounce on NVDA: 1.66x volume, +0.70% vs VWAP; target +0.4%, stop -0.3%"
+  },
   {
    "time": "2026-12-01T10:45:13-05:00",
    "type": "open",
@@ -1390,13 +1382,6 @@
    "stop": 366.68,
    "thesis": "VWAP pullback bounce on TSM: 2.37x volume, +0.15% vs VWAP; target +0.4%, stop -0.3%",
    "confidence": 3
-  },
-  {
-   "time": "2026-11-30T11:14:03-05:00",
-   "type": "skip",
-   "agent": "scalper",
-   "symbol": "MU",
-   "note": "VWAP pullback bounce skipped: 1.19x volume < 1.5x"
   }
  ],
  "reviews": [
@@ -4621,11 +4606,11 @@
     "avg_pnl": -0.73
    },
    "Technology": {
-    "trades": 55,
+    "trades": 56,
     "wins": 25,
-    "pnl": -3.99,
+    "pnl": -5.28,
     "win_rate_pct": 45,
-    "avg_pnl": -0.07
+    "avg_pnl": -0.09
    }
   },
   "hyper": {
