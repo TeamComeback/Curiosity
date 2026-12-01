@@ -29,10 +29,6 @@
    "max_dd": 0.5755,
    "notes": [
     {
-     "date": "2026-11-20",
-     "note": "[weekly] Breakout and breakdown signals have failed in this chop, and option premium losses (CLSX -$164) were far larger than the stock scratches. Keep position risk small relative to equity (~$600), prefer lower-delta, cheaper options, and demand stronger volume confirmation before entering. Preserving capi"
-    },
-    {
      "date": "2026-11-23",
      "note": "Passed on BOXX: it is Broad market/other (my worst sector at -$221 over 11 trades, and on the avoid list), and its 0.06 stop is too tight to be a real 2-ATR trend setup. Staying in settled cash for the NFLX, IBN, or XLC triggers."
     },
@@ -187,6 +183,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed on CRMT: Broad market/other is on the avoid list, and the 0.46 stop sits about 170% above the 0.169 price, too wide to size on $569. Keep cash settled for a Communication Services breakout at 3x+ volume."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed on CRMT short: Broad market/other is on my avoid list (2-for-11, -$221), and the 0.46 stop sits about 180% above the 0.163 price, too wide to size on $569. Waiting for a Communication Services breakout or breakdown at 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1231,7 +1231,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 264.18
+     "last": 266.27
     }
    },
    "status": "active",
@@ -1242,10 +1242,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "No trade: MDT's reward-to-risk is about 0.60:1 (96.93 to the 99.80 target vs the 92.17 stop), below the 0.8:1 floor. BJ is not a live candidate, so its trigger can't be verified. Keep the cash."
-    },
     {
      "date": "2026-11-24",
      "note": "No trade: MDT's reward-to-risk is about 0.75:1 (3.55 to the 99.63 target vs 4.76 to the 91.32 stop), below the 0.8:1 floor. BJ is not a live candidate, so its game-plan trigger can't be verified. Keep the cash."
@@ -1401,6 +1397,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed KO (~0.95:1 on the hint target, but Consumer Staples is on the avoid list and we already hold CAH there), MCK (~0.4:1), CL (~0.7:1), ALL (~0.65:1) and AZO (Consumer Staples avoid, ~0.9:1). Holding CAH to its 257.50 stop; waiting for a Financials RSI(2)<=10 setup such as PGR at 0.8:1 or better"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed all six. KO is about 0.95:1 but Consumer Staples is on the avoid list, ABBV (0.73:1), ALL (0.68:1), CL (0.61:1) and MCK fail the 0.8:1 floor. Holding CAH to its 257.50 stop; waiting for a Financials RSI(2)<=10 setup such as PGR."
     }
    ],
    "last_exits": {
@@ -2771,7 +2771,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.82
+     "last": 739.24
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2787,7 +2787,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.82
+     "last": 739.24
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2803,7 +2803,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.82
+     "last": 739.24
     }
    },
    "status": "active",
@@ -2874,7 +2874,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.4,
+     "mark": 0.35,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2894,7 +2894,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.13,
+     "exit_half_spread": 1.125,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2939,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.15,
+     "exit_half_spread": 2.13,
      "peak_mark": 1.09
     }
    },
@@ -3516,20 +3516,19 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T14:37-05:00",
+    "made_at": "2026-12-01T15:07-05:00",
     "watch": [
      "AMD",
      "MU",
      "SMH",
-     "AVGO",
-     "AMZN"
+     "AVGO"
     ],
     "aggression": "defensive",
-    "why": "Semis are the strongest group: AMD and MU are trending up and above VWAP and their opening ranges, and SMH is up with a steady trend. Defensive sizing fits the 73 minutes left after the NVDA stop, and I'm dropping the overnight PG/KO/GE plan because those names aren't showing setups now.",
+    "why": "Semis are still the strongest group, but there are no live setups and only 43 minutes until the 3:50 flush, so I'm keeping sizing defensive and only taking VWAP bounces. I'm shortening the hold and trimming the target so any trade has time to resolve before the close.",
     "slices": 2,
-    "target_pct": 0.6,
+    "target_pct": 0.5,
     "stop_pct": 0.4,
-    "max_hold_min": 35
+    "max_hold_min": 25
    },
    "scalp_day": {
     "date": "2026-12-01",
