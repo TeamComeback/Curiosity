@@ -1221,10 +1221,6 @@
    "max_dd": 0.0633,
    "notes": [
     {
-     "date": "2026-11-23",
-     "note": "All six live candidates fail the 0.8:1 reward-to-risk floor (best is EOG at about 0.49:1 on the hints). SCHD is not a candidate, so its 33.94 trigger can't be verified. Hold the nine open stock positions to their stops and targets and keep the $138 settled cash."
-    },
-    {
      "date": "2026-11-24",
      "note": "No trade: all six live candidates fail the 0.8:1 reward-to-risk floor (COR ~0.18, ROP ~0.16, CAH ~0.26, MDT ~0.69, ABT ~0.15, COST ~0.44). BJ isn't in today's candidate list, so its trigger can't be verified. Hold the five stock positions to their stops and targets."
     },
@@ -1379,6 +1375,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed all three candidates. KO is at about 0.80:1 on the hint target, but Consumer Staples is on the avoid list and the earlier KO check computed about 0.6:1. MCK (~0.43:1) and CAH (~0.69:1) fail the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup (PGR if it refreshes) that clears 0.8:1"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
     }
    ],
    "last_exits": {
@@ -2749,7 +2749,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 737.55
+     "last": 738.345
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2765,7 +2765,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 737.55
+     "last": 738.345
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2781,7 +2781,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 737.55
+     "last": 738.345
     }
    },
    "status": "active",
@@ -2852,7 +2852,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.2,
+     "mark": 0.18,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2872,7 +2872,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.925,
+     "exit_half_spread": 0.945,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2917,7 +2917,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.21,
+     "exit_half_spread": 2.19,
      "peak_mark": 1.09
     }
    },
@@ -3494,20 +3494,22 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T10:37-05:00",
+    "made_at": "2026-12-01T11:07-05:00",
     "watch": [
      "NVDA",
-     "AMZN",
-     "META",
      "AMD",
      "AVGO",
-     "QQQ"
+     "META",
+     "TSM",
+     "SPY",
+     "QQQ",
+     "MU"
     ],
     "aggression": "defensive",
-    "why": "Crash radar is calm and SPY and QQQ are trending up, but SPY is flat and equity is slightly down, so I'm keeping defensive sizing. I'm focusing on the liquid AI and mega-cap names that are above their opening ranges or showing VWAP pullbacks, and dropping the stale PG/KO/GE plan and the down-trendin",
+    "why": "Crash radar is calm and SPY and QQQ are trending up, but the last NVDA stop cost about 0.54% against a 0.3% stop, so I'm widening the stop slightly and raising the target for a better reward-to-risk ratio. I'm keeping defensive sizing and two slices on liquid AI and mega-cap names above VWAP, and sk",
     "slices": 2,
-    "target_pct": 0.4,
-    "stop_pct": 0.3,
+    "target_pct": 0.5,
+    "stop_pct": 0.35,
     "max_hold_min": 40
    },
    "scalp_day": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:51-05:00",
+ "updated": "2026-12-01T11:07-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "up",
-  "spy_vs_sma200_pct": 0.4,
+  "spy_vs_sma200_pct": 0.6,
   "spy_roc20_pct": -3.1,
-  "crash_radar": 35
+  "crash_radar": 34
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-01",
+     "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
+    },
+    {
+     "date": "2026-12-01",
      "note": "Passed all three candidates. KO is at about 0.80:1 on the hint target, but Consumer Staples is on the avoid list and the earlier KO check computed about 0.6:1. MCK (~0.43:1) and CAH (~0.69:1) fail the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup (PGR if it refreshes) that clears 0.8:1"
     },
     {
      "date": "2026-12-01",
      "note": "Passed KO: RSI(2) 6.7 is a washout, but reward-to-risk is about 0.62:1 (1.68 to the 96.80 target vs 2.69 to the 92.43 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1."
-    },
-    {
-     "date": "2026-12-01",
-     "note": "Pass on KO: RSI(2) 6.9 is a washout, but reward-to-risk is about 0.61:1 (1.64 to 96.81 target vs 2.69 risk to 92.48 stop), below the 0.8:1 floor, and Consumer Staples is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day clearing 0.8:1."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 954.03,
+   "equity": 955.05,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.95,
-   "progress_pct": 9.54,
+   "multiple": 0.96,
+   "progress_pct": 9.55,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.42,
+   "risk_adj": -0.41,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -391.26,
+   "equity": -393.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.39,
-   "progress_pct": -3.91,
+   "progress_pct": -3.93,
    "open": 2,
    "closed": 5,
    "win_rate": 20.0,
@@ -818,9 +818,9 @@
     "trend": 569.02,
     "meanrev": 983.82,
     "volsell": 866.0,
-    "baseline": 954.03,
+    "baseline": 955.05,
     "monkey": 814.04,
-    "blackswan": -391.26,
+    "blackswan": -393.26,
     "scalper": 997.37,
     "hyper": 999.71
    }
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 737.55,
+   "last": 738.345,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 737.55,
+   "last": 738.345,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 737.55,
+   "last": 738.345,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -904,7 +904,7 @@
    "qty": 1,
    "entry": 3.3,
    "last": null,
-   "mark": 0.2,
+   "mark": 0.18,
    "stop": 111.61,
    "expiry": "2026-12-18",
    "opened": "2026-10-16T13:06:53-04:00",
@@ -939,6 +939,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T11:07:04-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "NVDA, AMD, AVGO, META, TSM",
+   "note": "defensive: Crash radar is calm and SPY and QQQ are trending up, but the last NVDA stop cost about 0.54% against a 0.3% stop, so I'm widening the stop slightly and raising the target for a better reward-to-risk ratio. I'm keeping defensive sizing and two slices on liquid AI and mega-cap names above VWAP, and sk"
+  },
+  {
+   "time": "2026-12-01T11:06:52-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.47)"
+  },
+  {
+   "time": "2026-12-01T11:06:30-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-95%) (tried 0.13, 0.09, 0.05, 0.01; mark 0.18, natural -0.77)"
+  },
   {
    "time": "2026-12-01T10:51:19-05:00",
    "type": "close",
@@ -1348,40 +1369,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-81%) (tried 0.74, 0.49, 0.25, 0.01; mark 0.79, natural -2.12)"
-  },
-  {
-   "time": "2026-11-30T11:36:26-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-68%) (tried 0.99, 0.66, 0.33, 0.01; mark 1.04, natural -0.77)"
-  },
-  {
-   "time": "2026-11-30T11:26:14-05:00",
-   "type": "close",
-   "agent": "scalper",
-   "symbol": "TSM",
-   "qty": 1.3613,
-   "entry": 367.88,
-   "exit": 365.91,
-   "pnl": -2.69,
-   "note": "stop (-0.49%)",
-   "opened": "2026-11-30T11:14:04-05:00",
-   "confidence": 3,
-   "thesis": "VWAP pullback bounce on TSM: 2.37x volume, +0.15% vs VWAP; target +0.4%, stop -0.3%"
-  },
-  {
-   "time": "2026-11-30T11:14:04-05:00",
-   "type": "open",
-   "agent": "scalper",
-   "symbol": "TSM",
-   "instrument": "stock",
-   "qty": 1.3613,
-   "price": 367.88,
-   "cost": 500.8,
-   "stop": 366.68,
-   "thesis": "VWAP pullback bounce on TSM: 2.37x volume, +0.15% vs VWAP; target +0.4%, stop -0.3%",
-   "confidence": 3
   }
  ],
  "reviews": [
@@ -3984,26 +3971,26 @@
  ],
  "radar": {
   "now": {
-   "score": 35,
+   "score": 34,
    "tier": "calm",
    "market_score": 42,
    "economy_score": 13,
    "parts": {
     "trend": 35,
-    "drawdown": 39,
+    "drawdown": 37,
     "volatility": 85,
-    "breadth": 49,
+    "breadth": 46,
     "credit": 47,
     "safety": 0,
     "economy": 13
    },
    "facts": {
-    "spy_vs_sma50_pct": -2.7,
-    "spy_vs_sma200_pct": 0.4,
-    "spy_off_high_pct": 5.8,
+    "spy_vs_sma50_pct": -2.4,
+    "spy_vs_sma200_pct": 0.6,
+    "spy_off_high_pct": 5.5,
     "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 31.6,
-    "pct_above_50d": 45.5,
+    "pct_above_50d": 46.5,
     "breadth_sample": 514,
     "junk_vs_treasuries_20d_pct": -0.89,
     "havens_vs_spy_20d_pct": -0.4
@@ -4017,7 +4004,7 @@
     "junk_bond_spread_pct": 3.68,
     "sahm_indicator": 0.0
    },
-   "at": "2026-12-01T10:35-05:00"
+   "at": "2026-12-01T11:05-05:00"
   },
   "history": [
    {
@@ -4192,7 +4179,7 @@
    },
    {
     "date": "2026-12-01",
-    "score": 35,
+    "score": 34,
     "tier": "calm"
    }
   ],
@@ -4214,20 +4201,22 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-01",
-   "made_at": "2026-12-01T10:37-05:00",
+   "made_at": "2026-12-01T11:07-05:00",
    "watch": [
     "NVDA",
-    "AMZN",
-    "META",
     "AMD",
     "AVGO",
-    "QQQ"
+    "META",
+    "TSM",
+    "SPY",
+    "QQQ",
+    "MU"
    ],
    "aggression": "defensive",
-   "why": "Crash radar is calm and SPY and QQQ are trending up, but SPY is flat and equity is slightly down, so I'm keeping defensive sizing. I'm focusing on the liquid AI and mega-cap names that are above their opening ranges or showing VWAP pullbacks, and dropping the stale PG/KO/GE plan and the down-trendin",
+   "why": "Crash radar is calm and SPY and QQQ are trending up, but the last NVDA stop cost about 0.54% against a 0.3% stop, so I'm widening the stop slightly and raising the target for a better reward-to-risk ratio. I'm keeping defensive sizing and two slices on liquid AI and mega-cap names above VWAP, and sk",
    "slices": 2,
-   "target_pct": 0.4,
-   "stop_pct": 0.3,
+   "target_pct": 0.5,
+   "stop_pct": 0.35,
    "max_hold_min": 40
   },
   "hyper": {
