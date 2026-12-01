@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:37-05:00",
+ "updated": "2026-12-01T12:07-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-01",
+     "note": "Passed KO (0.74:1 live: 1.99 reward vs 2.69 risk), MCK (0.45:1) and CAH (0.81:1, but Consumer Staples is on the avoid list after -7.77). Stay in cash for a Financials RSI(2)<=10 setup such as PGR that clears 0.8:1 on a 1.5-ATR stop."
+    },
+    {
+     "date": "2026-12-01",
      "note": "Passed KO (about 0.81:1), MCK (about 0.54:1) and CAH (about 0.87:1). All three are Consumer Staples, which is on the avoid list after -7.77, and KO and CAH only just touch the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1, such as PGR on a refreshed "
     },
     {
      "date": "2026-12-01",
      "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
-    },
-    {
-     "date": "2026-12-01",
-     "note": "Passed all three candidates. KO is at about 0.80:1 on the hint target, but Consumer Staples is on the avoid list and the earlier KO check computed about 0.6:1. MCK (~0.43:1) and CAH (~0.69:1) fail the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup (PGR if it refreshes) that clears 0.8:1"
     }
    ],
    "thesis_review": null
@@ -186,14 +186,14 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 955.51,
+   "equity": 955.36,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.96,
-   "progress_pct": 9.56,
+   "progress_pct": 9.55,
    "open": 3,
    "closed": 0,
    "win_rate": null,
@@ -818,7 +818,7 @@
     "trend": 569.02,
     "meanrev": 983.82,
     "volsell": 866.0,
-    "baseline": 955.51,
+    "baseline": 955.36,
     "monkey": 814.04,
     "blackswan": -393.26,
     "scalper": 997.37,
@@ -837,7 +837,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 738.7,
+   "last": 738.59,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -859,7 +859,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 738.7,
+   "last": 738.59,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -881,7 +881,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 738.7,
+   "last": 738.59,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -939,6 +939,27 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-01T12:07:01-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "MU, INTC, AVGO, TSM, AMD",
+   "note": "defensive: Semis are leading with MU, INTC and AVGO above VWAP and their opening ranges, and the crash radar is calm with SPY trending up. I'm keeping defensive sizing and two slices because the NVDA stop was an early loss and the 1-minute trends are mixed, so I'm dropping SOXL's wide, leveraged range."
+  },
+  {
+   "time": "2026-12-01T12:06:51-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.24)"
+  },
+  {
+   "time": "2026-12-01T12:06:29-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "AGCO",
+   "note": "spread stop (-95%) (tried 0.13, 0.09, 0.05, 0.01; mark 0.18, natural -0.73)"
+  },
   {
    "time": "2026-12-01T11:37:05-05:00",
    "type": "playbook",
@@ -1348,27 +1369,6 @@
    "agent": "scalper",
    "symbol": "NVDA, MU, AVGO",
    "note": "stand_down: SPY is still in a downtrend below its VWAP with a 45 crash-radar warning, and the one slice is already spent on a TSM stop. Strong single names like ANT and CRWV are tempting, but a choppy tape with an unconfirmed index doesn't justify a second slice, so I'm staying flat and only re-checking NVDA, M"
-  },
-  {
-   "time": "2026-11-30T12:37:48-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-80%) (tried 0.76, 0.51, 0.26, 0.01; mark 0.81, natural -2.12)"
-  },
-  {
-   "time": "2026-11-30T12:36:26-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "AGCO",
-   "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.77)"
-  },
-  {
-   "time": "2026-11-30T12:07:48-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.08)"
   }
  ],
  "reviews": [
@@ -3990,7 +3990,7 @@
     "spy_off_high_pct": 5.5,
     "spy_iv_pct": 17.0,
     "spy_realized_vol_pct": 31.6,
-    "pct_above_50d": 46.9,
+    "pct_above_50d": 47.1,
     "breadth_sample": 514,
     "junk_vs_treasuries_20d_pct": -0.89,
     "havens_vs_spy_20d_pct": -0.4
@@ -4004,7 +4004,7 @@
     "junk_bond_spread_pct": 3.68,
     "sahm_indicator": 0.0
    },
-   "at": "2026-12-01T11:35-05:00"
+   "at": "2026-12-01T12:05-05:00"
   },
   "history": [
    {
@@ -4201,18 +4201,17 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-01",
-   "made_at": "2026-12-01T11:37-05:00",
+   "made_at": "2026-12-01T12:07-05:00",
    "watch": [
-    "AMD",
-    "TSM",
-    "META",
     "MU",
-    "SMH",
-    "TSLA",
-    "INTC"
+    "INTC",
+    "AVGO",
+    "TSM",
+    "AMD",
+    "TSLA"
    ],
    "aggression": "defensive",
-   "why": "Crash radar is calm and SPY is in an uptrend, with AMD, TSM, META, MU, SMH, TSLA and INTC trading above their opening ranges and VWAP. I'm keeping defensive sizing and two slices, and widening the stop to 0.4% because the NVDA stop slipped past 0.35% and these names have wider intraday ranges.",
+   "why": "Semis are leading with MU, INTC and AVGO above VWAP and their opening ranges, and the crash radar is calm with SPY trending up. I'm keeping defensive sizing and two slices because the NVDA stop was an early loss and the 1-minute trends are mixed, so I'm dropping SOXL's wide, leveraged range.",
    "slices": 2,
    "target_pct": 0.6,
    "stop_pct": 0.4,
