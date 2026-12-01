@@ -11,7 +11,8 @@
  "entries": {
   "date": "2026-12-01",
   "counts": {
-   "scalper": 1
+   "scalper": 1,
+   "meanrev": 1
   }
  },
  "agents": {
@@ -1209,9 +1210,30 @@
    ]
   },
   "meanrev": {
-   "cash": 983.82,
+   "cash": 883.77,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-02bc51c12c": {
+     "kind": "stock",
+     "symbol": "CAH",
+     "qty": 0.375,
+     "entry": 266.794,
+     "cost": 100.05,
+     "direction": "long",
+     "stop": 257.5,
+     "atr": 6.103,
+     "opened": "2026-12-01T13:07:06-05:00",
+     "thesis": "CAH RSI(2) 5.6 washout 16.9% above its 200-day with a 257.50 stop and 278.66 target at the live 266.65 price, about 1.31:1 reward-to-risk, clearing the 0.8:1 floor; taken as a small starter despite the Consumer Staples avoid tag because the live ratio is clearly sound and the sector record is a small sample.",
+     "confidence": 2,
+     "signals": {
+      "rsi2": 5.6,
+      "pct_vs_sma200": 16.9,
+      "pct_vs_sma5": -4.3
+     },
+     "sector": "Consumer Staples",
+     "last": 266.65
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -1220,10 +1242,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "No trade: MPC is Energy, a sector I avoid, and its reward-to-risk is about 0.21:1 (7.86 to the 364.70 target vs 37.84 to the 319.01 stop), well under the 0.8:1 floor. BJ is not a live candidate, so its trigger can't be verified. Positions are empty, so the game plan's holds are stale. Keep the cash."
-    },
     {
      "date": "2026-11-24",
      "note": "No trade: MPC, VLO and PSX are Energy, my weakest sector, and fail the 0.8:1 reward-to-risk floor (about 0.26, 0.23 and 0.16 on the 2x-ATR stops). BJ is not a live candidate, so its trigger can't be verified. Positions are empty, so the stale game-plan holds are void. Keep the cash."
@@ -1379,6 +1397,10 @@
     {
      "date": "2026-12-01",
      "note": "Passed all four Consumer Staples candidates. KO (~0.77:1), MCK (~0.46:1) and CL (~0.51:1) fail the 0.8:1 floor. CAH computes near 0.96:1 but sits in the avoid-listed sector. Stay in cash for a Financials RSI(2)<=10 setup such as PGR that clears 0.8:1 on a 1.5-ATR stop."
+    },
+    {
+     "date": "2026-12-01",
+     "note": "My prior CAH and KO ratios in notes were stale; recompute reward-to-risk from live candidate prices before passing on a setup."
     }
    ],
    "last_exits": {
@@ -2749,7 +2771,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.32
+     "last": 738.565
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2765,7 +2787,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.32
+     "last": 738.565
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2781,7 +2803,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.32
+     "last": 738.565
     }
    },
    "status": "active",
@@ -2917,7 +2939,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.14,
+     "exit_half_spread": 2.125,
      "peak_mark": 1.09
     }
    },
@@ -3494,19 +3516,16 @@
    ],
    "playbook": {
     "date": "2026-12-01",
-    "made_at": "2026-12-01T12:39-05:00",
+    "made_at": "2026-12-01T13:07-05:00",
     "watch": [
-     "SPY",
-     "QQQ",
-     "AVGO",
-     "TSM",
-     "GOOGL",
      "AMZN",
+     "GOOGL",
      "META",
-     "SOXX"
+     "MSFT",
+     "SPY"
     ],
     "aggression": "defensive",
-    "why": "SPY and the large-cap leaders are trending up above VWAP with a calm crash radar (34), but SPY's 20-day ROC is negative and NVDA just stopped out, so I'm keeping defensive half-size VWAP bounces on liquid, above-VWAP names. I'm skipping overextended ANT and the choppy names, and ignoring the overnig",
+    "why": "AMZN, GOOGL and META are trending up on the 1-minute chart and above VWAP, and the crash radar is calm at 35, so half-size VWAP bounces in those names are reasonable. I'm skipping the overnight PG/KO/GE plan because none of those names appear in today's candidate data, and I'm skipping ANT and the c",
     "slices": 2,
     "target_pct": 0.6,
     "stop_pct": 0.4,

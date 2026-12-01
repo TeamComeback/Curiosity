@@ -1,33 +1,5 @@
 [
  {
-  "time": "2026-11-13T10:07:49-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "META, MSFT, AAPL",
-  "note": "stand_down: SPY is -0.99% and below VWAP on a down 1-minute trend, and most of the liquid names, especially the semis, are weak, so setups are unlikely to hold. META and MSFT are the only firm names; I'll reassess if SPY reclaims its open with volume."
- },
- {
-  "time": "2026-11-13T10:35:43-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-54%)"
- },
- {
-  "time": "2026-11-13T10:36:04-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.53)"
- },
- {
-  "time": "2026-11-13T10:36:26-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-99%) (tried 0.01; mark 0.04, natural -3.85)"
- },
- {
   "time": "2026-11-13T11:05:44-05:00",
   "type": "exit_unfilled",
   "agent": "trend",
@@ -6021,5 +5993,39 @@
   "agent": "scalper",
   "symbol": "SPY",
   "note": "VWAP pullback bounce skipped: 1.43x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-01T13:06:32-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-95%) (tried 0.13, 0.09, 0.05, 0.01; mark 0.18, natural -0.77)"
+ },
+ {
+  "time": "2026-12-01T13:06:54-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.3)"
+ },
+ {
+  "time": "2026-12-01T13:07:06-05:00",
+  "type": "open",
+  "agent": "meanrev",
+  "symbol": "CAH",
+  "instrument": "stock",
+  "qty": 0.375,
+  "price": 266.794,
+  "cost": 100.05,
+  "stop": 257.5,
+  "thesis": "CAH RSI(2) 5.6 washout 16.9% above its 200-day with a 257.50 stop and 278.66 target at the live 266.65 price, about 1.31:1 reward-to-risk, clearing the 0.8:1 floor; taken as a small starter despite the Consumer Staples avoid tag because the live ratio is clearly sound and the sector record is a small sample.",
+  "confidence": 2
+ },
+ {
+  "time": "2026-12-01T13:07:10-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "AMZN, GOOGL, META, MSFT, SPY",
+  "note": "defensive: AMZN, GOOGL and META are trending up on the 1-minute chart and above VWAP, and the crash radar is calm at 35, so half-size VWAP bounces in those names are reasonable. I'm skipping the overnight PG/KO/GE plan because none of those names appear in today's candidate data, and I'm skipping ANT and the c"
  }
 ]
