@@ -25549,5 +25549,50 @@
   ],
   "aggression": "stand_down",
   "why": "Only about 12 minutes remain before the 3:50 PM flat-out, which is too little time for a scalp to develop, and no setups are firing. PG is the only name with an uptrend and a clean VWAP position, but it is not worth forcing an entry this late."
+ },
+ {
+  "time": "2026-12-02T16:40:21-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-03",
+  "decision": "keep",
+  "why": "The fresh scan has no RSI(2) at or below 10 (lowest is CTAS at 14.4), and MCO's trigger hasn't fired. Crash radar is calm at 32 and SPY is still above its 200-day, so the plan's conditions hold and the existing PGR and CAH exits still apply.",
+  "summary": "No new entries unless MCO prints RSI(2) at or below 10 with a close at or below 469.9. Crash radar stays under 70 and SPY stays above its 200-day. Hold PGR and CAH to their stops, targets, and time exits, with no adds.",
+  "watchlist": [
+   {
+    "symbol": "MCO",
+    "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day, so reward is thin.",
+    "trigger": "RSI(2) at or below 10 and close at or below 469.9 (5-day average minus 0.8 x 1.5-ATR stop of about 17.9). Also require crash radar under 70 and SPY above its 200-day.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-02T16:40:29-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-03",
+  "decision": "keep",
+  "why": "Nothing in today's data changes the thesis. The plan made no trades and missed a +1.37% PG move, but the scorecard shows no acted-on picks and the 1.5x relative-volume filter may have blocked entries. Technology's -$5.28 record and the calm crash_radar (32) both still support staying in the lean-in sectors.",
+  "summary": "Watch for one or two VWAP pullback bounces in GE or PG, using $125 slices. Enter only if relative volume is at least 1.5x on the entry bar and price holds above VWAP on the next 1-minute bar. Target +0.4%, stop -0.3%, 45-minute limit, flat by the close. Stay out of Technology, Consumer Discretionary, Communication Services, KO and AAPL, and enter nothing if crash_radar reaches 70.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend; Staples is positive over 7 trades and PG rose 1.37% today with no entry taken",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar; skip if the live feed cannot confirm relative volume",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name; Industrials is the best-evidenced sector at +$1.90 over 10 trades",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
