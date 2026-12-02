@@ -38,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1161.34,
+     "last": 1150.91,
      "high_water": 1166.115
     }
    },
@@ -48,12 +48,8 @@
    "closed": 28,
    "wins": 4,
    "peak": 1340.54,
-   "max_dd": 0.5756,
+   "max_dd": 0.5758,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "Took a small put outside the lean-in sector because the breakdown is clean and SPY is in a downtrend; keep size at or under $150 and exit if the underlying closes back above 10.12."
-    },
     {
      "date": "2026-11-24",
      "note": "Retry VALE as a put at a $150 premium budget after the earlier blocked $ order; Materials is not on the avoid list, and I'm sizing to premium only with a hard exit if VALE closes back above 10.12."
@@ -209,6 +205,10 @@
     {
      "date": "2026-12-02",
      "note": "Passed on ARGX candidate 0: already holding it about 15% above its breakout, and adding would stack risk on an extended entry. Keeping settled cash for a Communication Services breakout or breakdown at 3x+ volume."
+    },
+    {
+     "date": "2026-12-02",
+     "note": "Passed on ARGX again: already holding it about 15% above the breakout, and adding would stack risk on an extended entry. Keeping settled cash for a Communication Services breakout at 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1253,7 +1253,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 264.15
+     "last": 264.26
     },
     "pos-9a5d66e6c1": {
      "kind": "stock",
@@ -1273,7 +1273,7 @@
       "pct_vs_sma5": -3.1
      },
      "sector": "Consumer Staples",
-     "last": 230.33
+     "last": 230.005
     }
    },
    "status": "active",
@@ -1284,10 +1284,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-25",
-     "note": "No trade: all four candidates fail the 0.8:1 floor (MPC ~0.32, PSX ~0.22, VLO ~0.27, MDT ~0.66), MDT's RSI(2) of 5.9 is above the 10 threshold, and there are no Financials setups. Keep cash until a Financials RSI(2)<=10 setup clears 0.8:1. Verify the settled-cash discrepancy (983.82 available vs the"
-    },
     {
      "date": "2026-11-25",
      "note": "No trade. Every candidate fails the 0.8:1 reward-to-risk floor (MPC ~0.39, PSX ~0.27, VLO ~0.36, MDT ~0.65, CRWD ~0.66, WST ~0.68), and most sit in avoid-list sectors. Keep cash until a Financials RSI(2)<=10 setup clears 0.8:1. Still need to reconcile the settled-cash figures (983.82 available vs. t"
@@ -1435,6 +1431,10 @@
     {
      "date": "2026-12-02",
      "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-02",
+     "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70."
     },
     {
      "date": "2026-12-02",
@@ -2831,7 +2831,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 739.035
+     "last": 738.68
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2847,7 +2847,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 739.035
+     "last": 738.68
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2863,7 +2863,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 739.035
+     "last": 738.68
     }
    },
    "status": "active",
@@ -2934,7 +2934,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.69,
+     "mark": 0.73,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2954,7 +2954,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.585,
+     "exit_half_spread": 1.54,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2999,7 +2999,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.39,
+     "exit_half_spread": 3.4,
      "peak_mark": 1.09
     }
    },
@@ -3570,15 +3570,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-02",
-    "made_at": "2026-12-02T11:38-05:00",
+    "made_at": "2026-12-02T12:08-05:00",
     "watch": [
      "PG",
      "XLP",
-     "IWM",
-     "RSP"
+     "IWM"
     ],
     "aggression": "defensive",
-    "why": "PG, XLP, IWM, and RSP are the only liquid names trading above their opening ranges with an up 1-minute trend and price at or above VWAP, so VWAP bounces are the only setup worth trading. SPY's rate of change is negative and most of the tape is down, so I'm keeping size at half and skipping the broad",
+    "why": "PG, XLP, and IWM are the liquid names trading above their opening ranges with an up 1-minute trend and price above VWAP, so VWAP bounces are the only setup worth taking. SPY's 20-day rate of change is negative and most of the tape is down, so I'm keeping half size and two slices.",
     "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
