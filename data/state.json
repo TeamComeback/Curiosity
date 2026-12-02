@@ -38,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1150.88,
+     "last": 1149.9,
      "high_water": 1166.115
     }
    },
@@ -50,10 +50,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-11-24",
-     "note": "No trade: the only candidate, FNGR, has a 0.05 stop against a 0.022 price (about 127% away), which can't be sized within budget, and it sits in an avoided sector. Holding the VALE put under its 10.12 underlying stop and keeping $563 settled cash for a Communication Services trigger (IBN >36.17, DIS "
-    },
     {
      "date": "2026-11-24",
      "note": "No trade: the only candidate, FNGR, has a 0.05 stop against a 0.022 price, too wide to size, and sits in an avoided sector. No Communication Services trigger (IBN >36.17, DIS >123.34, NFLX second close <56.56) has fired. Holding the VALE put under its 10.12 underlying stop and keeping settled cash."
@@ -209,6 +205,10 @@
     {
      "date": "2026-12-02",
      "note": "Only candidate is a duplicate ARGX breakout already held about 15% above its level; passing to avoid stacking risk. Hold settled cash for a Communication Services trigger at 3x+ volume."
+    },
+    {
+     "date": "2026-12-02",
+     "note": "Only candidate is a duplicate ARGX breakout, already held about 15% above its level. Pass, keep the 1099.12 stop, and hold settled cash for a Communication Services trigger at 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1253,7 +1253,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 268.225
+     "last": 268.125
     },
     "pos-9a5d66e6c1": {
      "kind": "stock",
@@ -1273,7 +1273,7 @@
       "pct_vs_sma5": -3.1
      },
      "sector": "Consumer Staples",
-     "last": 230.43
+     "last": 230.085
     }
    },
    "status": "active",
@@ -1284,10 +1284,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-25",
-     "note": "No trade: every candidate fails the 0.8:1 reward-to-risk floor (MPC ~0.32, VLO ~0.20, PSX ~0.12, WST ~0.70), and none are Financials. Stay in cash for a Financials RSI(2)<=10 setup that clears 0.8:1 while crash radar is in the warning zone."
-    },
     {
      "date": "2026-11-25",
      "note": "No trade. MPC's live reward-to-risk is about 0.28:1 (9.86 to the 359.54 target vs a 35.26 stop), far below the 0.8:1 floor, and Energy is on the avoid list. Stay in cash for a Financials RSI(2)<=10 setup that clears 0.8:1. Settled cash still reads 983.82 with nothing settling, so reconcile that agai"
@@ -1443,6 +1439,10 @@
     {
      "date": "2026-12-02",
      "note": "WMT washout rejected at about 0.65:1 (below the 0.8:1 floor, Consumer Staples on avoid list). Holding PGR and CAH to their stops, targets, and max-hold exits; waiting for a Financials setup at 0.8:1 or better or the MCO trigger (RSI(2) <= 10, close <= 469.9)."
+    },
+    {
+     "date": "2026-12-02",
+     "note": "WMT RSI(2) 9.9 washout rejected: stop 122.36 to target 129.87 is about 0.63:1, below the 0.8:1 floor, and Consumer Staples is on the avoid list. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits; waiting for a Financials washout at 0.8:1 or better or the MC"
     }
    ],
    "last_exits": {
@@ -2831,7 +2831,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 740.535
+     "last": 740.13
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2847,7 +2847,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 740.535
+     "last": 740.13
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2863,7 +2863,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 740.535
+     "last": 740.13
     }
    },
    "status": "active",
@@ -2934,7 +2934,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.47,
+     "mark": 0.45,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2954,7 +2954,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.775,
+     "exit_half_spread": 0.75,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2979,7 +2979,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.23,
+     "mark": 0.28,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2999,7 +2999,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.41,
+     "exit_half_spread": 3.44,
      "peak_mark": 1.09
     }
    },
@@ -3570,14 +3570,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-02",
-    "made_at": "2026-12-02T15:11-05:00",
+    "made_at": "2026-12-02T15:38-05:00",
     "watch": [
+     "PG",
      "SPY",
-     "QQQ",
-     "IWM"
+     "QQQ"
     ],
     "aggression": "stand_down",
-    "why": "With about 39 minutes before the 3:50 PM flat-out, no setups are firing and PG's 1-minute trend is down, so forcing late entries adds risk for little time to work. The overnight plan also excludes the trending tech names, and GE has no live data here, so I'm keeping the stand-down and shortening the",
+    "why": "Only about 12 minutes remain before the 3:50 PM flat-out, which is too little time for a scalp to develop, and no setups are firing. PG is the only name with an uptrend and a clean VWAP position, but it is not worth forcing an entry this late.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
