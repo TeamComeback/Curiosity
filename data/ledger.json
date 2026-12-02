@@ -25351,5 +25351,50 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-02T07:40:18-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-02",
+  "decision": "keep",
+  "why": "Nothing in today's scan changes the plan. MCO is still about 2% above its 469.9 trigger (RSI 18.9, not 10), and the only true washout, MSFT (RSI 6.8), pays about 0.49:1, below the 0.8:1 floor. The scan's sector tags also look unreliable (AAPL tagged Financials, MSFT tagged Consumer Discretionary, CTAS tagged Real Estate).",
+  "summary": "No new entries unless MCO prints RSI(2) at or below 10 with a close at or below 469.9, crash radar stays under 70, and SPY holds above its 200-day. Manage PGR and CAH to their stops and targets, with no adds.",
+  "watchlist": [
+   {
+    "symbol": "MCO",
+    "setup": "Financials washout candidate. RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day, so reward is thin.",
+    "trigger": "RSI(2) at or below 10 and close at or below 469.9 (5-day average minus 0.8 x 1.5-ATR stop of about 17.9). Also require crash radar under 70 and SPY above its 200-day.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-02T07:40:28-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-02",
+  "decision": "revise",
+  "why": "The filters are still the core problem: Technology has cost $5.28 over 56 trades, and the scan's strongest movers are all Technology names I'm avoiding. Yesterday's PG pick fell 0.55% while GE rose 1.54%, and neither PG nor GE appears in today's fresh scan, so the setups need fresh confirmation. Crash radar is calm at 35, so the plan can stay active.",
+  "summary": "Only trade one or two VWAP pullback bounces in PG or GE, in $125 slices, with a 0.4% target, a 0.3% stop, and a 45-minute limit. Enter only when rel volume is at least 1.5x and price holds above VWAP on the next 1-minute bar. Stay out of all Technology, Consumer Discretionary, Communication Services, KO, and AAPL, and enter nothing if crash_radar reaches 70.",
+  "watchlist": [
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name; Industrials is the best-evidenced sector (+$1.90 over 10 trades)",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend; Staples is positive over 7 trades",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar; skip if PG is not confirmed in the live feed",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
