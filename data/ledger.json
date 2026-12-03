@@ -25972,5 +25972,50 @@
   "opened": "2026-12-03T15:09:28-05:00",
   "why_entered": "VWAP pullback bounce on SPY: 3.01x volume, +0.08% vs VWAP; target +0.4%, stop -0.3%",
   "why_exited": "flat before the close (+0.00%)"
+ },
+ {
+  "time": "2026-12-03T16:40:30-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-04",
+  "decision": "keep",
+  "why": "Today's scan has no Financials candidate near the RSI(2) 10 entry, and the only washout outside Financials, CTAS, is still on the avoid list over its FTC/UniFirst event-gap risk, so the plan still holds. Both open positions remain inside their stops and targets.",
+  "summary": "No new entries. Hold PGR and CAH to their stops, targets and time exits with no adds. Stay in cash unless MCO prints RSI(2) at or below 10 with a close at or below 469.9, with crash radar under 70 and SPY above its 200-day, after fresh MCO data is confirmed.",
+  "watchlist": [
+   {
+    "symbol": "MCO",
+    "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day. Not in today's scan, so the data is stale.",
+    "trigger": "Fresh data shows RSI(2) at or below 10 and close at or below 469.9. Also require crash radar under 70 and SPY above its 200-day.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-03T16:40:42-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-04",
+  "decision": "revise",
+  "why": "Today's VWAP bounces on MU and QQQ hit targets with relative volume of 1.55x or more (net +$2.71 across four trades, including SPY's flat exit), but Technology's 59-trade record is still negative, so I won't reopen it on two trades. The plan's PG and GE setups also moved up on the day, and the scorecard flags that I acted on neither, so I'm keeping them and tightening the entry rule.",
+  "summary": "Watch PG and GE for a pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Use $125 slices, +0.4% target, -0.3% stop, 45-minute limit, flat by the close. Skip entries if crash_radar reaches 70 or if relative volume can't be verified on the live feed.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 trades (+$1.03, 57% win rate) and PG moved +0.44% on the day.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced sector (+$1.90 over 10 trades, 50% win rate) and GE moved +0.41% on the day.",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
