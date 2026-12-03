@@ -1019,6 +1019,20 @@
  ],
  "journal": [
   {
+   "time": "2026-12-03T07:40:23-05:00",
+   "type": "plan",
+   "agent": "scalper",
+   "note": "Pre-market call: keep. Nothing in today's data beats the current plan. Technology is still losing money and the semis are selling off, which supports staying out. The scan does not include PG or GE, so their liquidity and trend remain unverified and the entry triggers stay strict.",
+   "symbol": "PG, GE"
+  },
+  {
+   "time": "2026-12-03T07:40:14-05:00",
+   "type": "plan",
+   "agent": "meanrev",
+   "note": "Pre-market call: keep. The fresh scan has no Financials washout: AAPL (RSI(2) 23) and MSFT (20.2) are not washouts, and CTAS, XRT and PKG fail the reward-to-risk floor. Crash radar is calm at 32 and SPY is above its 200-day, so the existing plan still holds.",
+   "symbol": "MCO"
+  },
+  {
    "time": "2026-12-02T20:10:23-05:00",
    "type": "plan",
    "agent": "scalper",
@@ -1424,20 +1438,6 @@
    "type": "plan",
    "agent": "meanrev",
    "note": "Pre-market call: keep. Nothing in today's scan changes the plan. MCO is still about 2% above its 469.9 trigger (RSI 18.9, not 10), and the only true washout, MSFT (RSI 6.8), pays about 0.49:1, below the 0.8:1 floor. The scan's sector tags also look unreliable (AAPL tagged Financials, MSFT tagged Consumer Discretionary, CTAS tagged Real Estate).",
-   "symbol": "MCO"
-  },
-  {
-   "time": "2026-12-01T20:10:28-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "Evening check-in: keep. Today's fresh scan contains no Industrials or Consumer Staples setup, and PG fell 0.55% while GE rose 1.54%, so the plan's evidence is unchanged. Lean-in sectors still have the only positive records, so I'm keeping the plan at one slice while the samples are small.",
-   "symbol": "PG, GE"
-  },
-  {
-   "time": "2026-12-01T20:10:18-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Evening check-in: keep. Nothing in the fresh scan meets the entry rules. MSFT is a washout at RSI(2) 6.8, but its reward-to-risk is about 0.49:1 and Consumer Discretionary is outside the focus. The other Financials names are not at RSI(2) 10 yet, and the open positions are still within their stops and targets.",
    "symbol": "MCO"
   }
  ],
@@ -3508,16 +3508,16 @@
   },
   "meanrev": {
    "for_day": "2026-12-03",
-   "made_at": "2026-12-02T20:10-05:00",
-   "session": "Evening check-in",
+   "made_at": "2026-12-03T07:40-05:00",
+   "session": "Pre-market call",
    "decision": "keep",
-   "why": "The fresh scan has no setup that clears the 0.8:1 floor. CTAS, XRT, PKG and MSFT are either not at RSI(2) 10 or have reward-to-risk of 0.3 to 0.5:1, and AAPL is not a washout. The MCO trigger has not fired, and PGR and CAH are still within their stops and targets.",
+   "why": "The fresh scan has no Financials washout: AAPL (RSI(2) 23) and MSFT (20.2) are not washouts, and CTAS, XRT and PKG fail the reward-to-risk floor. Crash radar is calm at 32 and SPY is above its 200-day, so the existing plan still holds.",
    "summary": "Hold PGR and CAH to their stops, targets and time exits with no adds. Stay in cash unless MCO prints RSI(2) at or below 10 with a close at or below 469.9, with crash radar under 70 and SPY above its 200-day.",
    "watchlist": [
     {
      "symbol": "MCO",
-     "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day, so reward is thin. No fresh MCO data in today's scan.",
-     "trigger": "RSI(2) at or below 10 and close at or below 469.9 (5-day average minus 0.8 x 1.5-ATR stop of about 17.9). Also require crash radar under 70 and SPY above its 200-day.",
+     "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day, so reward is thin. No fresh MCO data in today's scan, so treat this as stale.",
+     "trigger": "RSI(2) at or below 10 and close at or below 469.9 (5-day average minus 0.8 x 1.5-ATR stop of about 17.9). Also require crash radar under 70 and SPY above its 200-day, and confirm fresh MCO data before acting.",
      "instrument": "stock",
      "max_dollars": 150,
      "conviction": 2
@@ -3534,14 +3534,14 @@
     }
    ],
    "avoid": [
-    "CTAS: RSI(2) 14.4 is not a washout, target is only about 2.3 above the close against a 6.7 stop (about 0.34:1), and the FTC lawsuit to block the UniFirst deal is a headline risk.",
+    "CTAS: RSI(2) 14.4 is not a washout, target is only about 2.3 above the close against a 6.7 stop (about 0.34:1), and the FTC suit to block the UniFirst deal is a headline risk.",
     "XRT: RSI(2) 14.6, reward-to-risk about 0.36:1, and it is an ETF outside the focus.",
     "PKG: RSI(2) 16.5 is not a washout, reward-to-risk about 0.54:1, and Materials is outside the focus.",
-    "MSFT: scan shows RSI(2) 20.2 (the prior note said 6.8), reward-to-risk about 0.29:1 against a 25.7 stop, and it is tagged Consumer Discretionary, outside the focus.",
+    "MSFT: scan shows RSI(2) 20.2, reward-to-risk about 0.29:1 against a 25.7 stop, and it trades as Consumer Discretionary, outside the focus.",
     "AAPL: RSI(2) 23.0 is not a washout, and reward-to-risk is poor.",
     "Consumer Staples, including adding to CAH: negative sector record (-7.77)."
    ],
-   "brainstorm": "",
+   "brainstorm": "Test whether a Financials washout is more likely after a day of crash radar falling below 40, since calm regimes may produce cleaner snap-backs. Log it as a tweak only, not a rule change.",
    "revisions": [
     {
      "at": "2026-12-02T16:40-05:00",
@@ -3561,6 +3561,19 @@
      "session": "Evening check-in",
      "decision": "keep",
      "why": "The fresh scan has no setup that clears the 0.8:1 floor. CTAS, XRT, PKG and MSFT are either not at RSI(2) 10 or have reward-to-risk of 0.3 to 0.5:1, and AAPL is not a washout. The MCO trigger has not fired, and PGR and CAH are still within their stops and targets.",
+     "watch": [
+      {
+       "symbol": "MCO",
+       "instrument": "stock",
+       "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-03T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "keep",
+     "why": "The fresh scan has no Financials washout: AAPL (RSI(2) 23) and MSFT (20.2) are not washouts, and CTAS, XRT and PKG fail the reward-to-risk floor. Crash radar is calm at 32 and SPY is above its 200-day, so the existing plan still holds.",
      "watch": [
       {
        "symbol": "MCO",
@@ -3695,24 +3708,24 @@
   },
   "scalper": {
    "for_day": "2026-12-03",
-   "made_at": "2026-12-02T20:10-05:00",
-   "session": "Evening check-in",
+   "made_at": "2026-12-03T07:40-05:00",
+   "session": "Pre-market call",
    "decision": "keep",
-   "why": "Nothing in tonight's data changes the setup: the scan is calm (crash_radar 32), no positions are open, and Industrials and Staples are still the only positive sectors. The edge is thin and the sample small, so I'm not retuning parameters.",
-   "summary": "Wait for a VWAP pullback bounce in PG or GE with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Use $125 slices, target +0.4%, stop -0.3%, 45-minute limit, flat by the close. Stay out of Technology, Consumer Discretionary, Communication Services, KO and AAPL, and take no entries if crash_radar reaches 70.",
+   "why": "Nothing in today's data beats the current plan. Technology is still losing money and the semis are selling off, which supports staying out. The scan does not include PG or GE, so their liquidity and trend remain unverified and the entry triggers stay strict.",
+   "summary": "Wait for a VWAP pullback bounce in PG or GE with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Use $125 slices, target +0.4%, stop -0.3%, 45-minute limit, flat by the close. No entries if crash_radar reaches 70, and skip any name whose relative volume can't be confirmed.",
    "watchlist": [
     {
      "symbol": "PG",
-     "setup": "Consumer Staples VWAP pullback bounce in an uptrend; Staples is positive over 7 trades and PG rose 1.37% today with no entry taken",
-     "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar; skip if the live feed cannot confirm relative volume",
+     "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 trades (+$1.03, 57% win rate) and PG rose 1.37% on the prior session.",
+     "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed cannot confirm relative volume.",
      "instrument": "stock",
      "max_dollars": 125,
      "conviction": 2
     },
     {
      "symbol": "GE",
-     "setup": "Industrials VWAP pullback in a trending name; Industrials is the best-evidenced sector at +$1.90 over 10 trades",
-     "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar",
+     "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced sector (+$1.90 over 10 trades, 50% win rate).",
+     "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar.",
      "instrument": "stock",
      "max_dollars": 125,
      "conviction": 2
@@ -3720,14 +3733,14 @@
    ],
    "position_plans": [],
    "avoid": [
-    "Technology (NVDA, AMD, MU, AVGO, SOXL, SMH, SOXX, TSM, INTC, SNDK, SPCX, QQQ, TSLA): -$5.28 over 56 trades, and today's high-ATR moves are outside this setup's edge",
+    "Technology (NVDA, AMD, MU, AVGO, SOXL, SMH, SOXX, TSM, INTC, SNDK, SPCX, QQQ, TSLA): -$5.28 over 56 trades; semis are down sharply today and high-ATR moves don't fit a 0.4% target",
     "Consumer Discretionary (AMZN, MSFT): -$0.72 over 11 trades",
-    "Communication Services (META, GOOGL, GOOG): 42% win rate, near breakeven over 12 trades",
+    "Communication Services (META, GOOGL, GOOG): 42% win rate over 12 trades, near breakeven",
     "KO: headline-driven range too wide for a 0.4% target",
     "AAPL: scan tags it Financials, which conflicts with its usual classification; leave it alone until resolved",
     "PG or GE if relative volume cannot be verified on the entry bar"
    ],
-   "brainstorm": "Test whether max_extension_pct (0.875) is starving entries. Only one trade was logged last week, so log every rejected VWAP bounce with its reason for a few weeks before changing any parameter.",
+   "brainstorm": "Test a tighter 0.3% target with a 30-minute hold on Staples only. The notes say most time-limit exits sit near 0% and trades give back gains, so a faster exit might capture more of the move. Keep the current stop and slice sizes unchanged.",
    "revisions": [
     {
      "at": "2026-12-02T16:40-05:00",
@@ -3762,6 +3775,24 @@
        "symbol": "GE",
        "instrument": "stock",
        "setup": "Industrials VWAP pullback in a trending name; Industrials is the best-evidenced "
+      }
+     ]
+    },
+    {
+     "at": "2026-12-03T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "keep",
+     "why": "Nothing in today's data beats the current plan. Technology is still losing money and the semis are selling off, which supports staying out. The scan does not include PG or GE, so their liquidity and trend remain unverified and the entry triggers stay strict.",
+     "watch": [
+      {
+       "symbol": "PG",
+       "instrument": "stock",
+       "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 "
+      },
+      {
+       "symbol": "GE",
+       "instrument": "stock",
+       "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced "
       }
      ]
     }
@@ -4031,6 +4062,11 @@
    "date": "2026-12-23",
    "open": "09:30",
    "close": "16:00"
+  },
+  {
+   "date": "2026-12-24",
+   "open": "09:30",
+   "close": "13:00"
   }
  ],
  "radar": {
@@ -4340,8 +4376,8 @@
     "Broad market / other"
    ],
    "why": "Financials is 5 wins in 6 trades (+10.25, avg +1.71), the only clearly positive sector with a real sample. Technology (-14.20), Health Care (-4.63), Consumer Staples (-7.77) and Broad market / other (-13.44 over 9 trades) are negative. Today's scan has no Financials washout that clears the floor, so",
-   "set_at": "2026-12-02T20:10-05:00",
-   "expires": "2026-12-16"
+   "set_at": "2026-12-03T07:40-05:00",
+   "expires": "2026-12-17"
   },
   "scalper": {
    "lean_in": [
@@ -4353,9 +4389,9 @@
     "Consumer Discretionary",
     "Communication Services"
    ],
-   "why": "Industrials (+$1.90 over 10 trades, 50% win rate) and Consumer Staples (+$1.03 over 7 trades, 57% win rate) are the only clearly positive sectors, though the samples are small. Technology (-$5.28 over 56 trades) and Consumer Discretionary (-$0.72 over 11) are negative, and Communication Services is ",
-   "set_at": "2026-12-02T20:10-05:00",
-   "expires": "2026-12-16"
+   "why": "Industrials (+$1.90 over 10 trades) and Consumer Staples (+$1.03 over 7 trades) are the only clearly positive sectors, though the samples are small. Technology (-$5.28 over 56 trades) and Consumer Discretionary (-$0.72 over 11) are negative, and Communication Services is near breakeven. Crash radar ",
+   "set_at": "2026-12-03T07:40-05:00",
+   "expires": "2026-12-17"
   }
  },
  "sector_stats": {
@@ -4710,5 +4746,5 @@
   "core_size": 500
  },
  "recap_updated": "2026-12-02T16:40-05:00",
- "plans_updated": "2026-12-02T20:10-05:00"
+ "plans_updated": "2026-12-03T07:40-05:00"
 }
