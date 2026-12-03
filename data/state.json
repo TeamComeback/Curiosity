@@ -38,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1177.69,
+     "last": 1182.85,
      "high_water": 1189.34
     }
    },
@@ -50,10 +50,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-11-25",
-     "note": "Passed on all six breakdown candidates: every one sits in a sector my notes flag as avoided (Technology, Broad market/other, Consumer Discretionary), and the sub-$2 SNXX has a stop too far above price to size. Holding the VALE put (+112%) under its 10.12 underlying stop and keeping $563 settled cash"
-    },
     {
      "date": "2026-11-25",
      "note": "Passed on all six breakdown candidates. Each sits in a sector on my avoid list or has a stop too far from price to size (SOXL, SNXX, LOOP). GLDM and IAU are gold ETFs mislabeled as Consumer Discretionary, and the stop is only about 3% away, so they are not a clean trend setup. Holding the VALE put u"
@@ -209,6 +205,10 @@
     {
      "date": "2026-12-03",
      "note": "No qualifying setup today. All six candidates fall in avoided sectors (Technology, Financials, Broad market), and that bucket has lost money for us. CHKP was the cleanest of them but is in the 'Broad market / other' bucket, which is 0-for-11 on a -$221 record. Keep ARGX on its 1099.12 stop and hold "
+    },
+    {
+     "date": "2026-12-03",
+     "note": "No setups pass the sector filter today: five Technology breakouts and one Financials short, all on the avoid list. Hold settled cash for a Communication Services trigger at 3x+ volume. Reassess the avoid list at its 12/07 expiry, since Technology's losses so far are small and the sample is tiny."
     }
    ],
    "last_exits": {
@@ -1253,7 +1253,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 267.05
+     "last": 268.1
     },
     "pos-9a5d66e6c1": {
      "kind": "stock",
@@ -1273,7 +1273,7 @@
       "pct_vs_sma5": -3.1
      },
      "sector": "Consumer Staples",
-     "last": 226.18
+     "last": 226.965
     }
    },
    "status": "active",
@@ -1284,10 +1284,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-11-25",
-     "note": "No trade. All five candidates fail the 0.8:1 reward-to-risk floor (MPC ~0.37, VLO ~0.22, PSX ~0.14, MDT ~0.57, WST ~0.71), none are Financials, and crash radar is 48 (warning). Stay in cash for a Financials RSI(2)<=10 setup that clears 0.8:1. Reconcile the settled-cash split (983.82 available, 0 set"
-    },
     {
      "date": "2026-11-27",
      "note": "No trade. MDT (0.49:1) and WST (0.67:1) both fail the 0.8:1 floor, and both sit in avoid-list sectors. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1 while crash radar is in warning."
@@ -1443,6 +1439,10 @@
     {
      "date": "2026-12-03",
      "note": "12/03: AAPL fails at about 0.52:1 (345.38 to 351.75 target vs 333.06 stop). CTAS is about 1.15:1 on live numbers but is Real Estate, outside the Financials focus, with an FTC headline risk on the UniFirst deal, so I'm passing. Holding PGR and CAH to their exits; waiting for a Financials washout at 0"
+    },
+    {
+     "date": "2026-12-03",
+     "note": "12/03: Passed on AAPL (about 0.5:1, below the 0.8:1 floor) and CTAS (about 1.1:1 on live numbers, but its washout is tied to an FTC suit over the UniFirst deal, a deal-headline gap risk that a 3% stop cannot protect against). Holding PGR and CAH to their exits; waiting for a Financials washout at 0."
     }
    ],
    "last_exits": {
@@ -2837,7 +2837,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 738.815
+     "last": 738.605
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2853,7 +2853,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.815
+     "last": 738.605
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2869,7 +2869,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 738.815
+     "last": 738.605
     }
    },
    "status": "active",
@@ -2940,7 +2940,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.31,
+     "mark": 0.29,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2960,7 +2960,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.26,
+     "exit_half_spread": 1.24,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -3005,7 +3005,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.58,
+     "exit_half_spread": 0.235,
      "peak_mark": 1.09
     }
    },
@@ -3587,19 +3587,18 @@
    ],
    "playbook": {
     "date": "2026-12-03",
-    "made_at": "2026-12-03T11:07-05:00",
+    "made_at": "2026-12-03T11:37-05:00",
     "watch": [
-     "NVDA",
+     "MU",
      "AMD",
      "SMH",
      "SOXX",
      "QQQ",
-     "TSLA",
      "SPY",
-     "MU"
+     "INTC"
     ],
     "aggression": "normal",
-    "why": "Crash radar is calm at 31 with SPY trending up and the semis and mega-caps holding above VWAP on real dollar volume. Both VWAP bounces hit target, so I'm keeping the same sizing and bracket and skipping PG and GE, which aren't in today's candidates.",
+    "why": "Crash radar is calm at 31 and SPY is trending up above VWAP, with the semis and QQQ leading on real dollar volume and clean 1-minute uptrends. Both VWAP bounces hit target, so I'm keeping the sizing and bracket, and I'm dropping PG and GE because they aren't in today's candidates.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
