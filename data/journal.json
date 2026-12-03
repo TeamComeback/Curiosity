@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-11-16T11:06:32-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-95%) (tried 0.10, 0.07, 0.04, 0.01; mark 0.15, natural -1.73)"
- },
- {
-  "time": "2026-11-16T11:06:53-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.73)"
- },
- {
-  "time": "2026-11-16T11:07:09-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "QQQ, SPY, MSFT, AVGO, MU",
-  "note": "defensive: SPY has turned trend-up on the 1-minute chart and is back at VWAP, and several megacaps and semis (MSFT, AVGO, MU, AMZN) are holding above VWAP, with QQQ showing a VWAP pullback bounce. Defensive size, with only VWAP bounces in liquid names, fits a market that's mixed rather than clearly trending."
- },
- {
   "time": "2026-11-16T11:23:16-05:00",
   "type": "skip",
   "agent": "scalper",
@@ -5981,5 +5960,38 @@
   "agent": "scalper",
   "symbol": "AMD",
   "note": "VWAP pullback bounce skipped: 0.78x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-03T10:26:42-05:00",
+  "type": "skip",
+  "agent": "scalper",
+  "symbol": "SPY",
+  "note": "VWAP pullback bounce skipped: 0.91x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-03T10:26:43-05:00",
+  "type": "open",
+  "agent": "scalper",
+  "symbol": "MU",
+  "instrument": "stock",
+  "qty": 0.3318,
+  "price": 751.436,
+  "cost": 249.33,
+  "stop": 749.09,
+  "thesis": "VWAP pullback bounce on MU: 2.16x volume, +0.64% vs VWAP; target +0.4%, stop -0.3%",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-03T10:28:44-05:00",
+  "type": "open",
+  "agent": "scalper",
+  "symbol": "QQQ",
+  "instrument": "stock",
+  "qty": 0.3728,
+  "price": 668.726,
+  "cost": 249.3,
+  "stop": 666.76,
+  "thesis": "VWAP pullback bounce on QQQ: 1.55x volume, +0.31% vs VWAP; target +0.4%, stop -0.3%",
+  "confidence": 3
  }
 ]
