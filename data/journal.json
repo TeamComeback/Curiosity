@@ -1,38 +1,5 @@
 [
  {
-  "time": "2026-11-17T10:08:23-05:00",
-  "type": "open",
-  "agent": "trend",
-  "symbol": "DIS",
-  "instrument": "stock",
-  "qty": 0.6556,
-  "price": 121.226,
-  "cost": 79.48,
-  "stop": 116.69,
-  "thesis": "DIS cleared its 40-day breakout at 120.72 on 5.3x relative volume with ROC20 +8.4% and 16.8% above its 200-day SMA, in a calm tape (crash radar 27) and in the lean-in Communication Services sector; the 116.69 stop (2 ATR) risks about 3.8% of the entry, roughly $9 on this size.",
-  "confidence": 4
- },
- {
-  "time": "2026-11-17T10:08:30-05:00",
-  "type": "sizing",
-  "agent": "meanrev",
-  "symbol": "SAP",
-  "note": "$300.00 -> $199.57: capped at 20% of the firm"
- },
- {
-  "time": "2026-11-17T10:08:30-05:00",
-  "type": "open",
-  "agent": "meanrev",
-  "symbol": "SAP",
-  "instrument": "stock",
-  "qty": 0.895,
-  "price": 223.66,
-  "cost": 200.18,
-  "stop": 214.83,
-  "thesis": "SAP RSI(2) 2.5 washout 16% above its 200-day in a calm regime (crash radar 27); live stop 214.83 to target 231.99 is about 1.11:1 on current prices, clearing my 1:1 floor, so I'm taking a starter size.",
-  "confidence": 3
- },
- {
   "time": "2026-11-17T10:08:34-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6041,5 +6008,39 @@
   "agent": "scalper",
   "symbol": "RSP, XLP, MU, SNDK, SOXX",
   "note": "defensive: SPY is down and below its 200-day average, and most names are under VWAP on down 1-minute trends, so I'm keeping only half-size VWAP bounces. RSP and XLP are above VWAP and their opening range, and MU and SNDK are in 1-minute uptrends near VWAP, so those are the only pullback candidates; GE and PG a"
+ },
+ {
+  "time": "2026-12-04T10:42:14-05:00",
+  "type": "skip",
+  "agent": "scalper",
+  "symbol": "RSP",
+  "note": "VWAP pullback bounce skipped: 1.18x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-04T10:44:15-05:00",
+  "type": "open",
+  "agent": "scalper",
+  "symbol": "MU",
+  "instrument": "stock",
+  "qty": 0.1738,
+  "price": 719.234,
+  "cost": 125.0,
+  "stop": 717.0,
+  "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-04T10:46:16-05:00",
+  "type": "close",
+  "agent": "scalper",
+  "symbol": "MU",
+  "qty": 0.1738,
+  "entry": 719.234,
+  "exit": 715.266,
+  "pnl": -0.69,
+  "note": "stop (-0.46%)",
+  "opened": "2026-12-04T10:44:15-05:00",
+  "confidence": 3,
+  "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%"
  }
 ]
