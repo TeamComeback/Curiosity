@@ -36,7 +36,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1203.32,
+     "last": 1203.05,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -58,7 +58,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 35.91,
+     "last": 36.255,
      "high_water": 36.905
     }
    },
@@ -70,10 +70,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-11-27",
-     "note": "No candidates today and no game plan. Hold the VALE put under its 10.12 underlying stop, keep the $563 cash settled for a Communication Services breakout at 3x+ volume, and pass on wide-stop setups that can't be sized."
-    },
     {
      "date": "2026-11-27",
      "note": "Passed on LOOP: it is in the avoided Broad market/other sector, its 0.14 stop is about 27% above the 0.11 price (too wide to size on $563), and that sector is 2-for-11 with -$221. Holding the VALE put under its 10.12 stop and waiting for a Communication Services trigger at 3x+ volume."
@@ -229,6 +225,10 @@
     {
      "date": "2026-12-04",
      "note": "No candidates this cycle. Holding ARGX (stop 1126.65, trust the position record over stale notes) and NTSK (stop 32.74), with settled cash kept for a clean 3x-volume breakout."
+    },
+    {
+     "date": "2026-12-04",
+     "note": "Taking the ORCL put breakdown despite the Technology avoid tag, because my own notes say to trade clean 3x-volume setups on their merits. Sized near the full settled cash since a 30-60 DTE ATM put likely costs $400-550, so the order may be blocked; if so, I'll keep the cash for Communication Service"
     }
    ],
    "last_exits": {
@@ -1273,7 +1273,7 @@
       "pct_vs_sma5": -4.3
      },
      "sector": "Consumer Staples",
-     "last": 269.02
+     "last": 269.18
     }
    },
    "status": "active",
@@ -1284,10 +1284,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-01",
-     "note": "Passed KO, MCK and CAH. All three are Consumer Staples, which is on my avoid list after -7.77 there. KO is about 0.83:1 on the hint target but only just clears the 0.8:1 floor, and the earlier KO checks in my notes came out near 0.6:1. MCK is about 0.54:1, which fails. CAH is about 0.89:1, but it is"
-    },
     {
      "date": "2026-12-01",
      "note": "Passed KO (about 0.81:1), MCK (about 0.54:1) and CAH (about 0.87:1). All three are Consumer Staples, which is on the avoid list after -7.77, and KO and CAH only just touch the 0.8:1 floor. Stay in cash for a Financials RSI(2)<=10 setup above the 200-day that clears 0.8:1, such as PGR on a refreshed "
@@ -1443,6 +1439,10 @@
     {
      "date": "2026-12-04",
      "note": "12/04: No candidates and no fresh MCO read, so no entries. Holding CAH to its 257.50 stop, 278.66 target, or the 12/08 time exit. Watching MCO for RSI(2) at or below 10 with a close at or below 469.9 and a 0.8:1 reward-to-risk."
+    },
+    {
+     "date": "2026-12-04",
+     "note": "BNY washout (RSI2 9.6) is at about 0.64:1 on the 139.81 stop and 148.57 target, below the 0.8:1 floor, so no entry. Holding CAH to its 257.50 stop, 278.66 target, or the 12/08 time exit; waiting for MCO fresh data or another Financials setup at 0.8:1 or better."
     }
    ],
    "last_exits": {
@@ -2849,7 +2849,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 731.19
+     "last": 729.8
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2865,7 +2865,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.19
+     "last": 729.8
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2881,7 +2881,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 731.19
+     "last": 729.8
     }
    },
    "status": "active",
@@ -3017,7 +3017,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.97,
+     "exit_half_spread": 1.93,
      "peak_mark": 1.09
     }
    },
@@ -3588,12 +3588,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-04",
-    "made_at": "2026-12-04T10:08-05:00",
+    "made_at": "2026-12-04T10:38-05:00",
     "watch": [
-     "MSFT"
+     "RSP",
+     "XLP",
+     "MU",
+     "SNDK",
+     "SOXX"
     ],
-    "aggression": "stand_down",
-    "why": "SPY is down 0.5% with a 3.6% 20-day rate of change, and nearly every candidate is below VWAP on a down 1-minute trend, so there are no uptrending VWAP pullbacks to buy. GE and PG aren't in today's candidate list, so I'm dropping the overnight plan and keeping only MSFT on watch in case it reclaims a",
+    "aggression": "defensive",
+    "why": "SPY is down and below its 200-day average, and most names are under VWAP on down 1-minute trends, so I'm keeping only half-size VWAP bounces. RSP and XLP are above VWAP and their opening range, and MU and SNDK are in 1-minute uptrends near VWAP, so those are the only pullback candidates; GE and PG a",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
