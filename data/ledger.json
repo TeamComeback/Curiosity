@@ -26355,5 +26355,50 @@
   ],
   "aggression": "stand_down",
   "why": "SPY is below its 200-day with a -3.6% 20-day ROC, and most candidates are trending down on the 1-minute chart with about 40 minutes until the 3:50 flat. GE and PG aren't in today's candidate list, so the overnight plan can't be verified, and a 45-minute hold won't fit before the close."
+ },
+ {
+  "time": "2026-12-04T16:40:28-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-07",
+  "decision": "revise",
+  "why": "The fresh scan now has one Financials washout that could be bought but none that clears the 0.8:1 floor (AAPL about 0.35:1, BLK about 0.36:1). MSFT is a new RSI(2) 2.0 washout that does clear the floor at about 0.89:1, but it is tagged Consumer Discretionary, outside my Financials focus.",
+  "summary": "Hold CAH to its 257.50 stop, 278.66 target, or the 12/08 time exit with no adds. Consider one starter on MSFT only if it still reads RSI(2) at or below 10 and its entry gives at least 0.8:1 against a 1.5-ATR stop. Otherwise stay in cash.",
+  "watchlist": [
+   {
+    "symbol": "MSFT",
+    "setup": "Washout: RSI(2) 2.0, close 450.20 vs 5-day average 471.08, 0.7% above the 200-day. Reward-to-risk about 0.89:1 on a 1.5-ATR (15.58) stop.",
+    "trigger": "Enter at the open only if the price is still at or below about 452 and the stop/target math still gives at least 0.8:1 (stop about 23 below entry, target at the 5-day average). Skip if it gaps up above about 460 or the RSI(2) is no longer at or below 10.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04T16:40:38-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-07",
+  "decision": "keep",
+  "why": "Today's MU stop and the Technology selloff (SPY -1.47%, QQQ -2.61%) reinforce avoiding high-ATR tech, but they don't change the Industrials and Staples thesis. Crash radar is calm at 38 and there are no open positions, so the existing plan still holds.",
+  "summary": "Only take verified VWAP pullback bounces in GE (Industrials) and PG (Consumer Staples), each needing at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Use four $125 slices with a +0.4% target, -0.3% stop, and 45-minute limit, flat by the close. Skip everything if crash_radar reaches 70 or relative volume can't be confirmed on the live feed.",
+  "watchlist": [
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced sector (+$1.90 over 10 trades, 50% win rate), though the sample is small. GE lost 0.84% in the last session, so require a clear trend before entry.",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 trades (+$1.03, 57% win rate), and PG gained 0.42% last session.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
