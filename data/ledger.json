@@ -26017,5 +26017,72 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-03T20:10:15-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-04",
+  "decision": "keep",
+  "why": "Nothing in tonight's scan clears the 0.8:1 floor with a clean event profile. CTAS has FTC/UniFirst gap risk and sits outside the focus, AAPL is about 0.5:1, and the Financials names are not yet washouts. Both open positions still have live stops and targets, so I'm holding.",
+  "summary": "No new entries. Hold PGR and CAH to their stops, targets and time exits with no adds. Stay in cash unless fresh MCO data shows RSI(2) at or below 10 with a close at or below 469.9, crash radar under 70 and SPY above its 200-day.",
+  "watchlist": [
+   {
+    "symbol": "MCO",
+    "setup": "Financials washout candidate. Last read RSI(2) 18.9, close 479.77, 5-day average 484.24, only 2.6% above its 200-day. Not in tonight's scan, so the data is stale.",
+    "trigger": "Fresh MCO data shows RSI(2) at or below 10 and close at or below 469.9, with crash radar under 70 and SPY above its 200-day. Recheck reward-to-risk against the 0.8:1 floor before entry.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-03T20:10:31-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-04",
+  "decision": "revise",
+  "why": "Today's two Technology trades (MU +$1.54, QQQ +$1.40) won, and Technology's own ledger is roughly breakeven over 59 trades (-$2.33, about -$0.04 per trade), so a hard ban is more than the evidence supports. The plan's -$5.28 Technology figure also doesn't reconcile with the -$2.33 ledger, so I'm relaxing the ban to 'no lean-in' and keeping only the strongest liquid names on a small test. Industria",
+  "summary": "Tomorrow, take only verified VWAP pullback bounces with at least 1.5x relative volume in Industrials and Consumer Staples (GE, PG), plus a single small QQQ test slice at low conviction. Use a $125 slice, +0.4% target, -0.3% stop, 45-minute limit, flat by the close, and skip everything if crash_radar reaches 70 or relative volume can't be verified on the live feed.",
+  "watchlist": [
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced sector (+$1.90 over 10 trades, 50% win rate).",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 trades (+$1.03, 57% win rate).",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "QQQ",
+    "setup": "Low-conviction test of a Technology VWAP bounce in the most liquid index ETF. Today's QQQ trade won, but one trade is not evidence. Sized as a test only.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar, with crash_radar below 40.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-03T20:10:31-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "lean_in": [
+   "Industrials",
+   "Consumer Staples"
+  ],
+  "avoid": [
+   "Consumer Discretionary",
+   "Communication Services"
+  ],
+  "why": "Industrials (+$1.90 over 10 trades) and Consumer Staples (+$1.03 over 7) are the only clearly positive sectors, though the samples are small. Technology is dropped from the avoid list and off lean-in: its 59-trade ledger is roughly breakeven and today's MU/QQQ wins were positive, but the sector ledg",
+  "expires": "2026-12-17"
  }
 ]
