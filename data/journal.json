@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-17T13:05:26-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-52%)"
- },
- {
-  "time": "2026-11-17T13:06:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-90%) (tried 0.27, 0.18, 0.10, 0.01; mark 0.32, natural -2.51)"
- },
- {
   "time": "2026-11-17T13:08:16-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6013,5 +5999,17 @@
   "agent": "scalper",
   "note": "After-close review: keep. Today's MU stop and the Technology selloff (SPY -1.47%, QQQ -2.61%) reinforce avoiding high-ATR tech, but they don't change the Industrials and Staples thesis. Crash radar is calm at 38 and there are no open positions, so the existing plan still holds.",
   "symbol": "GE, PG"
+ },
+ {
+  "time": "2026-12-04T17:30:09-05:00",
+  "type": "param_change",
+  "agent": "meanrev",
+  "note": "stop_atr: 1.5 -> 1.25 (A 1.5 ATR stop produces losses twice the size of wins. A tighter stop cuts the average loss and should also help more candidates clear the 0.8:1 reward/risk floor, since AAPL, QUAL and XRT all failed )"
+ },
+ {
+  "time": "2026-12-04T17:30:09-05:00",
+  "type": "param_change",
+  "agent": "meanrev",
+  "note": "rsi_exit: 70 -> 80 (Exiting at RSI(2) 70 caps wins at around 1.5 on average. Holding for a fuller snap-back to 80 should raise the average win and bring the payoff ratio closer to 1:1.)"
  }
 ]

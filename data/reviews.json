@@ -2138,5 +2138,122 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "agents": {
+   "meanrev": {
+    "summary": "Equity is 987.95, up about 0.4% on the week, with only one closed trade (PGR, +3.08). Over 14 closed trades the win rate is 50%, but the average loss (-3.05) is about twice the average win (1.49), so expectancy is negative and drawdown reached 6.3%. The edge is not compounding fast enough, and the problem is payoff asymmetry rather than the entry signal.",
+    "applied": [
+     {
+      "agent": "meanrev",
+      "param": "stop_atr",
+      "old": 1.5,
+      "new": 1.25,
+      "reason": "A 1.5 ATR stop produces losses twice the size of wins. A tighter stop cuts the average loss and should also help more candidates clear the 0.8:1 reward/risk floor, since AAPL, QUAL and XRT all failed "
+     },
+     {
+      "agent": "meanrev",
+      "param": "rsi_exit",
+      "old": 70,
+      "new": 80,
+      "reason": "Exiting at RSI(2) 70 caps wins at around 1.5 on average. Holding for a fuller snap-back to 80 should raise the average win and bring the payoff ratio closer to 1:1."
+     }
+    ],
+    "stats": {
+     "equity_now": 987.95,
+     "equity_week_ago": 983.82,
+     "closed_trades": 14,
+     "closed_this_week": 1,
+     "week_pnl": 3.08,
+     "win_rate": 50.0,
+     "avg_win": 1.49,
+     "avg_loss": -3.05,
+     "max_drawdown_pct": 6.3,
+     "avg_pnl_by_confidence": {
+      "2": 0.36,
+      "3": -4.97
+     },
+     "this_week_trades": [
+      {
+       "symbol": "PGR",
+       "pnl": 3.08,
+       "note": "snap-back (RSI2 72)",
+       "thesis": "PGR RSI(2) 9.4 washout 7.1% above its 200-day in a calm regime (crash radar 35); the 219.27 stop to the 234.37 target is about 0.93:1 at the live 227.08 price, clearing the 0.8:1 floor and meeting the game-plan trigger, sized at the planned $150 cap.",
+       "confidence": 2
+      }
+     ]
+    }
+   },
+   "scalper": {
+    "summary": "Week P&L was -$1.96 on 7 trades with a 50% win rate. Average win ($0.74) is smaller than average loss (-$1.01), and the book is roughly flat at about $999 after 14 closed trades. Stops slipped to -0.46% to -0.54% against a 0.3% setting, which is the main drag. The sample is too small to tune on, and the 0.4% target is being hit, so I'm keeping the parameters unchanged.",
+    "applied": [],
+    "stats": {
+     "equity_now": 999.39,
+     "equity_week_ago": 1001.35,
+     "closed_trades": 14,
+     "closed_this_week": 7,
+     "week_pnl": -1.96,
+     "win_rate": 50.0,
+     "avg_win": 0.74,
+     "avg_loss": -1.01,
+     "max_drawdown_pct": 1.0,
+     "avg_pnl_by_confidence": {
+      "3": -0.13
+     },
+     "this_week_trades": [
+      {
+       "symbol": "TSM",
+       "pnl": -2.69,
+       "note": "stop (-0.49%)",
+       "thesis": "VWAP pullback bounce on TSM: 2.37x volume, +0.15% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "NVDA",
+       "pnl": -1.29,
+       "note": "stop (-0.54%)",
+       "thesis": "VWAP pullback bounce on NVDA: 1.66x volume, +0.70% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "MU",
+       "pnl": 1.54,
+       "note": "target hit (+0.69%)",
+       "thesis": "VWAP pullback bounce on MU: 2.16x volume, +0.64% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "QQQ",
+       "pnl": 1.4,
+       "note": "target hit (+0.56%)",
+       "thesis": "VWAP pullback bounce on QQQ: 1.55x volume, +0.31% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "MSFT",
+       "pnl": -0.24,
+       "note": "time limit, 46 min (-0.15%)",
+       "thesis": "VWAP pullback bounce on MSFT: 1.75x volume, +0.02% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SPY",
+       "pnl": 0.01,
+       "note": "flat before the close (+0.00%)",
+       "thesis": "VWAP pullback bounce on SPY: 3.01x volume, +0.08% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "MU",
+       "pnl": -0.69,
+       "note": "stop (-0.46%)",
+       "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      }
+     ]
+    }
+   }
+  }
  }
 ]
