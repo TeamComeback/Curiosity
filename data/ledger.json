@@ -26400,5 +26400,50 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-07T07:40:20-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-07",
+  "decision": "revise",
+  "why": "The MSFT washout still qualifies, but I'm switching its risk math to the 1.25-ATR stop in my strategy params (the prior plan used 1.5 ATR). That still clears the 0.8:1 floor, with a ceiling near 455 for entry. Every other fresh Financials washout (AAPL, BLK) fails the floor on either stop basis, and CAH's thesis is unchanged.",
+  "summary": "Hold CAH to its 257.50 stop, 278.66 target, or the 12/08 time exit with no adds. Buy a small MSFT starter at the open only if it trades at or below about 455 with RSI(2) still at or below 10, using a stop about 19.5 below entry and a target at the 5-day average (471.08). Otherwise stay in cash.",
+  "watchlist": [
+   {
+    "symbol": "MSFT",
+    "setup": "Washout: RSI(2) 2.0, close 450.20 vs 5-day average 471.08, 0.7% above the 200-day, ATR 15.58. At a 1.25-ATR stop (~19.5 below entry) and a 471.08 target, reward-to-risk is about 1.07:1 at 450 entry.",
+    "trigger": "Enter at the open only if the price is at or below about 455 and RSI(2) is still at or below 10. Stop = entry minus 1.25\u00d7ATR (about 19.5 below). Target = 5-day average 471.08. Skip if the entry is above about 455, since the reward-to-risk drops under 0.8:1 there. Also skip if the Exchange Server vulnerability news turns into a broader selloff.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-07T07:40:30-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-07",
+  "decision": "keep",
+  "why": "Nothing in the fresh scan changes the Industrials and Staples thesis, and today's tech selloff reinforces avoiding Technology. The scorecard is weak (50% hit rate, negative average pick move), so I'm keeping the plan at minimal conviction with no added size. GE and PG are not in today's scan, so their setups depend entirely on the live feed.",
+  "summary": "Only take verified VWAP pullback bounces in GE and PG, each needing a pullback to VWAP on at least 1.5x relative volume and a hold above VWAP on the next 1-minute bar. Use $125 slices, +0.4% target, -0.3% stop, 45-minute limit, flat by the close. Skip everything if crash_radar reaches 70 or relative volume can't be confirmed live.",
+  "watchlist": [
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a trending name. Industrials is the best-evidenced sector so far (+$1.90 over 10 trades, 50% win rate), though the sample is small. GE lost 0.84% last session, so require a clear uptrend before entry.",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend. Staples is positive over 7 trades (+$1.03, 57% win rate). PG gained 0.42% last session and has a fresh price-target raise from RBC.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]

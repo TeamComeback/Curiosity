@@ -1,25 +1,5 @@
 [
  {
-  "time": "2026-11-17T13:08:16-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-98%) (tried 0.05, 0.04, 0.02, 0.01; mark 0.10, natural -3.78)"
- },
- {
-  "time": "2026-11-17T13:08:26-05:00",
-  "type": "open",
-  "agent": "meanrev",
-  "symbol": "MCO",
-  "instrument": "stock",
-  "qty": 0.2479,
-  "price": 485.082,
-  "cost": 120.25,
-  "stop": 464.4,
-  "thesis": "MCO RSI(2) 2.8 washout only 3.9% above its 200-day in a calm regime (crash radar 34); live reward-to-risk is about 1.01:1 (484.04 to 503.94 target vs 464.40 stop), just clearing my 1:1 floor, so I'm taking a small starter.",
-  "confidence": 2
- },
- {
   "time": "2026-11-17T13:08:30-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6011,5 +5991,19 @@
   "type": "param_change",
   "agent": "meanrev",
   "note": "rsi_exit: 70 -> 80 (Exiting at RSI(2) 70 caps wins at around 1.5 on average. Holding for a fuller snap-back to 80 should raise the average win and bring the payoff ratio closer to 1:1.)"
+ },
+ {
+  "time": "2026-12-07T07:40:20-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "Pre-market call: revise. The MSFT washout still qualifies, but I'm switching its risk math to the 1.25-ATR stop in my strategy params (the prior plan used 1.5 ATR). That still clears the 0.8:1 floor, with a ceiling near 455 for entry. Every other fresh Financials washout (AAPL, BLK) fails the floor on either stop basis, and CAH's thesis is unchanged.",
+  "symbol": "MSFT"
+ },
+ {
+  "time": "2026-12-07T07:40:30-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "Pre-market call: keep. Nothing in the fresh scan changes the Industrials and Staples thesis, and today's tech selloff reinforces avoiding Technology. The scorecard is weak (50% hit rate, negative average pick move), so I'm keeping the plan at minimal conviction with no added size. GE and PG are not in today's scan, so their setups depend entirely on the live feed.",
+  "symbol": "GE, PG"
  }
 ]
