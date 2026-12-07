@@ -1,31 +1,5 @@
 [
  {
-  "time": "2026-11-17T16:40:30-05:00",
-  "type": "scorecard",
-  "agent": "meanrev",
-  "note": "Plan graded: 1 of 4 picks moved the planned way, avg -0.57%"
- },
- {
-  "time": "2026-11-17T16:40:58-05:00",
-  "type": "plan",
-  "agent": "meanrev",
-  "note": "After-close review: revise. The old trigger prices failed the 1:1 test on the fresh scan (EMR's 158.19 trigger gives about 0.99:1), so I'm recomputing entries as reward to the 5-day SMA at least equal to the 1.5 ATR stop.",
-  "symbol": "EMR, DE, NDAQ, IBB"
- },
- {
-  "time": "2026-11-17T16:40:58-05:00",
-  "type": "scorecard",
-  "agent": "volsell",
-  "note": "Plan graded: 0 of 0 picks moved the planned way"
- },
- {
-  "time": "2026-11-17T16:41:03-05:00",
-  "type": "plan",
-  "agent": "volsell",
-  "note": "After-close review: keep. The fresh scan confirms the pre-market read: the only name at or above the 1.15 IV/RV floor is TLT (1.22), which is a rate proxy on my avoid list with a 0-for-6 record. Every other name sits between 0.84 and 1.03, and the scan's IV/RV figures differ a little from my notes, but none change the outcome.",
-  "symbol": ""
- },
- {
   "time": "2026-11-17T16:41:04-05:00",
   "type": "scorecard",
   "agent": "scalper",
@@ -6019,5 +5993,40 @@
   "stop": 421.75,
   "thesis": "VWAP pullback bounce on SMH: 2.49x volume, +0.37% vs VWAP; target +0.4%, stop -0.3%",
   "confidence": 3
+ },
+ {
+  "time": "2026-12-07T12:31:20-05:00",
+  "type": "close",
+  "agent": "scalper",
+  "symbol": "SMH",
+  "qty": 0.5906,
+  "entry": 423.192,
+  "exit": 422.196,
+  "pnl": -0.59,
+  "note": "stop (-0.36%)",
+  "opened": "2026-12-07T12:09:08-05:00",
+  "confidence": 3,
+  "thesis": "VWAP pullback bounce on SMH: 2.49x volume, +0.37% vs VWAP; target +0.4%, stop -0.3%"
+ },
+ {
+  "time": "2026-12-07T12:36:32-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-66%) (tried 1.06, 0.70, 0.36, 0.01; mark 1.11, natural -0.73)"
+ },
+ {
+  "time": "2026-12-07T12:37:58-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-97%) (tried 0.06, 0.04, 0.03, 0.01; mark 0.11, natural -3.44)"
+ },
+ {
+  "time": "2026-12-07T12:38:10-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "AVGO, MU, IBIT",
+  "note": "stand_down: Almost every candidate has a 1-minute trend of down and SPY is in a downtrend below its 200-day, so there are no clean uptrend VWAP pullbacks, and today's two scalps already lost. AVGO, MU, and IBIT are holding above VWAP or their opening range, so I'll watch them for a trend flip, but no new trades"
  }
 ]
