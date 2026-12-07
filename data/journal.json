@@ -1,32 +1,5 @@
 [
  {
-  "time": "2026-11-18T09:38:37-05:00",
-  "type": "open",
-  "agent": "monkey",
-  "symbol": "TQQQ",
-  "instrument": "stock",
-  "qty": 9.6104,
-  "price": 51.78,
-  "cost": 497.63,
-  "stop": 43.26,
-  "thesis": "Dart landed on TQQQ",
-  "confidence": 0
- },
- {
-  "time": "2026-11-18T09:38:40-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "AAPL, XLP, IWM, V",
-  "note": "defensive: Most of the candidate list is trending down with SPY negative on the day, so I'm limiting trades to the few names in 1-minute uptrends (AAPL, XLP, IWM, V) at half size. Two slices keep exposure small, and the 0.5% target and 0.3% stop match the overnight plan's AAPL setup."
- },
- {
-  "time": "2026-11-18T09:50:49-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AAPL",
-  "note": "VWAP pullback bounce skipped: 0.76x volume < 1.5x"
- },
- {
   "time": "2026-11-18T09:50:49-05:00",
   "type": "skip",
   "agent": "scalper",
@@ -6031,5 +6004,26 @@
   "agent": "blackswan",
   "symbol": "ALNY",
   "note": "spread stop (-99%) (tried 0.01; mark 0.04, natural -3.47)"
+ },
+ {
+  "time": "2026-12-07T15:06:31-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-68%) (tried 1.01, 0.67, 0.34, 0.01; mark 1.06, natural -0.73)"
+ },
+ {
+  "time": "2026-12-07T15:06:52-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-99%) (tried 0.01; mark 0.03, natural -3.52)"
+ },
+ {
+  "time": "2026-12-07T15:07:04-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "AVGO, IBIT, MSTR",
+  "note": "stand_down: Only 40 minutes remain before the 3:50 flat rule, and no candidate has a live setup. SPY is below its 200-day, most names are trending down, and both of today's scalps lost, so I'm standing down. AVGO, IBIT, and MSTR are above their opening ranges and are the only names worth monitoring if a late bo"
  }
 ]
