@@ -9,10 +9,8 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-04",
-  "counts": {
-   "scalper": 1
-  }
+  "date": "2026-12-07",
+  "counts": {}
  },
  "agents": {
   "trend": {
@@ -38,7 +36,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1193.35,
+     "last": 1186.665,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -60,7 +58,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 36.67,
+     "last": 36.1,
      "high_water": 36.905
     }
    },
@@ -72,10 +70,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "Trade extended breakouts at small size, keep enough settled cash to pounce on Communication Services triggers, and skip Broad market/other."
-    },
     {
      "date": "2026-12-02",
      "note": "Passing on ARGX candidate 0: already holding ARGX (extended about 15% above its breakout), and Health Care is outside the lean-in sector. Keeping cash settled for a Communication Services trigger at 3x+ volume."
@@ -231,6 +225,10 @@
     {
      "date": "2026-12-04",
      "note": "No candidates and no 3x-volume trigger with SPY in a downtrend. Holding ARGX (stop 1126.65 per position record) and NTSK (stop 32.74), and keeping $462 settled cash for a clean Communication Services breakout."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "No candidates and no 3x-volume trigger with SPY in a downtrend. Holding ARGX (stop 1126.65) and NTSK (stop 32.74) and keeping $462 settled cash. The Communication Services focus expires today, so I'll re-check its status before using it again."
     }
    ],
    "last_exits": {
@@ -1254,46 +1252,17 @@
    ]
   },
   "meanrev": {
-   "cash": 886.85,
+   "cash": 988.45,
    "reserved": 0.0,
-   "positions": {
-    "pos-02bc51c12c": {
-     "kind": "stock",
-     "symbol": "CAH",
-     "qty": 0.375,
-     "entry": 266.794,
-     "cost": 100.05,
-     "direction": "long",
-     "stop": 257.5,
-     "atr": 6.103,
-     "opened": "2026-12-01T13:07:06-05:00",
-     "thesis": "CAH RSI(2) 5.6 washout 16.9% above its 200-day with a 257.50 stop and 278.66 target at the live 266.65 price, about 1.31:1 reward-to-risk, clearing the 0.8:1 floor; taken as a small starter despite the Consumer Staples avoid tag because the live ratio is clearly sound and the sector record is a small sample.",
-     "confidence": 2,
-     "signals": {
-      "rsi2": 5.6,
-      "pct_vs_sma200": 16.9,
-      "pct_vs_sma5": -4.3
-     },
-     "sector": "Consumer Staples",
-     "last": 269.61
-    }
-   },
+   "positions": {},
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 34,
-   "wins": 20,
+   "closed": 35,
+   "wins": 21,
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "No candidates today and the MCO trigger (RSI(2) <= 10, close <= 469.9) has not fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits with no adds. Staying in cash for a Financials setup that clears 0.8:1."
-    },
-    {
-     "date": "2026-12-02",
-     "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1."
-    },
     {
      "date": "2026-12-02",
      "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70."
@@ -1449,6 +1418,10 @@
     {
      "date": "2026-12-04",
      "note": "[weekly] Negative expectancy came from loss size, not win rate (avg loss -3.05 vs avg win 1.49). Confidence-3 trades averaged -4.97 versus +0.36 for confidence 2, so high confidence has not been predictive. Don't size up on confidence 3 until that gap closes, and re-check after about 10 more trades whether t"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "No entries: BLK (about 0.42:1), XLY (about 0.72:1), and QUAL (about 0.40:1) all fail the 0.8:1 floor, and MSFT isn't in today's candidates. Stay in cash for a washout that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -1483,7 +1456,8 @@
     "NVS": "2026-11-24",
     "UTHR": "2026-11-24",
     "PYPL": "2026-11-24",
-    "PGR": "2026-12-04"
+    "PGR": "2026-12-04",
+    "CAH": "2026-12-07"
    },
    "plan": {
     "for_day": "2026-12-07",
@@ -1548,7 +1522,13 @@
     "settled_cash_at_plan": 886.85,
     "budgets_clamped": 0
    },
-   "unsettled": [],
+   "unsettled": [
+    {
+     "amount": 101.6,
+     "settles": "2026-12-08",
+     "note": "sold CAH"
+    }
+   ],
    "focus": {
     "lean_in": [
      "Financials"
@@ -2839,7 +2819,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 727.17
+     "last": 724.51
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2855,7 +2835,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.17
+     "last": 724.51
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2871,7 +2851,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.17
+     "last": 724.51
     }
    },
    "status": "active",
@@ -2942,7 +2922,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.08,
+     "mark": 1.08,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2962,7 +2942,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.85,
+     "exit_half_spread": 1.855,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2987,7 +2967,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.38,
+     "mark": 0.94,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3007,7 +2987,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.955,
+     "exit_half_spread": 2.62,
      "peak_mark": 1.09
     }
    },
@@ -3581,18 +3561,22 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-04",
-    "made_at": "2026-12-04T15:37-05:00",
+    "date": "2026-12-07",
+    "made_at": "2026-12-07T09:38-05:00",
     "watch": [
-     "MU",
-     "SNDK"
+     "META",
+     "QQQ",
+     "AAPL",
+     "MSFT",
+     "AMZN",
+     "SPY"
     ],
-    "aggression": "stand_down",
-    "why": "It's 15:37 with only about 13 minutes before the 3:50 flat, too little time for a clean scalp. SPY is below its 200-day with a -3.6% 20-day ROC, and most candidates are trending down on the 1-minute chart, so no setups are live and I'm standing down.",
-    "slices": 1,
-    "target_pct": 0.5,
-    "stop_pct": 0.35,
-    "max_hold_min": 10
+    "aggression": "defensive",
+    "why": "SPY is in a downtrend below its 200-day average, so I'm limiting risk to VWAP bounces at half size in the names that are holding up and trending up (META, QQQ, AAPL, MSFT, AMZN, SPY). The overnight GE/PG plan can't be used because neither symbol is in today's candidate list.",
+    "slices": 3,
+    "target_pct": 0.4,
+    "stop_pct": 0.3,
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-04",

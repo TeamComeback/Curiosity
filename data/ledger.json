@@ -26445,5 +26445,37 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-07T09:35:06-05:00",
+  "type": "trade_closed",
+  "agent": "meanrev",
+  "position_id": "pos-02bc51c12c",
+  "symbol": "CAH",
+  "underlying": "CAH",
+  "sector": "Consumer Staples",
+  "instrument": "stock",
+  "entry": 266.794,
+  "exit": 270.944,
+  "pnl": 1.55,
+  "return_pct": 1.5,
+  "opened": "2026-12-01T13:07:06-05:00",
+  "why_entered": "CAH RSI(2) 5.6 washout 16.9% above its 200-day with a 257.50 stop and 278.66 target at the live 266.65 price, about 1.31:1 reward-to-risk, clearing the 0.8:1 floor; taken as a small starter despite the Consumer Staples avoid tag because the live ratio is clearly sound and the sector record is a small sample.",
+  "why_exited": "snap-back (RSI2 68)"
+ },
+ {
+  "time": "2026-12-07T09:38:10-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "META",
+   "QQQ",
+   "AAPL",
+   "MSFT",
+   "AMZN",
+   "SPY"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is in a downtrend below its 200-day average, so I'm limiting risk to VWAP bounces at half size in the names that are holding up and trending up (META, QQQ, AAPL, MSFT, AMZN, SPY). The overnight GE/PG plan can't be used because neither symbol is in today's candidate list."
  }
 ]
