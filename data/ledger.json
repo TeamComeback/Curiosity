@@ -26562,5 +26562,40 @@
   "opened": "2026-12-07T10:02:25-05:00",
   "why_entered": "VWAP pullback bounce on SPY: 1.59x volume, +0.03% vs VWAP; target +0.4%, stop -0.3%",
   "why_exited": "lost VWAP: setup failed (-0.24%)"
+ },
+ {
+  "time": "2026-12-07T11:07:05-05:00",
+  "type": "trade_opened",
+  "agent": "meanrev",
+  "position_id": "pos-656ffc25d7",
+  "symbol": "XLY",
+  "underlying": "XLY",
+  "sector": "Consumer Discretionary",
+  "instrument": "stock",
+  "qty": 0.8497,
+  "price": 117.688,
+  "cost": 100.0,
+  "stop": 114.51,
+  "why": "XLY RSI(2) 4.5 washout 1.9% above its 200-day; at the live 117.675 price, the 114.51 stop to the 120.22 target is about 0.80:1 (2.545 reward vs 3.165 risk), just clearing my 0.8:1 floor, so I'm taking a small starter in Consumer Discretionary, where I have a clean record.",
+  "confidence": 2,
+  "signals": {
+   "rsi2": 4.5,
+   "pct_vs_sma200": 1.9,
+   "pct_vs_sma5": -2.1
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-07T11:07:11-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "NVDA",
+   "AMD",
+   "IBIT",
+   "META"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is still below its 200-day with a down 1-minute trend and most candidates are falling, so I'm staying defensive with only the names holding above their opening range or trending up (NVDA, AMD, IBIT, META). I'm cutting to 2 slices and a 40-minute limit, and I'm leaving GE and PG out because neith"
  }
 ]

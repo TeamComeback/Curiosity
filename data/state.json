@@ -12,7 +12,7 @@
   "date": "2026-12-07",
   "counts": {
    "scalper": 1,
-   "meanrev": 1
+   "meanrev": 2
   }
  },
  "agents": {
@@ -39,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1188.49,
+     "last": 1188.03,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.795,
+     "last": 34.85,
      "high_water": 36.905
     }
    },
@@ -73,10 +73,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "Passed on ARGX candidate 0: already holding it about 15% above its breakout, and adding would stack risk on an extended entry. Keeping settled cash for a Communication Services breakout or breakdown at 3x+ volume."
-    },
     {
      "date": "2026-12-02",
      "note": "Passed on ARGX again: already holding it about 15% above the breakout, and adding would stack risk on an extended entry. Keeping settled cash for a Communication Services breakout at 3x+ volume."
@@ -232,6 +228,10 @@
     {
      "date": "2026-12-07",
      "note": "Passed on BFLR: sub-penny broad-market name on the avoid list, with a stop about 190% above price and no realistic 30-60 DTE put. Holding ARGX (record stop 1126.65) and NTSK (stop 32.74) with settled cash for a Communication Services breakout."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Passed on BFLR: sub-penny price (0.009) with a 0.03 stop about 190% above price, no realistic 30-60 DTE put, and a broad-market name on the avoid list. Holding ARGX (stop 1126.65) and NTSK (stop 32.74); keeping settled cash for a clean 3x-volume breakout. Communication Services focus expired today."
     }
    ],
    "last_exits": {
@@ -1255,7 +1255,7 @@
    ]
   },
   "meanrev": {
-   "cash": 868.45,
+   "cash": 768.45,
    "reserved": 0.0,
    "positions": {
     "pos-ea3a35da90": {
@@ -1276,7 +1276,27 @@
       "pct_vs_sma5": -2.3
      },
      "sector": "Financials",
-     "last": 144.205
+     "last": 144.735
+    },
+    "pos-656ffc25d7": {
+     "kind": "stock",
+     "symbol": "XLY",
+     "qty": 0.8497,
+     "entry": 117.688,
+     "cost": 100.0,
+     "direction": "long",
+     "stop": 114.51,
+     "atr": 2.534,
+     "opened": "2026-12-07T11:07:05-05:00",
+     "thesis": "XLY RSI(2) 4.5 washout 1.9% above its 200-day; at the live 117.675 price, the 114.51 stop to the 120.22 target is about 0.80:1 (2.545 reward vs 3.165 risk), just clearing my 0.8:1 floor, so I'm taking a small starter in Consumer Discretionary, where I have a clean record.",
+     "confidence": 2,
+     "signals": {
+      "rsi2": 4.5,
+      "pct_vs_sma200": 1.9,
+      "pct_vs_sma5": -2.1
+     },
+     "sector": "Consumer Discretionary",
+     "last": 117.675
     }
    },
    "status": "active",
@@ -1287,10 +1307,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70."
-    },
     {
      "date": "2026-12-02",
      "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37, max hold about 12/08) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70 and SPY above its 200-day."
@@ -1446,6 +1462,10 @@
     {
      "date": "2026-12-07",
      "note": "No new entries: BLK (about 0.52:1), XLY (about 0.76:1, outside the Financials lean-in) and QUAL (about 0.46:1) all fail the 0.8:1 floor. BNY stays on its 140.41 stop and 148.01 target; no adds while SPY is below its 200-day."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Live-price ratios matter more than the overnight plan's figures. XLY clears 0.8:1 by a hair, so keep it small. BLK (0.57:1) and QUAL (0.59:1) fail on live prices."
     }
    ],
    "last_exits": {
@@ -2843,7 +2863,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 721.825
+     "last": 721.71
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2859,7 +2879,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 721.825
+     "last": 721.71
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2875,7 +2895,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 721.825
+     "last": 721.71
     }
    },
    "status": "active",
@@ -2991,7 +3011,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.03,
+     "mark": 0.06,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3011,7 +3031,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.5,
+     "exit_half_spread": 3.585,
      "peak_mark": 1.09
     }
    },
@@ -3592,20 +3612,19 @@
    ],
    "playbook": {
     "date": "2026-12-07",
-    "made_at": "2026-12-07T10:37-05:00",
+    "made_at": "2026-12-07T11:07-05:00",
     "watch": [
      "NVDA",
-     "AVGO",
      "AMD",
-     "QQQ",
-     "SPY"
+     "IBIT",
+     "META"
     ],
     "aggression": "defensive",
-    "why": "SPY is below its 200-day average with a down 1-minute trend, so I'm staying defensive with VWAP bounces at half size. NVDA, AVGO and AMD are the liquid names trading above their opening range on an up 1-minute trend, and SPY stays on the watch list to manage the open scalp.",
-    "slices": 3,
+    "why": "SPY is still below its 200-day with a down 1-minute trend and most candidates are falling, so I'm staying defensive with only the names holding above their opening range or trending up (NVDA, AMD, IBIT, META). I'm cutting to 2 slices and a 40-minute limit, and I'm leaving GE and PG out because neith",
+    "slices": 2,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 40
    },
    "scalp_day": {
     "date": "2026-12-07",
