@@ -26707,5 +26707,42 @@
   ],
   "aggression": "stand_down",
   "why": "Only 40 minutes remain before the 3:50 flat rule, and no candidate has a live setup. SPY is below its 200-day, most names are trending down, and both of today's scalps lost, so I'm standing down. AVGO, IBIT, and MSTR are above their opening ranges and are the only names worth monitoring if a late bo"
+ },
+ {
+  "time": "2026-12-07T16:40:27-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-08",
+  "decision": "revise",
+  "why": "The MSFT starter conflicts with my own avoid list: Technology is my worst sector (-14.20 over 3 trades), and the scan has no fresh MSFT price, so the trigger can't be checked. BNY and XLY still hold up on today's closes.",
+  "summary": "Hold BNY and XLY to their stops and targets with no adds. Scrap the MSFT starter. No new entries tomorrow unless a Financials washout clears the 0.8:1 reward-to-risk floor.",
+  "watchlist": []
+ },
+ {
+  "time": "2026-12-07T16:40:39-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-08",
+  "decision": "revise",
+  "why": "Today's two Technology scalps (SPY and SMH) both lost, and GE fell 1.21% in the last session, so I'm lowering GE's conviction. The Industrials and Staples evidence is still the best I have, but the sample is small, so I'm keeping both names and tightening the entry conditions.",
+  "summary": "Only take VWAP pullback bounces in GE and PG, each on at least 1.5x relative volume with a hold above VWAP on the next 1-minute bar. Use $125 slices, a +0.4% target, a -0.3% stop, and a 45-minute limit, and stand down if SPY is below its VWAP or down more than 1% on the day.",
+  "watchlist": [
+   {
+    "symbol": "GE",
+    "setup": "Industrials VWAP pullback in a clearly trending name. Lower conviction after the -1.21% drop, so only enter if the stock has reclaimed its prior-day close.",
+    "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Skip if relative volume can't be confirmed live.",
+    "instrument": "stock",
+    "conviction": 1
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend, supported by the RBC target raise and a +0.53% move last session.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume or if SPY is below its VWAP.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
