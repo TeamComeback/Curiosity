@@ -26477,5 +26477,59 @@
   ],
   "aggression": "defensive",
   "why": "SPY is in a downtrend below its 200-day average, so I'm limiting risk to VWAP bounces at half size in the names that are holding up and trending up (META, QQQ, AAPL, MSFT, AMZN, SPY). The overnight GE/PG plan can't be used because neither symbol is in today's candidate list."
+ },
+ {
+  "time": "2026-12-07T10:02:25-05:00",
+  "type": "trade_opened",
+  "agent": "scalper",
+  "position_id": "pos-9e6a5a6249",
+  "symbol": "SPY",
+  "underlying": "SPY",
+  "sector": "Technology",
+  "instrument": "stock",
+  "qty": 0.2301,
+  "price": 723.594,
+  "cost": 166.5,
+  "stop": 721.66,
+  "why": "VWAP pullback bounce on SPY: 1.59x volume, +0.03% vs VWAP; target +0.4%, stop -0.3%",
+  "confidence": 3,
+  "signals": {},
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-07T10:07:04-05:00",
+  "type": "trade_opened",
+  "agent": "meanrev",
+  "position_id": "pos-ea3a35da90",
+  "symbol": "BNY",
+  "underlying": "BNY",
+  "sector": "Financials",
+  "instrument": "stock",
+  "qty": 0.83,
+  "price": 144.578,
+  "cost": 120.0,
+  "stop": 140.41,
+  "why": "BNY RSI(2) 6.6 washout 1.3% above its 200-day, with a 140.41 stop and 148.01 target from 144.57, about 0.83:1 reward-to-risk, clearing the 0.8:1 floor in a calm radar regime (37) and inside the Financials lean-in sector (5 wins in 6); starter size because SPY is below its 200-day.",
+  "confidence": 2,
+  "signals": {
+   "rsi2": 6.6,
+   "pct_vs_sma200": 1.3,
+   "pct_vs_sma5": -2.3
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-07T10:07:11-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "NVDA",
+   "QQQ",
+   "ANT",
+   "SPCX",
+   "SPY"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is below its 200-day average and crash radar is calm at 37, so I'm keeping VWAP bounces at half size. I'm focusing on names trading above their opening range with an up 1-minute trend and real volume (NVDA, QQQ, ANT, SPCX), and keeping SPY for the open scalp already in progress."
  }
 ]

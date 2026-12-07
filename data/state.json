@@ -10,7 +10,10 @@
  },
  "entries": {
   "date": "2026-12-07",
-  "counts": {}
+  "counts": {
+   "scalper": 1,
+   "meanrev": 1
+  }
  },
  "agents": {
   "trend": {
@@ -36,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1186.665,
+     "last": 1186.31,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -58,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 36.1,
+     "last": 35.71,
      "high_water": 36.905
     }
    },
@@ -70,10 +73,6 @@
    "peak": 1340.54,
    "max_dd": 0.576,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "Passing on ARGX candidate 0: already holding ARGX (extended about 15% above its breakout), and Health Care is outside the lean-in sector. Keeping cash settled for a Communication Services trigger at 3x+ volume."
-    },
     {
      "date": "2026-12-02",
      "note": "Passed on ARGX again: already holding it about 15% above the breakout, Health Care is outside the lean-in sector, and adding would stack risk on an extended entry. Keeping settled cash for a Communication Services breakout at 3x+ volume."
@@ -229,6 +228,10 @@
     {
      "date": "2026-12-07",
      "note": "No candidates and no 3x-volume trigger with SPY in a downtrend. Holding ARGX (stop 1126.65) and NTSK (stop 32.74) and keeping $462 settled cash. The Communication Services focus expires today, so I'll re-check its status before using it again."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Passed on BFLR: it is a sub-penny broad-market/other name on my avoid list, with a 0.03 stop roughly 190% above the 0.0103 price and no realistic 30-60 DTE put. Holding ARGX (stop 1126.65) and NTSK (stop 32.74) and keeping settled cash for a clean Communication Services breakout."
     }
    ],
    "last_exits": {
@@ -1252,9 +1255,30 @@
    ]
   },
   "meanrev": {
-   "cash": 988.45,
+   "cash": 868.45,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-ea3a35da90": {
+     "kind": "stock",
+     "symbol": "BNY",
+     "qty": 0.83,
+     "entry": 144.578,
+     "cost": 120.0,
+     "direction": "long",
+     "stop": 140.41,
+     "atr": 3.331,
+     "opened": "2026-12-07T10:07:04-05:00",
+     "thesis": "BNY RSI(2) 6.6 washout 1.3% above its 200-day, with a 140.41 stop and 148.01 target from 144.57, about 0.83:1 reward-to-risk, clearing the 0.8:1 floor in a calm radar regime (37) and inside the Financials lean-in sector (5 wins in 6); starter size because SPY is below its 200-day.",
+     "confidence": 2,
+     "signals": {
+      "rsi2": 6.6,
+      "pct_vs_sma200": 1.3,
+      "pct_vs_sma5": -2.3
+     },
+     "sector": "Financials",
+     "last": 144.57
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -1263,10 +1287,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-02",
-     "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70."
-    },
     {
      "date": "2026-12-02",
      "note": "No candidates and no trigger fired. Holding PGR (stop 219.27, target 234.37) and CAH (stop 257.50, target 278.66) to their exits. Staying in cash for a Financials washout that clears 0.8:1 with crash radar under 70."
@@ -1422,6 +1442,10 @@
     {
      "date": "2026-12-07",
      "note": "No entries: BLK (about 0.42:1), XLY (about 0.72:1), and QUAL (about 0.40:1) all fail the 0.8:1 floor, and MSFT isn't in today's candidates. Stay in cash for a washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Live BNY washout (RSI2 6.6) clears 0.8:1 even though the overnight plan had it as a fail; BLK (0.55:1), QUAL (0.40:1) and XLY (0.83:1 but outside the Financials lean-in) were passed."
     }
    ],
    "last_exits": {
@@ -2165,10 +2189,6 @@
    "notes": [
     {
      "date": "2026-11-25",
-     "note": "Passed on the TLT 80/79 bull put (12-31) again: it doubles our TLT exposure while crash radar is 50 (warning) and SPY is in a downtrend. Next: take a rich-vol spread on a different underlying once crash radar drops below 40."
-    },
-    {
-     "date": "2026-11-25",
      "note": "Passed on the TLT 80/79 bull put (12-31): it duplicates the open TLT spread, crash radar is 51 (warning) with SPY below its 200-day. Hold the open TLT spread under default exits; take the next rich-vol setup on a different underlying, or once crash radar is below 40."
     },
     {
@@ -2322,6 +2342,10 @@
     {
      "date": "2026-12-04",
      "note": "XLF bull put passed: IV/RV 0.92 is below the 1.15 floor, so no rich-vol edge. Keep cash unspent until IV/RV is at least 1.15 with crash radar calm."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Passed XLF bull put: IV/RV 1.14 is just under the 1.15 floor, so no rich-vol edge. Keep cash until IV/RV is at least 1.15 with crash radar calm."
     }
    ],
    "last_exits": {
@@ -2819,7 +2843,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 724.51
+     "last": 723.39
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2835,7 +2859,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 724.51
+     "last": 723.39
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2851,7 +2875,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 724.51
+     "last": 723.39
     }
    },
    "status": "active",
@@ -2922,7 +2946,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 1.08,
+     "mark": 1.04,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2942,7 +2966,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 1.855,
+     "exit_half_spread": 1.815,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -2967,7 +2991,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.94,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2987,7 +3011,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.62,
+     "exit_half_spread": 3.55,
      "peak_mark": 1.09
     }
    },
@@ -3497,9 +3521,32 @@
    ]
   },
   "scalper": {
-   "cash": 999.39,
+   "cash": 832.89,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-9e6a5a6249": {
+     "kind": "stock",
+     "symbol": "SPY",
+     "qty": 0.2301,
+     "entry": 723.594,
+     "cost": 166.5,
+     "play": "scalp",
+     "direction": "long",
+     "stop": 721.66,
+     "atr": 0,
+     "opened": "2026-12-07T10:02:25-05:00",
+     "thesis": "VWAP pullback bounce on SPY: 1.59x volume, +0.03% vs VWAP; target +0.4%, stop -0.3%",
+     "confidence": 3,
+     "signals": {},
+     "sector": "Technology",
+     "setup": "VWAP pullback bounce",
+     "target_pct": 0.4,
+     "stop_pct": 0.3,
+     "max_hold_min": 45,
+     "last": 723.39,
+     "peak_gain": -0.02819260524549172
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3562,17 +3609,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-07",
-    "made_at": "2026-12-07T09:38-05:00",
+    "made_at": "2026-12-07T10:07-05:00",
     "watch": [
-     "META",
+     "NVDA",
      "QQQ",
-     "AAPL",
-     "MSFT",
-     "AMZN",
+     "ANT",
+     "SPCX",
      "SPY"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a downtrend below its 200-day average, so I'm limiting risk to VWAP bounces at half size in the names that are holding up and trending up (META, QQQ, AAPL, MSFT, AMZN, SPY). The overnight GE/PG plan can't be used because neither symbol is in today's candidate list.",
+    "why": "SPY is below its 200-day average and crash radar is calm at 37, so I'm keeping VWAP bounces at half size. I'm focusing on names trading above their opening range with an up 1-minute trend and real volume (NVDA, QQQ, ANT, SPCX), and keeping SPY for the open scalp already in progress.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
