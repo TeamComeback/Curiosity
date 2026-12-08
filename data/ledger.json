@@ -26781,5 +26781,43 @@
     "conviction": 1
    }
   ]
+ },
+ {
+  "time": "2026-12-08T07:40:27-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-08",
+  "decision": "revise",
+  "why": "Today's scan adds one new candidate that clears the 0.8:1 floor: JHX (RSI(2) 4.8, 9.1% above its 200-day, about 0.84:1 if filled near 27.07). Everything else that is in washout territory fails on the stop-to-target math, and the BNY and XLY holds are unchanged.",
+  "summary": "Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22) to their exits. Add one conditional entry in JHX only if it trades at or below 27.10 with RSI(2) still under 10, using a 25.77 stop and 28.16 target. No other entries.",
+  "watchlist": [
+   {
+    "symbol": "JHX",
+    "setup": "RSI(2) 4.8 washout, 9.1% above its 200-day, ATR 1.04; stop 1.25 ATR to 25.77, target at the 5-day average 28.16",
+    "trigger": "Buy only if the live price is at or below 27.10 and RSI(2) is still under 10. Above 27.10 the reward-to-risk drops below 0.8:1, so skip it. Insider Form 4 filing today is noted but not a reason to trade.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-08T07:40:37-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-08",
+  "decision": "revise",
+  "why": "The fresh BNP Paribas price-target cut on GE ($280 to $245) is the kind of negative headline the old plan said to avoid, and GE fell 1.21% last session, so I'm dropping it. PG still fits: Consumer Staples is one of the few positive sectors in my results and the setup is unchanged.",
+  "summary": "Watch only PG for a VWAP pullback bounce: act only if it pulls back to VWAP on at least 1.5x relative volume and holds above VWAP on the next 1-minute bar. Stand down if SPY is below its VWAP or down more than 1% on the day (it closed -0.97% and the Technology selloff is still active). Use $125 slices, +0.4% target, -0.3% stop, 45-minute limit, flat by the close.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend, with the RBC target raise as support and Staples at 57% win rate over 7 trades.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if live relative volume can't be confirmed or SPY is below its VWAP or down more than 1%.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
