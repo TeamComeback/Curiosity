@@ -1,39 +1,5 @@
 [
  {
-  "time": "2026-11-18T12:08:12-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-93%) (tried 0.23, 0.16, 0.08, 0.01; mark 0.28, natural -2.09)"
- },
- {
-  "time": "2026-11-18T12:08:20-05:00",
-  "type": "sizing",
-  "agent": "trend",
-  "symbol": "TGT",
-  "note": "$175.00 -> $79.19: capped at 20% of the firm; half size while win rate 4/25 is under 30%"
- },
- {
-  "time": "2026-11-18T12:08:20-05:00",
-  "type": "open",
-  "agent": "trend",
-  "symbol": "TGT",
-  "instrument": "stock",
-  "qty": 0.4685,
-  "price": 168.362,
-  "cost": 78.88,
-  "stop": 158.63,
-  "thesis": "TGT cleared its 40-day breakout at 167.45 on 3.3x relative volume with ROC20 +3.5% and 23% above its 200-day SMA; the 158.63 stop (2 ATR) risks about $10 on one share, roughly 1.5% of equity, so I'm taking this clean trend setup despite my Consumer Staples caution.",
-  "confidence": 3
- },
- {
-  "time": "2026-11-18T12:08:29-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "QQQ, AMZN, IWM, XLP, SPY",
-  "note": "defensive: SPY is still weak (down 0.41% on the day, 20-day rate of change -4.8%), so I'm keeping size at half. QQQ has a live VWAP-bounce setup, AMZN is the only large name above its opening range with an up 1-minute trend, and the open IWM and XLP positions stay managed to their existing exits."
- },
- {
   "time": "2026-11-18T12:18:35-05:00",
   "type": "skip",
   "agent": "scalper",
@@ -6008,5 +5974,33 @@
   "agent": "scalper",
   "symbol": "CSCO, SPCX",
   "note": "defensive: CSCO is the only name with a clean opening-range breakout and an uptrend, and SPCX is holding above VWAP with an uptrend. SPY is still below VWAP and the daily regime is down, so I'm limiting trades to half-size VWAP bounces in these two names rather than full-size breakouts."
+ },
+ {
+  "time": "2026-12-08T11:05:27-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.95)"
+ },
+ {
+  "time": "2026-12-08T11:05:36-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "CFG",
+  "note": "$270.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
+ },
+ {
+  "time": "2026-12-08T11:05:36-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "CFG",
+  "note": "no put affordable within $56.90"
+ },
+ {
+  "time": "2026-12-08T11:05:45-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "CSCO, PANW",
+  "note": "defensive: CSCO and PANW are the only names above their opening ranges with uptrends and strength versus VWAP (+1.45% and +1.09%). SPY is still below VWAP and the daily regime is down, so I'm keeping sizing defensive and limiting trades to VWAP bounces. I dropped PG and SPCX because PG isn't in today's candida"
  }
 ]
