@@ -1,53 +1,5 @@
 [
  {
-  "time": "2026-11-18T14:35:33-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-54%)"
- },
- {
-  "time": "2026-11-18T14:36:56-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-93%) (tried 0.18, 0.12, 0.07, 0.01; mark 0.23, natural -3.1)"
- },
- {
-  "time": "2026-11-18T14:38:19-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-76%) (tried 0.95, 0.63, 0.32, 0.01; mark 1.00, natural -0.46)"
- },
- {
-  "time": "2026-11-18T14:38:29-05:00",
-  "type": "open",
-  "agent": "meanrev",
-  "symbol": "NVS",
-  "instrument": "stock",
-  "qty": 0.6448,
-  "price": 154.94,
-  "cost": 99.91,
-  "stop": 150.25,
-  "thesis": "NVS RSI(2) 1.1 washout only 1.6% above its 200-day; live target 159.03 vs stop 150.25 from 155.07 is about 0.82:1, just clearing my 0.8:1 floor, so I'm taking a starter size.",
-  "confidence": 2
- },
- {
-  "time": "2026-11-18T14:38:34-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "AMD, AVGO",
-  "note": "stand_down: Settled cash is about $0.07 with $1,001 still settling until tomorrow, so no new entries are possible before the close. AMD and AVGO are the only names above their opening ranges with rising 1-minute trends, so they're the ones to check for a clean setup tomorrow, while SPY's negative 20-day rate of"
- },
- {
-  "time": "2026-11-18T15:05:32-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-54%)"
- },
- {
   "time": "2026-11-18T15:06:56-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -5974,5 +5926,42 @@
   "agent": "scalper",
   "symbol": "SPY, XLF, MSFT",
   "note": "stand_down: It's 3:35 PM with only 15 minutes before the 3:50 flat rule, so a new round trip can't play out. SPY is also down 1.3% below its 200-day with a negative 20-day trend and the Technology selloff is active, so I'm standing down for the rest of the day and will reassess the overnight PG plan at the next"
+ },
+ {
+  "time": "2026-12-08T16:40:17-05:00",
+  "type": "recap",
+  "note": "A quiet, calm-tape day (radar 38) except at Black Swan, whose AGCO put spread was stopped out for a $340 loss, the only real damage. The two racing firms barely moved, and the SPY baseline (+0.73%) outpaced both."
+ },
+ {
+  "time": "2026-12-08T16:40:18-05:00",
+  "type": "scorecard",
+  "agent": "meanrev",
+  "note": "Plan graded: 0 of 1 picks moved the planned way, avg -0.98%"
+ },
+ {
+  "time": "2026-12-08T16:40:46-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "After-close review: revise. BLK has rallied to 1134.64, so its target is now only about 0.8% away and its stop sits about 5% below, which is poor reward-to-risk; XEL is held but missing from the plan. JHX now trades below the 27.10 trigger on the scan.",
+  "symbol": "JHX"
+ },
+ {
+  "time": "2026-12-08T16:40:46-05:00",
+  "type": "scorecard",
+  "agent": "scalper",
+  "note": "Plan graded: 1 of 1 picks moved the planned way, avg +0.17%"
+ },
+ {
+  "time": "2026-12-08T16:40:59-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "note": "Leaning into Consumer Staples, Industrials, Financials; avoiding Technology, Consumer Discretionary, Communication Services. Staples (+$1.03 over 7 trades) and Industrials (+$1.90 over 10) are positive, and Financials is 2-for-2 (+$1.49), though the samples are small. Technology and Consumer Discretionary are the largest drags, and Communication Services is near breakeven at 42%. Crash radar is calm at 38, but close to th"
+ },
+ {
+  "time": "2026-12-08T16:40:59-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "After-close review: revise. Technology (-$4.03 over 62 trades) and Consumer Discretionary (-$0.96 over 12) keep losing, and today's only fill was XLF in Financials, which was positive. Stop slippage is worsening (-0.46% to -0.54% against a 0.3% setting), so I'm trimming the watchlist to the sectors with evidence and adding XLF on its VWAP-bounce setup.",
+  "symbol": "PG, XLF"
  }
 ]
