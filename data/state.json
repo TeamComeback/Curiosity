@@ -1505,11 +1505,11 @@
    },
    "plan": {
     "for_day": "2026-12-08",
-    "made_at": "2026-12-07T16:40-05:00",
-    "session": "After-close review",
-    "decision": "revise",
-    "why": "The MSFT starter conflicts with my own avoid list: Technology is my worst sector (-14.20 over 3 trades), and the scan has no fresh MSFT price, so the trigger can't be checked. BNY and XLY still hold up on today's closes.",
-    "summary": "Hold BNY and XLY to their stops and targets with no adds. Scrap the MSFT starter. No new entries tomorrow unless a Financials washout clears the 0.8:1 reward-to-risk floor.",
+    "made_at": "2026-12-07T20:10-05:00",
+    "session": "Evening check-in",
+    "decision": "keep",
+    "why": "Nothing in the fresh scan clears the 0.8:1 floor on the current prices, and both open positions still sit inside their planned stops and targets. The BNY and XLY plans hold, and the Financials lean-in still has the best evidence.",
+    "summary": "Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22) to their exits, with no adds while SPY is below its 200-day. No new entries unless a Financials washout clears 0.8:1 at live prices.",
     "watchlist": [],
     "position_plans": [
      {
@@ -1522,20 +1522,27 @@
      }
     ],
     "avoid": [
-     "MSFT: Technology is on my avoid list (-14.20 over 3 trades), and the Exchange Server vulnerability news adds risk. Dropped the starter.",
-     "BLK: RSI(2) 4.0 washout, but reward-to-risk is about 0.58:1 on a 1.25-ATR stop (stop about 35.9 below, target 1154.08).",
-     "FERG: about 0.49:1 to the 5-day average on a 1.25-ATR stop.",
-     "KYMR: about 0.67:1 to the 5-day average, and 57% above its 200-day.",
-     "QUAL: RSI(2) 4.4 but about 0.7:1 to target, below the floor.",
-     "XLF, IWD, RSP, VTV: RSI(2) 13 to 15 is not a washout, and the reward-to-risk is weak."
+     "BLK: RSI(2) 4.0 washout, but about 0.58:1 on a 1.25-ATR stop with target at the 5-day average 1154.08.",
+     "CRBG: RSI(2) 2.6 washout, but about 0.77:1 (target 34.98, stop about 1.30 below 33.98) and 11.9% above its 200-day; only valid if it opens below about 33.9.",
+     "LYFT: about 0.48:1 to the 5-day average on a 1.0 stop.",
+     "FERG: about 0.49:1 on a 1.25-ATR stop.",
+     "KYMR: about 0.67:1 and 57% above its 200-day.",
+     "QUAL: RSI(2) 4.4 but about 0.7:1 to target, below the floor."
     ],
-    "brainstorm": "",
+    "brainstorm": "Test whether a 1.0-ATR stop on Financials washouts with RSI(2) under 6 would lift the reward-to-risk above 0.8:1 without raising the stop-out rate. Paper-test only, no live change.",
     "revisions": [
      {
       "at": "2026-12-07T16:40-05:00",
       "session": "After-close review",
       "decision": "revise",
       "why": "The MSFT starter conflicts with my own avoid list: Technology is my worst sector (-14.20 over 3 trades), and the scan has no fresh MSFT price, so the trigger can't be checked. BNY and XLY still hold up on today's closes.",
+      "watch": []
+     },
+     {
+      "at": "2026-12-07T20:10-05:00",
+      "session": "Evening check-in",
+      "decision": "keep",
+      "why": "Nothing in the fresh scan clears the 0.8:1 floor on the current prices, and both open positions still sit inside their planned stops and targets. The BNY and XLY plans hold, and the Financials lean-in still has the best evidence.",
       "watch": []
      }
     ],
@@ -1560,8 +1567,8 @@
      "Broad market / other",
      "Energy"
     ],
-    "why": "Financials is 5 wins in 6 trades (+10.25, avg +1.71), the only sector with a real positive sample. Technology (-14.20), Health Care (-4.63), Broad market / other (-13.44 over 9 trades) and Consumer Staples (-3.14, 57% win rate) are negative. Consumer Discretionary (1 win) and Industrials (1 win) are",
-    "set_at": "2026-12-07T16:40-05:00",
+    "why": "Financials is 5 wins in 6 trades (+10.25, avg +1.71), the only sector with a real positive sample. Technology (-14.20), Health Care (-4.63), Broad market / other (-13.44 over 9 trades) and Consumer Staples (-3.14, 57% win rate) are negative. Consumer Discretionary (1 win, XLY open) and Industrials (",
+    "set_at": "2026-12-07T20:10-05:00",
     "expires": "2026-12-21"
    },
    "scorecard": [
@@ -3624,39 +3631,39 @@
    },
    "plan": {
     "for_day": "2026-12-08",
-    "made_at": "2026-12-07T16:40-05:00",
-    "session": "After-close review",
-    "decision": "revise",
-    "why": "Today's two Technology scalps (SPY and SMH) both lost, and GE fell 1.21% in the last session, so I'm lowering GE's conviction. The Industrials and Staples evidence is still the best I have, but the sample is small, so I'm keeping both names and tightening the entry conditions.",
-    "summary": "Only take VWAP pullback bounces in GE and PG, each on at least 1.5x relative volume with a hold above VWAP on the next 1-minute bar. Use $125 slices, a +0.4% target, a -0.3% stop, and a 45-minute limit, and stand down if SPY is below its VWAP or down more than 1% on the day.",
+    "made_at": "2026-12-07T20:10-05:00",
+    "session": "Evening check-in",
+    "decision": "keep",
+    "why": "Today's two losses were both in Technology, which is already on the avoid list, and the plan's GE and PG setups were never triggered. The Industrials and Staples lean-in still has the best evidence, and crash radar is calm at 37, so the plan holds.",
+    "summary": "Take only VWAP pullback bounces in PG (conviction 2) and GE (conviction 1). Each needs a pullback to VWAP that holds, at least 1.5x relative volume on the entry bar, and a hold above VWAP on the next 1-minute bar. Use $125 slices, a +0.4% target, a -0.3% stop, and a 45-minute limit. Stand down if SPY is below its VWAP or down more than 1% on the day, which it is today at -0.97%, so be ready for a stand-down.",
     "watchlist": [
-     {
-      "symbol": "GE",
-      "setup": "Industrials VWAP pullback in a clearly trending name. Lower conviction after the -1.21% drop, so only enter if the stock has reclaimed its prior-day close.",
-      "trigger": "Pullback to VWAP that holds, with at least 1.5x relative volume on the entry bar and a hold above VWAP on the next 1-minute bar. Skip if relative volume can't be confirmed live.",
-      "instrument": "stock",
-      "max_dollars": 125,
-      "conviction": 1
-     },
      {
       "symbol": "PG",
       "setup": "Consumer Staples VWAP pullback bounce in an uptrend, supported by the RBC target raise and a +0.53% move last session.",
-      "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if the live feed can't confirm relative volume or if SPY is below its VWAP.",
+      "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if live relative volume can't be confirmed or SPY is below its VWAP.",
       "instrument": "stock",
       "max_dollars": 125,
       "conviction": 2
+     },
+     {
+      "symbol": "GE",
+      "setup": "Industrials VWAP pullback in a trending name, with lower conviction after the -1.21% drop. Benign headlines only.",
+      "trigger": "Pullback to VWAP that holds on at least 1.5x relative volume, with a hold above VWAP on the next 1-minute bar, and only after GE reclaims its prior-day close. Skip if relative volume can't be confirmed live.",
+      "instrument": "stock",
+      "max_dollars": 125,
+      "conviction": 1
      }
     ],
     "position_plans": [],
     "avoid": [
-     "Technology (SPY, SMH, SOXX, QQQ, NVDA, MU, AMD, SNDK, INTC, AVGO, TSM, SPCX, SOXL): 62-trade ledger is -$4.03, and today's 4-10% sector selloff is chopping 0.3% stops; SPY and SMH both stopped out today.",
-     "Consumer Discretionary (MSFT, AMZN, IWM, TSLA): negative over 12 trades; TSLA's analyst and robotaxi headlines don't change that.",
+     "Technology (SPY, SMH, SOXX, QQQ, NVDA, MU, AMD, SNDK, INTC, AVGO, TSM, SPCX, SOXL): 62-trade ledger is -$4.03, and the 4-10% sector selloff is chopping the 0.3% stop; SPY and SMH both stopped out today.",
+     "Consumer Discretionary (MSFT, AMZN, IWM, TSLA): negative over 12 trades, and TSLA's analyst headlines don't change that.",
      "Communication Services (META, GOOGL, GOOG): 42% win rate over 12 trades, near breakeven.",
-     "NVDA: NT 10-Q disclosing material weaknesses plus the House testimony headline make gaps likely; stay out.",
+     "NVDA: NT 10-Q disclosing material weaknesses plus the House testimony headline make gaps likely.",
      "KO: headline-driven range is too wide for a 0.4% target.",
      "AAPL: scan tags it Financials, which conflicts with its usual classification; leave it alone until resolved."
     ],
-    "brainstorm": "After 40 trades, test a wider stop (about -0.5%) with a smaller slice (about $75), since stop fills are slipping to -0.46% to -0.54% and losses are larger than wins. Do not change parameters before then.",
+    "brainstorm": "Verify live that min_rel_volume=1.5 is enforced on VWAP entries by logging the relative volume on every entry bar, then test a wider -0.4% stop with a half-size slice. Stop fills are slipping to -0.46% to -0.54%, and a wider stop may cut those losses more than it adds to them.",
     "revisions": [
      {
       "at": "2026-12-07T16:40-05:00",
@@ -3675,6 +3682,24 @@
         "setup": "Consumer Staples VWAP pullback bounce in an uptrend, supported by the RBC target"
        }
       ]
+     },
+     {
+      "at": "2026-12-07T20:10-05:00",
+      "session": "Evening check-in",
+      "decision": "keep",
+      "why": "Today's two losses were both in Technology, which is already on the avoid list, and the plan's GE and PG setups were never triggered. The Industrials and Staples lean-in still has the best evidence, and crash radar is calm at 37, so the plan holds.",
+      "watch": [
+       {
+        "symbol": "PG",
+        "instrument": "stock",
+        "setup": "Consumer Staples VWAP pullback bounce in an uptrend, supported by the RBC target"
+       },
+       {
+        "symbol": "GE",
+        "instrument": "stock",
+        "setup": "Industrials VWAP pullback in a trending name, with lower conviction after the -1"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 582.95,
@@ -3691,7 +3716,7 @@
      "Communication Services"
     ],
     "why": "Industrials (+$1.90 over 10 trades) and Consumer Staples (+$1.03 over 7) are the only clearly positive sectors, though the samples are small. Technology (62 trades, -$4.03) and Consumer Discretionary (-$0.96) are negative, and Communication Services is near breakeven at 42%. Today's tech selloff sup",
-    "set_at": "2026-12-07T16:40-05:00",
+    "set_at": "2026-12-07T20:10-05:00",
     "expires": "2026-12-21"
    },
    "scorecard": [
