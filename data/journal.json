@@ -1,53 +1,5 @@
 [
  {
-  "time": "2026-11-18T11:08:24-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "AMZN, AVGO, AAPL, MSFT, SPY",
-  "note": "defensive: SPY is still negative with a weak 20-day trend, so I'm keeping size at half and sticking with the names that are actually above their opening ranges (AMZN, AVGO) plus AAPL on its overnight VWAP-bounce plan. I'm dropping XLP and LQD because their ranges are too tight (about 0.2-1%) to reliably reach "
- },
- {
-  "time": "2026-11-18T11:14:28-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AMZN",
-  "note": "VWAP pullback bounce skipped: 0.75x volume < 1.5x"
- },
- {
-  "time": "2026-11-18T11:35:30-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-54%)"
- },
- {
-  "time": "2026-11-18T11:36:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-91%) (tried 0.24, 0.16, 0.09, 0.01; mark 0.29, natural -2.93)"
- },
- {
-  "time": "2026-11-18T11:38:13-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-91%) (tried 0.31, 0.21, 0.11, 0.01; mark 0.36, natural -2.29)"
- },
- {
-  "time": "2026-11-18T11:38:27-05:00",
-  "type": "open",
-  "agent": "meanrev",
-  "symbol": "AMGN",
-  "instrument": "stock",
-  "qty": 0.2238,
-  "price": 446.93,
-  "cost": 100.02,
-  "stop": 430.25,
-  "thesis": "AMGN RSI(2) 1.1 washout 16.9% above its 200-day in a calm regime (crash radar 38); live reward-to-risk is 0.80:1 (446.70 to 459.90 target vs 430.25 stop), exactly at my 0.8:1 floor, so I'm taking a small starter.",
-  "confidence": 2
- },
- {
   "time": "2026-11-18T11:38:31-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6008,5 +5960,52 @@
   "agent": "scalper",
   "symbol": "NVDA",
   "note": "VWAP pullback bounce skipped: 0.96x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-08T10:06:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "note": "spread stop (-74%) (tried 0.82, 0.54, 0.28, 0.01; mark 0.87, natural -0.2)"
+ },
+ {
+  "time": "2026-12-08T10:06:50-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.74)"
+ },
+ {
+  "time": "2026-12-08T10:06:56-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "CFG",
+  "note": "$150.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
+ },
+ {
+  "time": "2026-12-08T10:07:17-05:00",
+  "type": "unfilled",
+  "agent": "trend",
+  "symbol": "CFG270115P00050000"
+ },
+ {
+  "time": "2026-12-08T10:07:27-05:00",
+  "type": "open",
+  "agent": "meanrev",
+  "symbol": "XEL",
+  "instrument": "stock",
+  "qty": 1.2455,
+  "price": 80.24,
+  "cost": 99.94,
+  "stop": 78.88,
+  "thesis": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37).",
+  "confidence": 2
+ },
+ {
+  "time": "2026-12-08T10:07:31-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "CSCO, SPCX",
+  "note": "stand_down: SPY is trading below its VWAP (-0.17%) and the daily regime is down (1.6% below its 200-day SMA), which breaks the overnight plan's stand-down rule for PG and the defensive VWAP-bounce setup. Most candidates are in 1-minute downtrends, so I'm standing down and watching only CSCO and SPCX, the two li"
  }
 ]

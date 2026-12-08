@@ -10,7 +10,9 @@
  },
  "entries": {
   "date": "2026-12-08",
-  "counts": {}
+  "counts": {
+   "meanrev": 1
+  }
  },
  "agents": {
   "trend": {
@@ -36,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1199.11,
+     "last": 1192.65,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -58,7 +60,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.85,
+     "last": 36.035,
      "high_water": 36.905
     }
    },
@@ -70,10 +72,6 @@
    "peak": 1340.54,
    "max_dd": 0.5764,
    "notes": [
-    {
-     "date": "2026-12-03",
-     "note": "No qualifying setup today. All six candidates fall in avoided sectors (Technology, Financials, Broad market), and that bucket has lost money for us. CHKP was the cleanest of them but is in the 'Broad market / other' bucket, which is 0-for-11 on a -$221 record. Keep ARGX on its 1099.12 stop and hold "
-    },
     {
      "date": "2026-12-03",
      "note": "No setups pass the sector filter today: five Technology breakouts and one Financials short, all on the avoid list. Hold settled cash for a Communication Services trigger at 3x+ volume. Reassess the avoid list at its 12/07 expiry, since Technology's losses so far are small and the sample is tiny."
@@ -229,6 +227,10 @@
     {
      "date": "2026-12-08",
      "note": "No candidates today and SPY is below its 200-day SMA, so I'm holding ARGX and NTSK on their existing stops and keeping settled cash for a clean 3x-volume breakout."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "NIO is in Broad market/other, which is on my avoid list (11 trades, -$221), so I passed on it; keep sizing puts to the premium and keep settled cash for the next clean breakout."
     }
    ],
    "last_exits": {
@@ -1252,7 +1254,7 @@
    ]
   },
   "meanrev": {
-   "cash": 768.45,
+   "cash": 668.51,
    "reserved": 0.0,
    "positions": {
     "pos-ea3a35da90": {
@@ -1273,7 +1275,7 @@
       "pct_vs_sma5": -2.3
      },
      "sector": "Financials",
-     "last": 144.21
+     "last": 144.51
     },
     "pos-656ffc25d7": {
      "kind": "stock",
@@ -1293,7 +1295,27 @@
       "pct_vs_sma5": -2.1
      },
      "sector": "Consumer Discretionary",
-     "last": 116.41
+     "last": 116.72
+    },
+    "pos-4be88c9b42": {
+     "kind": "stock",
+     "symbol": "XEL",
+     "qty": 1.2455,
+     "entry": 80.24,
+     "cost": 99.94,
+     "direction": "long",
+     "stop": 78.88,
+     "atr": 1.121,
+     "opened": "2026-12-08T10:07:27-05:00",
+     "thesis": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37).",
+     "confidence": 2,
+     "signals": {
+      "rsi2": 9.1,
+      "pct_vs_sma200": 2.0,
+      "pct_vs_sma5": -1.5
+     },
+     "sector": "Utilities",
+     "last": 80.285
     }
    },
    "status": "active",
@@ -1304,10 +1326,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-03",
-     "note": "12/03: Passed on AAPL (about 0.5:1, below the 0.8:1 floor) and CTAS (about 1.1:1 on live numbers, but its washout is tied to an FTC suit over the UniFirst deal, a deal-headline gap risk that a 3% stop cannot protect against). Holding PGR and CAH to their exits; waiting for a Financials washout at 0."
-    },
     {
      "date": "2026-12-03",
      "note": "12/03: Passed on AAPL (about 0.5:1, below the 0.8:1 floor) and CTAS (about 1.08:1 on live numbers, but Real Estate is outside the Financials focus and the UniFirst FTC suit is an event gap risk that a 3% stop can't cover). Holding PGR and CAH to their exits; waiting for a Financials washout at 0.8:1"
@@ -1463,6 +1481,10 @@
     {
      "date": "2026-12-08",
      "note": "No entries: every live candidate fails the 0.8:1 floor (BLK ~0.51:1, DRI ~0.58:1, SBUX ~0.29:1, GE ~0.53:1, XLY is already held). JHX is not in today's candidate list, so its game-plan trigger can't be executed. Hold BNY and XLY to their exits."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Recheck the candidate math before accepting notes: GE (0.78:1) and NSC (0.79:1) sit just under the 0.8 floor and stay out; the planning notes' ratios for GE and BLK were too low, so recompute from live stop and target."
     }
    ],
    "last_exits": {
@@ -2865,7 +2887,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 723.325
+     "last": 722.71
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2881,7 +2903,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 723.325
+     "last": 722.71
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2897,7 +2919,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 723.325
+     "last": 722.71
     }
    },
    "status": "active",
@@ -2968,7 +2990,7 @@
      "structure": "bear put spread",
      "expiry": "2026-12-18",
      "entry": 3.3,
-     "mark": 0.62,
+     "mark": 0.87,
      "width": 5.0,
      "long_strike": 95.0,
      "short_strike": 90.0,
@@ -2988,7 +3010,7 @@
       "downtrend": true
      },
      "sector": "Materials",
-     "exit_half_spread": 0.905,
+     "exit_half_spread": 1.07,
      "peak_mark": 1.9
     },
     "pos-edc983385d": {
@@ -3033,7 +3055,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.7,
+     "exit_half_spread": 2.205,
      "peak_mark": 1.09
     }
    },
@@ -3608,18 +3630,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-08",
-    "made_at": "2026-12-08T09:37-05:00",
+    "made_at": "2026-12-08T10:07-05:00",
     "watch": [
-     "MSFT",
-     "NVDA",
-     "AMZN",
-     "AAPL",
-     "META",
-     "TSLA"
+     "CSCO",
+     "SPCX"
     ],
-    "aggression": "defensive",
-    "why": "SPY is up slightly and above VWAP, but the daily regime is still down (below its 200-day SMA), so I'm limiting risk to VWAP bounces at half size. I'm watching the most liquid large caps with clean 1-minute uptrends, and the tight 0.4% target and 0.3% stop match the day's small ranges.",
-    "slices": 4,
+    "aggression": "stand_down",
+    "why": "SPY is trading below its VWAP (-0.17%) and the daily regime is down (1.6% below its 200-day SMA), which breaks the overnight plan's stand-down rule for PG and the defensive VWAP-bounce setup. Most candidates are in 1-minute downtrends, so I'm standing down and watching only CSCO and SPCX, the two li",
+    "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
     "max_hold_min": 45

@@ -26834,5 +26834,38 @@
   ],
   "aggression": "defensive",
   "why": "SPY is up slightly and above VWAP, but the daily regime is still down (below its 200-day SMA), so I'm limiting risk to VWAP bounces at half size. I'm watching the most liquid large caps with clean 1-minute uptrends, and the tight 0.4% target and 0.3% stop match the day's small ranges."
+ },
+ {
+  "time": "2026-12-08T10:07:27-05:00",
+  "type": "trade_opened",
+  "agent": "meanrev",
+  "position_id": "pos-4be88c9b42",
+  "symbol": "XEL",
+  "underlying": "XEL",
+  "sector": "Utilities",
+  "instrument": "stock",
+  "qty": 1.2455,
+  "price": 80.24,
+  "cost": 99.94,
+  "stop": 78.88,
+  "why": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37).",
+  "confidence": 2,
+  "signals": {
+   "rsi2": 9.1,
+   "pct_vs_sma200": 2.0,
+   "pct_vs_sma5": -1.5
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-08T10:07:31-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "CSCO",
+   "SPCX"
+  ],
+  "aggression": "stand_down",
+  "why": "SPY is trading below its VWAP (-0.17%) and the daily regime is down (1.6% below its 200-day SMA), which breaks the overnight plan's stand-down rule for PG and the defensive VWAP-bounce setup. Most candidates are in 1-minute downtrends, so I'm standing down and watching only CSCO and SPCX, the two li"
  }
 ]
