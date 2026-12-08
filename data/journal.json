@@ -1,52 +1,5 @@
 [
  {
-  "time": "2026-11-18T11:38:31-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "AMZN, IWM, AAPL, SPY, XLP",
-  "note": "defensive: SPY is still weak (down 0.57% on the day, 20-day rate of change -4.8%), so I'm keeping size at half. AMZN and IWM are the only names above their opening ranges with an up 1-minute trend, and XLP has a live VWAP-bounce setup, though its tight range makes the 0.5% target a stretch. AAPL stays on watch"
- },
- {
-  "time": "2026-11-18T11:40:36-05:00",
-  "type": "open",
-  "agent": "scalper",
-  "symbol": "XLP",
-  "instrument": "stock",
-  "qty": 2.7352,
-  "price": 91.36,
-  "cost": 249.89,
-  "stop": 91.09,
-  "thesis": "VWAP pullback bounce on XLP: 1.66x volume, +0.16% vs VWAP; target +0.5%, stop -0.3%",
-  "confidence": 3
- },
- {
-  "time": "2026-11-18T12:02:48-05:00",
-  "type": "open",
-  "agent": "scalper",
-  "symbol": "IWM",
-  "instrument": "stock",
-  "qty": 0.923,
-  "price": 270.718,
-  "cost": 249.87,
-  "stop": 269.9,
-  "thesis": "VWAP pullback bounce on IWM: 3.55x volume, +0.29% vs VWAP; target +0.5%, stop -0.3%",
-  "confidence": 3
- },
- {
-  "time": "2026-11-18T12:05:30-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "note": "option stop (-52%)"
- },
- {
-  "time": "2026-11-18T12:06:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-94%) (tried 0.15, 0.10, 0.06, 0.01; mark 0.20, natural -3.08)"
- },
- {
   "time": "2026-11-18T12:08:12-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6007,5 +5960,53 @@
   "agent": "scalper",
   "symbol": "CSCO, SPCX",
   "note": "stand_down: SPY is trading below its VWAP (-0.17%) and the daily regime is down (1.6% below its 200-day SMA), which breaks the overnight plan's stand-down rule for PG and the defensive VWAP-bounce setup. Most candidates are in 1-minute downtrends, so I'm standing down and watching only CSCO and SPCX, the two li"
+ },
+ {
+  "time": "2026-12-08T10:36:08-05:00",
+  "type": "close",
+  "agent": "blackswan",
+  "symbol": "AGCO",
+  "qty": 1,
+  "entry": 3.3,
+  "exit": 0.05,
+  "pnl": -340.0,
+  "note": "spread stop (-74%)",
+  "opened": "2026-10-16T13:06:53-04:00",
+  "confidence": 3,
+  "thesis": "AGCO is a weak Materials name, down 12.6% over 20 days, testing its 20-day low at 103 and below its 200-day, and it diversifies away from my Technology bets. The budget is set at the full $183.9 because the earlier $100 and $120 tries failed to fill."
+ },
+ {
+  "time": "2026-12-08T10:36:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.72)"
+ },
+ {
+  "time": "2026-12-08T10:36:34-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "BAH",
+  "note": "$180.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
+ },
+ {
+  "time": "2026-12-08T10:36:35-05:00",
+  "type": "open",
+  "agent": "trend",
+  "symbol": "BAH",
+  "instrument": "stock",
+  "qty": 0.5088,
+  "price": 111.822,
+  "cost": 56.9,
+  "stop": 105.58,
+  "thesis": "BAH broke above its 40-day level of 107.31 on 3.2x relative volume with ROC20 +24% and 46% above its 200-day SMA; the 105.58 stop is about 5.6% below entry, so the risk is roughly $10 at this size, and I'm keeping about $280 settled for the ARGX and NTSK follow-through.",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-08T10:36:43-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "CSCO, SPCX",
+  "note": "defensive: CSCO is the only name with a clean opening-range breakout and an uptrend, and SPCX is holding above VWAP with an uptrend. SPY is still below VWAP and the daily regime is down, so I'm limiting trades to half-size VWAP bounces in these two names rather than full-size breakouts."
  }
 ]
