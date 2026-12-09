@@ -27450,5 +27450,38 @@
   ],
   "aggression": "stand_down",
   "why": "SPY is still below its VWAP (-0.58%), trending down, and 1.9% under its 200-day, so the stand-down rule holds and we take no new trades. I'm keeping MU, AMD, SPCX and CSCO warm for a re-engage if SPY reclaims VWAP with the market steadying."
+ },
+ {
+  "time": "2026-12-09T15:35:37-05:00",
+  "type": "trade_opened",
+  "agent": "meanrev",
+  "position_id": "pos-e7386b089f",
+  "symbol": "SCHD",
+  "underlying": "SCHD",
+  "sector": "Financials",
+  "instrument": "stock",
+  "qty": 3.4393,
+  "price": 34.92,
+  "cost": 120.1,
+  "stop": 34.28,
+  "why": "SCHD RSI(2) 9.1 washout 5.7% above its 200-day in Financials, my lean-in sector (7 wins in 8); stop 34.28 to target 35.44 from 34.89 is about 0.90:1, clearing the 0.8:1 floor, taken as a small starter despite the down SPY tape.",
+  "confidence": 2,
+  "signals": {
+   "rsi2": 9.1,
+   "pct_vs_sma200": 5.7,
+   "pct_vs_sma5": -1.5
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-09T15:35:40-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "XLF",
+   "SPY"
+  ],
+  "aggression": "stand_down",
+  "why": "SPY is still below its VWAP and trending down, 2.4% under its 200-day with a -3.7% 20-day ROC, so the market filter fails. With only about 15 minutes before the 3:50 flat, a new entry can't play out, so I'm standing down and carrying PG and XLF into tomorrow's plan."
  }
 ]
