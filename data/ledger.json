@@ -27174,5 +27174,57 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-09T07:40:21-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-09",
+  "decision": "revise",
+  "why": "Overnight, the BLK bounce has mostly played out (RSI(2) is now 15.2), so I'm tightening its stop to entry and selling at target. JHX is still a washout in a Consumer Discretionary name that clears the 0.8:1 floor, so it stays on the list with a tighter entry trigger.",
+  "summary": "Hold BNY, XLY and XEL to their stops and targets. Move BLK's stop up to 1116.56 now, with a sell at 1143.55 and no adds. Buy JHX at the open only if it is at or below 27.10 with RSI(2) under 10, and take no other new entries while SPY is below its 200-day.",
+  "watchlist": [
+   {
+    "symbol": "JHX",
+    "setup": "RSI(2) 3.5 washout at 26.81, 7.9% above the 200-day, ATR 0.94; stop 25.77 and target 28.16 give about 1.3:1",
+    "trigger": "Buy at the open only if price is at or below 27.10 and RSI(2) is under 10; skip if it opens above 27.10 or RSI(2) has recovered above 10.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "RSP",
+    "setup": "Equal-weight S&P ETF tagged Financials; RSI(2) 13.5, 3.7% above its 200-day, ATR 3.02, close 217.76",
+    "trigger": "Only if RSI(2) closes under 10 and stop 1.25 ATR below entry gives at least 0.8:1 to a reachable target; otherwise no action.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-09T07:40:31-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-09",
+  "decision": "keep",
+  "why": "Fresh scan shows Technology still selling off (MU target cut, most semis red) and no Communication Services or Consumer Discretionary setups worth chasing, so the defensive VWAP-pullback plan still fits. PG and XLF are not in today's scan extract, so their liquidity and live relative volume must be confirmed at the open before any entry.",
+  "summary": "Tomorrow: wait for VWAP pullbacks in PG and XLF that hold above VWAP on the next 1-minute bar with at least 1.5x relative volume, $125 per slice, +0.4% target, -0.3% stop, 45-minute limit, flat by the close. Stand down if SPY is below its VWAP or down more than 1%. Stay out of Technology, Consumer Discretionary and Communication Services.",
+  "watchlist": [
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce in an uptrend; Staples is 4-for-7 (+$1.03) on the book.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if live relative volume can't be confirmed, if PG is not in the live scan with adequate dollar volume, or if SPY is below its VWAP or down more than 1%.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "XLF",
+    "setup": "Financials VWAP pullback bounce; 2-for-2 on the book (+$1.49), and the last bounce closed only +0.06% on the time limit.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Same SPY market filter as PG.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
