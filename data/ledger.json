@@ -27483,5 +27483,50 @@
   ],
   "aggression": "stand_down",
   "why": "SPY is still below its VWAP and trending down, 2.4% under its 200-day with a -3.7% 20-day ROC, so the market filter fails. With only about 15 minutes before the 3:50 flat, a new entry can't play out, so I'm standing down and carrying PG and XLF into tomorrow's plan."
+ },
+ {
+  "time": "2026-12-09T16:40:43-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-10",
+  "decision": "revise",
+  "why": "The pre-market plan's JHX trigger is now met, but SPY is still below its 200-day, so I'm keeping new risk off and making JHX conditional on that filter clearing. Positions now have live stops and targets.",
+  "summary": "Hold XLY, XEL and SCHD to their stops and targets, with no new entries while SPY is below its 200-day. Watch JHX only if SPY reclaims its 200-day and JHX opens at or below 27.10 with RSI(2) under 10.",
+  "watchlist": [
+   {
+    "symbol": "JHX",
+    "setup": "RSI(2) 2.4 washout at 26.59, 7.0% above its 200-day, ATR 0.97; stop about 25.38, target about 28.16, roughly 1.3:1",
+    "trigger": "Only if SPY closes above its 200-day and JHX opens at or below 27.10 with RSI(2) under 10",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-09T16:40:56-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-10",
+  "decision": "revise",
+  "why": "Today's only profits came from Technology VWAP bounces (AMD, SMH, NVDA netted +$1.47 on 3 trades), which my avoid list had ruled out. The Technology record over 65 trades (-$2.56, 46% win rate) still doesn't justify leaning in on three trades, so it stays avoided, but I'm narrowing the rule to avoid Technology pullbacks unless a bounce comes with clear volume confirmation. The PG and XLF picks bot",
+  "summary": "Wait for a 1.5x-relative-volume VWAP pullback that holds above VWAP on the next 1-minute bar in XLF or PG, $125 per slice, +0.4% target, -0.3% stop, 45-minute limit, flat by the close. Stand down if SPY is below its VWAP or down more than 1%. Stay out of Consumer Discretionary and Communication Services.",
+  "watchlist": [
+   {
+    "symbol": "XLF",
+    "setup": "Financials VWAP pullback bounce; 2-for-2 on the book (+$1.49), but the last bounce only closed +0.06% on the time limit.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if relative volume can't be confirmed live or SPY is below its VWAP or down more than 1%.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "PG",
+    "setup": "Consumer Staples VWAP pullback bounce; Staples is 4-for-7 (+$1.03) on the book, but PG faded -0.32% today.",
+    "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if PG is not in the live scan with adequate dollar volume or if SPY is below its VWAP or down more than 1%.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]

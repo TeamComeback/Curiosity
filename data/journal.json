@@ -1,53 +1,5 @@
 [
  {
-  "time": "2026-11-19T10:38:40-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "XLP, LQD, SPY, QQQ, IWM",
-  "note": "defensive: Most of the tape is below VWAP and trending down, with SPY -1.4% on the day, so I'm keeping only defensive half-size VWAP bounces. XLP and LQD are the only names holding above VWAP on the 1-minute, and their tight ranges call for a smaller target and a shorter hold."
- },
- {
-  "time": "2026-11-19T11:05:07-05:00",
-  "type": "close",
-  "agent": "trend",
-  "symbol": "CLSX261218P00002000",
-  "qty": 1,
-  "entry": 0.9,
-  "exit": 0.05,
-  "pnl": -164.0,
-  "note": "option stop (-53%)",
-  "opened": "2026-11-05T12:37:03-05:00",
-  "confidence": 3,
-  "thesis": "CLSX closed below its 55-day low at 2.98 on 3.2x relative volume, trading at 2.01 and 87% below its 200-day SMA, so the breakdown is confirmed; the 3.63 underlying stop sits above the breakdown level and caps the premium at risk."
- },
- {
-  "time": "2026-11-19T11:06:32-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-65%) (tried 1.12, 0.74, 0.38, 0.01; mark 1.17, natural -0.99)"
- },
- {
-  "time": "2026-11-19T11:07:57-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-77%) (tried 0.91, 0.60, 0.31, 0.01; mark 0.96, natural -1.73)"
- },
- {
-  "time": "2026-11-19T11:08:10-05:00",
-  "type": "open",
-  "agent": "meanrev",
-  "symbol": "TRV",
-  "instrument": "stock",
-  "qty": 0.1551,
-  "price": 387.114,
-  "cost": 60.04,
-  "stop": 375.15,
-  "thesis": "TRV RSI(2) 1.8 washout 14.5% above its 200-day in a calm regime (radar 39); live reward-to-risk is about 0.83:1 (386.77 to 396.39 target vs 375.15 stop), clearing my 0.8:1 floor, so the stale 0.57 and 0.68 figures in the notes don't apply; Financials is the lean-in sector, sized as a starter.",
-  "confidence": 2
- },
- {
   "time": "2026-11-19T11:08:58-05:00",
   "type": "unfilled",
   "agent": "volsell",
@@ -5997,5 +5949,36 @@
   "agent": "scalper",
   "symbol": "XLF, SPY",
   "note": "stand_down: SPY is still below its VWAP and trending down, 2.4% under its 200-day with a -3.7% 20-day ROC, so the market filter fails. With only about 15 minutes before the 3:50 flat, a new entry can't play out, so I'm standing down and carrying PG and XLF into tomorrow's plan."
+ },
+ {
+  "time": "2026-12-09T16:40:16-05:00",
+  "type": "recap",
+  "note": "4 trades opened and 5 closed (4 winners), realized +$6.16. Best day among the racers: Rapid Fire Trading (+1.47)."
+ },
+ {
+  "time": "2026-12-09T16:40:16-05:00",
+  "type": "scorecard",
+  "agent": "meanrev",
+  "note": "Plan graded: 1 of 2 picks moved the planned way, avg -0.29%"
+ },
+ {
+  "time": "2026-12-09T16:40:43-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "After-close review: revise. The pre-market plan's JHX trigger is now met, but SPY is still below its 200-day, so I'm keeping new risk off and making JHX conditional on that filter clearing. Positions now have live stops and targets.",
+  "symbol": "JHX"
+ },
+ {
+  "time": "2026-12-09T16:40:43-05:00",
+  "type": "scorecard",
+  "agent": "scalper",
+  "note": "Plan graded: 0 of 2 picks moved the planned way, avg -0.30%"
+ },
+ {
+  "time": "2026-12-09T16:40:56-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "After-close review: revise. Today's only profits came from Technology VWAP bounces (AMD, SMH, NVDA netted +$1.47 on 3 trades), which my avoid list had ruled out. The Technology record over 65 trades (-$2.56, 46% win rate) still doesn't justify leaning in on three trades, so it stays avoided, but I'm narrowing the rule to avoid Technology pullbacks unless a bounce comes with clear volume confirmation. The PG and XLF picks bot",
+  "symbol": "XLF, PG"
  }
 ]
