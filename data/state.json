@@ -10,7 +10,9 @@
  },
  "entries": {
   "date": "2026-12-10",
-  "counts": {}
+  "counts": {
+   "meanrev": 1
+  }
  },
  "agents": {
   "trend": {
@@ -58,7 +60,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 35.76,
+     "last": 35.71,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -80,7 +82,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 110.28,
+     "last": 110.21,
      "high_water": 111.41
     }
    },
@@ -92,10 +94,6 @@
    "peak": 1340.54,
    "max_dd": 0.5779,
    "notes": [
-    {
-     "date": "2026-12-07",
-     "note": "Passed on BFLR again: sub-penny short on the avoid list, with a stop far above price and no workable 30-60 DTE put. Holding ARGX and NTSK on their existing stops and keeping settled cash for a clean Communication Services breakout."
-    },
     {
      "date": "2026-12-07",
      "note": "Pass sub-penny shorts whose stop sits hundreds of percent above price with no workable 30-60 DTE put; keep existing ARGX and NTSK stops and wait for a clean 3x-volume breakout."
@@ -251,6 +249,10 @@
     {
      "date": "2026-12-10",
      "note": "Passed on ADBE put: a 30-60 DTE ~0.5-delta put on a ~$201 stock likely costs roughly $900+, above the $405 available. Hold ARGX, NTSK, and BAH on default stops; wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Pass on ADBE: a 30-60 DTE ~0.5-delta put on a ~$200 stock likely costs well over the $405 available, so I won't resubmit. Hold ARGX, NTSK, and BAH on default stops and wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
     }
    ],
    "last_exits": {
@@ -1274,7 +1276,7 @@
    ]
   },
   "meanrev": {
-   "cash": 770.82,
+   "cash": 670.83,
    "reserved": 0.0,
    "positions": {
     "pos-656ffc25d7": {
@@ -1295,7 +1297,7 @@
       "pct_vs_sma5": -2.1
      },
      "sector": "Consumer Discretionary",
-     "last": 114.87
+     "last": 114.805
     },
     "pos-e7386b089f": {
      "kind": "stock",
@@ -1315,7 +1317,27 @@
       "pct_vs_sma5": -1.5
      },
      "sector": "Financials",
-     "last": 34.48
+     "last": 34.485
+    },
+    "pos-ee52793fd3": {
+     "kind": "stock",
+     "symbol": "XLF",
+     "qty": 1.817,
+     "entry": 55.03,
+     "cost": 99.99,
+     "direction": "long",
+     "stop": 53.89,
+     "atr": 0.92,
+     "opened": "2026-12-10T12:36:53-05:00",
+     "thesis": "XLF RSI(2) 2.4 washout 1.4% above its 200-day; at the live 55.035 price, the 53.89 stop to the 56.06 target is about 0.90:1 (1.025 reward vs 1.145 risk), clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8). Starter size because SPY is below its 200-day, and the morning notes' 0.75:1 figure is stale against the live price.",
+     "confidence": 3,
+     "signals": {
+      "rsi2": 2.4,
+      "pct_vs_sma200": 1.4,
+      "pct_vs_sma5": -1.8
+     },
+     "sector": "Financials",
+     "last": 55.035
     }
    },
    "status": "active",
@@ -1326,10 +1348,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-07",
-     "note": "12:40: No entries. BLK (about 0.66:1 at live 1128.85) and QUAL (about 0.68:1 at live 53.705) fail the 0.8:1 floor. Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22) to their exits. CAH is already closed, so the game plan's CAH hold no longer applies. MSFT is not a candidate "
-    },
     {
      "date": "2026-12-07",
      "note": "13:07: No entries. BLK (about 0.66:1 at 1128.96) and QUAL (about 0.70:1 at 53.67) fail the 0.8:1 floor. Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22) to their exits, with no adds while SPY is below its 200-day."
@@ -1485,6 +1503,10 @@
     {
      "date": "2026-12-10",
      "note": "SPY is still below its 200-day with crash radar at 46. No candidate clears the 0.8:1 floor inside Financials: XLF is about 0.75:1 and SCHD is already held. ECL (about 0.89:1, 8.9% extended, Materials) is outside the lean-in sector. Stay flat on new risk and hold XLY and SCHD to their stops and targe"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Taking a small Financials washout is allowed when the live ratio clears 0.8:1; refresh the ratio from the live price before dismissing a candidate from earlier notes."
     }
    ],
    "last_exits": {
@@ -2929,7 +2951,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 709.83
+     "last": 709.55
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2945,7 +2967,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 709.83
+     "last": 709.55
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2961,7 +2983,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 709.83
+     "last": 709.55
     }
    },
    "status": "active",
@@ -3629,14 +3651,15 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-10",
-    "made_at": "2026-12-10T12:35-05:00",
+    "made_at": "2026-12-10T12:36-05:00",
     "watch": [
-     "LQD",
-     "XLP",
-     "KRE"
+     "SPY",
+     "QQQ",
+     "XLF",
+     "XLP"
     ],
     "aggression": "stand_down",
-    "why": "SPY is 3.4% below its 200-day with a down 20-day trend and crash radar at 46 (warning), and no candidate has a live setup. Most liquid names are below VWAP on down 1-minute trends, and LQD's 0.49% range is too tight for a 0.3% stop, so I'm standing down until a clean trend or breakout appears.",
+    "why": "SPY is 3.5% below its 200-day with a down 1-minute trend and crash radar at 46, and no candidate has a live setup. I'm standing down until a clean reclaim of VWAP or an opening-range breakout on heavy volume appears in one of the watched names.",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
