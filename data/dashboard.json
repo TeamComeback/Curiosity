@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:35-05:00",
+ "updated": "2026-12-10T09:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -2.4,
-  "spy_roc20_pct": -3.7,
-  "crash_radar": 40
+  "spy_vs_sma200_pct": -1.9,
+  "spy_roc20_pct": -3.4,
+  "crash_radar": 43
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,14 +39,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 565.9,
+   "equity": 566.85,
    "cash": 405.45,
    "available": 405.45,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.57,
-   "progress_pct": 5.66,
+   "progress_pct": 5.67,
    "open": 3,
    "closed": 28,
    "win_rate": 14.3,
@@ -67,16 +67,16 @@
    "risk_adj": -0.75,
    "notes": [
     {
+     "date": "2026-12-10",
+     "note": "Trend-follower only: take breakdown puts when SPY is weak and volume is 3x+, keeping premium budgets sized to what the 30-60 DTE contracts actually cost, and avoid stock longs while SPY is below its 200-day SMA."
+    },
+    {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
     },
     {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA. Holding ARGX, NTSK, and BAH on their default stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
-    },
-    {
-     "date": "2026-12-09",
-     "note": "No candidates and SPY is below its 200-day SMA with crash radar at 40. Hold ARGX, NTSK, and BAH on their existing stops and keep settled cash for a fresh breakout with at least 3x relative volume."
     }
    ],
    "thesis_review": null
@@ -88,10 +88,10 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 990.01,
+   "equity": 990.05,
    "cash": 673.1,
-   "available": 428.27,
-   "settling": 244.83,
+   "available": 673.1,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.99,
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 927.89,
+   "equity": 932.96,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.93,
-   "progress_pct": 9.28,
+   "progress_pct": 9.33,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.67,
+   "risk_adj": -0.62,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -403.26,
+   "equity": -411.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.4,
-   "progress_pct": -4.03,
+   "multiple": -0.41,
+   "progress_pct": -4.11,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -271,7 +271,7 @@
     },
     "ratio": 0.01
    },
-   "risk_adj": -0.99,
+   "risk_adj": -1.0,
    "notes": [
     {
      "date": "2026-11-09",
@@ -297,8 +297,8 @@
    "paused_reason": null,
    "equity": 1000.03,
    "cash": 1000.03,
-   "available": 624.15,
-   "settling": 375.88,
+   "available": 1000.03,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
@@ -902,6 +902,19 @@
     "scalper": 1000.03,
     "hyper": 999.71
    }
+  },
+  {
+   "date": "2026-12-10",
+   "agents": {
+    "trend": 566.85,
+    "meanrev": 990.05,
+    "volsell": 866.0,
+    "baseline": 932.96,
+    "monkey": 814.04,
+    "blackswan": -411.26,
+    "scalper": 1000.03,
+    "hyper": 999.71
+   }
   }
  ],
  "positions": [
@@ -915,7 +928,7 @@
    "opt_type": null,
    "qty": 0.0492,
    "entry": 1156.982,
-   "last": 1192.095,
+   "last": 1184.29,
    "mark": null,
    "stop": 1126.65,
    "expiry": null,
@@ -937,7 +950,7 @@
    "opt_type": null,
    "qty": 1.3676,
    "entry": 36.38,
-   "last": 34.18,
+   "last": 34.87,
    "mark": null,
    "stop": 32.74,
    "expiry": null,
@@ -959,7 +972,7 @@
    "opt_type": null,
    "qty": 0.5088,
    "entry": 111.822,
-   "last": 108.2,
+   "last": 108.97,
    "mark": null,
    "stop": 105.58,
    "expiry": null,
@@ -981,7 +994,7 @@
    "opt_type": null,
    "qty": 0.8497,
    "entry": 117.688,
-   "last": 115.895,
+   "last": 115.85,
    "mark": null,
    "stop": 114.51,
    "expiry": null,
@@ -1003,7 +1016,7 @@
    "opt_type": null,
    "qty": 1.2455,
    "entry": 80.24,
-   "last": 79.035,
+   "last": 79.0,
    "mark": null,
    "stop": 78.88,
    "expiry": null,
@@ -1025,7 +1038,7 @@
    "opt_type": null,
    "qty": 3.4393,
    "entry": 34.92,
-   "last": 34.89,
+   "last": 34.925,
    "mark": null,
    "stop": 34.28,
    "expiry": null,
@@ -1047,7 +1060,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 717.24,
+   "last": 721.18,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1069,7 +1082,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 717.24,
+   "last": 721.18,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1091,7 +1104,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 717.24,
+   "last": 721.18,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1114,7 +1127,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.04,
+   "mark": 0,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1127,6 +1140,40 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-10T09:35:50-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "SPCX, ANT, XLF, XLP, SPY",
+   "note": "stand_down: Regime is bearish (SPY 1.9% below its 200-day, 20-day ROC -3.4%, crash radar in warning), and no candidate has a live setup yet. SPCX and ANT are the only clean uptrends above their opening range, and XLF and XLP are the lean-in sectors from the overnight plan, so I'm watching them and will revisit "
+  },
+  {
+   "time": "2026-12-10T09:35:35-05:00",
+   "type": "rule_block",
+   "agent": "trend",
+   "symbol": "ADBE",
+   "note": "no put affordable within $56.90"
+  },
+  {
+   "time": "2026-12-10T09:35:35-05:00",
+   "type": "sizing",
+   "agent": "trend",
+   "symbol": "ADBE",
+   "note": "$300.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
+  },
+  {
+   "time": "2026-12-10T09:35:29-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.55)"
+  },
+  {
+   "time": "2026-12-10T09:35:07-05:00",
+   "type": "radar",
+   "agent": "blackswan",
+   "note": "Crash Radar moved from calm to WARNING (43/100). Biggest signals: SPY trend 75, Volatility 61"
+  },
   {
    "time": "2026-12-10T07:40:32-05:00",
    "type": "plan",
@@ -1562,38 +1609,6 @@
    "agent": "meanrev",
    "note": "After-close review: revise. BLK has rallied to 1134.64, so its target is now only about 0.8% away and its stop sits about 5% below, which is poor reward-to-risk; XEL is held but missing from the plan. JHX now trades below the 27.10 trigger on the scan.",
    "symbol": "JHX"
-  },
-  {
-   "time": "2026-12-08T16:40:18-05:00",
-   "type": "scorecard",
-   "agent": "meanrev",
-   "note": "Plan graded: 0 of 1 picks moved the planned way, avg -0.98%"
-  },
-  {
-   "time": "2026-12-08T16:40:17-05:00",
-   "type": "recap",
-   "note": "A quiet, calm-tape day (radar 38) except at Black Swan, whose AGCO put spread was stopped out for a $340 loss, the only real damage. The two racing firms barely moved, and the SPY baseline (+0.73%) outpaced both."
-  },
-  {
-   "time": "2026-12-08T15:35:38-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "SPY, XLF, MSFT",
-   "note": "stand_down: It's 3:35 PM with only 15 minutes before the 3:50 flat rule, so a new round trip can't play out. SPY is also down 1.3% below its 200-day with a negative 20-day trend and the Technology selloff is active, so I'm standing down for the rest of the day and will reassess the overnight PG plan at the next"
-  },
-  {
-   "time": "2026-12-08T15:35:26-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.06)"
-  },
-  {
-   "time": "2026-12-08T15:05:26-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.16)"
   }
  ],
  "reviews": [
@@ -3911,40 +3926,40 @@
  ],
  "radar": {
   "now": {
-   "score": 40,
-   "tier": "calm",
-   "market_score": 49,
-   "economy_score": 12,
+   "score": 43,
+   "tier": "warning",
+   "market_score": 53,
+   "economy_score": 13,
    "parts": {
     "trend": 75,
-    "drawdown": 55,
+    "drawdown": 52,
     "volatility": 61,
-    "breadth": 50,
-    "credit": 42,
-    "safety": 0,
-    "economy": 12
+    "breadth": 52,
+    "credit": 57,
+    "safety": 15,
+    "economy": 13
    },
    "facts": {
-    "spy_vs_sma50_pct": -4.6,
-    "spy_vs_sma200_pct": -2.4,
-    "spy_off_high_pct": 8.2,
-    "spy_iv_pct": 16.6,
+    "spy_vs_sma50_pct": -4.0,
+    "spy_vs_sma200_pct": -1.9,
+    "spy_off_high_pct": 7.7,
+    "spy_iv_pct": 17.5,
     "spy_realized_vol_pct": 26.0,
-    "pct_above_50d": 44.9,
-    "breadth_sample": 503,
-    "junk_vs_treasuries_20d_pct": -0.69,
-    "havens_vs_spy_20d_pct": -1.8
+    "pct_above_50d": 44.1,
+    "breadth_sample": 508,
+    "junk_vs_treasuries_20d_pct": -1.3,
+    "havens_vs_spy_20d_pct": 1.2
    },
    "economy": {
     "status": "on",
-    "as_of": "2026-12-09",
-    "yield_curve_10y_2y": 0.18,
-    "jobless_claims_4wk": 194000,
+    "as_of": "2026-12-10",
+    "yield_curve_10y_2y": 0.14,
+    "jobless_claims_4wk": 191750,
     "claims_vs_1yr_low_pct": 0.0,
-    "junk_bond_spread_pct": 3.63,
+    "junk_bond_spread_pct": 3.6,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-09T15:35-05:00"
+   "at": "2026-12-10T09:35-05:00"
   },
   "history": [
    {
@@ -4149,8 +4164,13 @@
    },
    {
     "date": "2026-12-09",
-    "score": 40,
+    "score": 38,
     "tier": "calm"
+   },
+   {
+    "date": "2026-12-10",
+    "score": 43,
+    "tier": "warning"
    }
   ],
   "labels": {
@@ -4164,24 +4184,27 @@
   }
  },
  "compliance_today": {
-  "approved": 7,
+  "approved": 0,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
-   "date": "2026-12-09",
-   "made_at": "2026-12-09T15:35-05:00",
+   "date": "2026-12-10",
+   "made_at": "2026-12-10T09:35-05:00",
    "watch": [
+    "SPCX",
+    "ANT",
     "XLF",
+    "XLP",
     "SPY"
    ],
    "aggression": "stand_down",
-   "why": "SPY is still below its VWAP and trending down, 2.4% under its 200-day with a -3.7% 20-day ROC, so the market filter fails. With only about 15 minutes before the 3:50 flat, a new entry can't play out, so I'm standing down and carrying PG and XLF into tomorrow's plan.",
-   "slices": 4,
+   "why": "Regime is bearish (SPY 1.9% below its 200-day, 20-day ROC -3.4%, crash radar in warning), and no candidate has a live setup yet. SPCX and ANT are the only clean uptrends above their opening range, and XLF and XLP are the lean-in sectors from the overnight plan, so I'm watching them and will revisit ",
+   "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,
-   "max_hold_min": 45
+   "max_hold_min": 30
   },
   "hyper": {
    "date": "2026-10-29",
@@ -4597,7 +4620,5 @@
   "built": "2026-12-08T07:40-05:00",
   "pool_size": 7426,
   "core_size": 500
- },
- "recap_updated": "2026-12-09T16:40-05:00",
- "plans_updated": "2026-12-10T07:40-05:00"
+ }
 }

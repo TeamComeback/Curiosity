@@ -1,46 +1,5 @@
 [
  {
-  "time": "2026-11-19T11:37:56-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-75%) (tried 0.98, 0.65, 0.33, 0.01; mark 1.03, natural -1.63)"
- },
- {
-  "time": "2026-11-19T11:38:13-05:00",
-  "type": "open",
-  "agent": "volsell",
-  "symbol": "TLT",
-  "instrument": "spread",
-  "qty": 1,
-  "price": 0.18,
-  "cost": -13.5,
-  "stop": 0,
-  "thesis": "TLT 78/77 bull put at 0.18 credit with IV/RV 1.23 and crash radar calm at 40; one contract risks $82 max loss, and I'm overriding my self-imposed Real Estate avoid list for a small test because passing on sector labels has left the firm with zero trades.",
-  "confidence": 2
- },
- {
-  "time": "2026-11-19T11:38:17-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "IWM, QQQ, XLP, AAPL, AMZN",
-  "note": "defensive: SPY is still down about 1% on the day and below its 200-day average with a weak 20-day trend, so I'm keeping half-size VWAP bounces only. IWM, QQQ, XLP, AAPL, AMZN and XLE are sitting right at VWAP on uptrending 1-minute bars with tight ranges, which gives clean bounce entries with small targets and"
- },
- {
-  "time": "2026-11-19T11:40:20-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "XLP",
-  "note": "VWAP pullback bounce skipped: 1.33x volume < 1.5x"
- },
- {
-  "time": "2026-11-19T11:40:20-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "XLE",
-  "note": "VWAP pullback bounce skipped: 1.47x volume < 1.5x"
- },
- {
   "time": "2026-11-19T12:05:05-05:00",
   "type": "radar",
   "agent": "blackswan",
@@ -5980,5 +5939,39 @@
   "agent": "scalper",
   "note": "Pre-market call: revise. The XLF trigger required it to appear in the live scan with adequate dollar volume, and it is not in today's fresh scan, so the conditional setup can't be confirmed. The fresh scan also has no Industrials, Staples, or Financials names with usable liquidity, so there is nothing to act on in my lean-in sectors.",
   "symbol": ""
+ },
+ {
+  "time": "2026-12-10T09:35:07-05:00",
+  "type": "radar",
+  "agent": "blackswan",
+  "note": "Crash Radar moved from calm to WARNING (43/100). Biggest signals: SPY trend 75, Volatility 61"
+ },
+ {
+  "time": "2026-12-10T09:35:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.55)"
+ },
+ {
+  "time": "2026-12-10T09:35:35-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "ADBE",
+  "note": "$300.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
+ },
+ {
+  "time": "2026-12-10T09:35:35-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "ADBE",
+  "note": "no put affordable within $56.90"
+ },
+ {
+  "time": "2026-12-10T09:35:50-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "SPCX, ANT, XLF, XLP, SPY",
+  "note": "stand_down: Regime is bearish (SPY 1.9% below its 200-day, 20-day ROC -3.4%, crash radar in warning), and no candidate has a live setup yet. SPCX and ANT are the only clean uptrends above their opening range, and XLF and XLP are the lean-in sectors from the overnight plan, so I'm watching them and will revisit "
  }
 ]

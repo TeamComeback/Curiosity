@@ -9,11 +9,8 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-09",
-  "counts": {
-   "scalper": 3,
-   "meanrev": 1
-  }
+  "date": "2026-12-10",
+  "counts": {}
  },
  "agents": {
   "trend": {
@@ -39,7 +36,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1192.095,
+     "last": 1184.29,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +58,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.18,
+     "last": 34.87,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -83,7 +80,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 108.2,
+     "last": 108.97,
      "high_water": 111.41
     }
    },
@@ -95,10 +92,6 @@
    "peak": 1340.54,
    "max_dd": 0.5779,
    "notes": [
-    {
-     "date": "2026-12-07",
-     "note": "Passed on BFLR: sub-penny broad-market name on the avoid list, with a stop about 190% above price and no realistic 30-60 DTE put. Holding ARGX (record stop 1126.65) and NTSK (stop 32.74) with settled cash for a Communication Services breakout."
-    },
     {
      "date": "2026-12-07",
      "note": "Passed on BFLR: sub-penny price (0.009) with a 0.03 stop about 190% above price, no realistic 30-60 DTE put, and a broad-market name on the avoid list. Holding ARGX (stop 1126.65) and NTSK (stop 32.74); keeping settled cash for a clean 3x-volume breakout. Communication Services focus expired today."
@@ -254,6 +247,10 @@
     {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Trend-follower only: take breakdown puts when SPY is weak and volume is 3x+, keeping premium budgets sized to what the 30-60 DTE contracts actually cost, and avoid stock longs while SPY is below its 200-day SMA."
     }
    ],
    "last_exits": {
@@ -1298,7 +1295,7 @@
       "pct_vs_sma5": -2.1
      },
      "sector": "Consumer Discretionary",
-     "last": 115.895
+     "last": 115.85
     },
     "pos-4be88c9b42": {
      "kind": "stock",
@@ -1318,7 +1315,7 @@
       "pct_vs_sma5": -1.5
      },
      "sector": "Utilities",
-     "last": 79.035
+     "last": 79.0
     },
     "pos-e7386b089f": {
      "kind": "stock",
@@ -1338,7 +1335,7 @@
       "pct_vs_sma5": -1.5
      },
      "sector": "Financials",
-     "last": 34.89
+     "last": 34.925
     }
    },
    "status": "active",
@@ -2945,7 +2942,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 717.24
+     "last": 721.18
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2961,7 +2958,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 717.24
+     "last": 721.18
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2977,7 +2974,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 717.24
+     "last": 721.18
     }
    },
    "status": "active",
@@ -3048,7 +3045,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.04,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3068,7 +3065,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.48,
+     "exit_half_spread": 2.315,
      "peak_mark": 1.09
     }
    },
@@ -3644,18 +3641,21 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-09",
-    "made_at": "2026-12-09T15:35-05:00",
+    "date": "2026-12-10",
+    "made_at": "2026-12-10T09:35-05:00",
     "watch": [
+     "SPCX",
+     "ANT",
      "XLF",
+     "XLP",
      "SPY"
     ],
     "aggression": "stand_down",
-    "why": "SPY is still below its VWAP and trending down, 2.4% under its 200-day with a -3.7% 20-day ROC, so the market filter fails. With only about 15 minutes before the 3:50 flat, a new entry can't play out, so I'm standing down and carrying PG and XLF into tomorrow's plan.",
-    "slices": 4,
+    "why": "Regime is bearish (SPY 1.9% below its 200-day, 20-day ROC -3.4%, crash radar in warning), and no candidate has a live setup yet. SPCX and ANT are the only clean uptrends above their opening range, and XLF and XLP are the lean-in sectors from the overnight plan, so I'm watching them and will revisit ",
+    "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 30
    },
    "scalp_day": {
     "date": "2026-12-09",
