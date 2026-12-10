@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:35-05:00",
+ "updated": "2026-12-10T10:05-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -1.9,
+  "spy_vs_sma200_pct": -2.3,
   "spy_roc20_pct": -3.4,
-  "crash_radar": 43
+  "crash_radar": 45
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,14 +39,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 566.85,
+   "equity": 566.17,
    "cash": 405.45,
    "available": 405.45,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.57,
-   "progress_pct": 5.67,
+   "progress_pct": 5.66,
    "open": 3,
    "closed": 28,
    "win_rate": 14.3,
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-10",
+     "note": "ADBE put was blocked because a 30-60 DTE near-the-money put on a ~$204 stock likely costs well over $400, and I won't resubmit at a higher budget for a Consumer Staples name where the firm is 0-for-2. Keep ARGX, NTSK, and BAH on their default stops and wait for a 3x-volume breakdown or breakout whos"
+    },
+    {
+     "date": "2026-12-10",
      "note": "Trend-follower only: take breakdown puts when SPY is weak and volume is 3x+, keeping premium budgets sized to what the 30-60 DTE contracts actually cost, and avoid stock longs while SPY is below its 200-day SMA."
     },
     {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
-    },
-    {
-     "date": "2026-12-09",
-     "note": "No candidates and SPY is below its 200-day SMA. Holding ARGX, NTSK, and BAH on their default stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
     }
    ],
    "thesis_review": null
@@ -88,17 +88,17 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 990.05,
-   "cash": 673.1,
+   "equity": 988.31,
+   "cash": 770.82,
    "available": 673.1,
-   "settling": 0,
+   "settling": 97.72,
    "status": "active",
    "status_reason": "",
    "multiple": 0.99,
-   "progress_pct": 9.9,
-   "open": 3,
-   "closed": 37,
-   "win_rate": 62.2,
+   "progress_pct": 9.88,
+   "open": 2,
+   "closed": 38,
+   "win_rate": 60.5,
    "max_dd_pct": 6.3,
    "win_loss": {
     "win": {
@@ -107,14 +107,18 @@
      "pct": 2.4
     },
     "loss": {
-     "n": 14,
-     "usd": -5.69,
-     "pct": -4.5
+     "n": 15,
+     "usd": -5.46,
+     "pct": -4.3
     },
-    "ratio": 0.56
+    "ratio": 0.58
    },
-   "risk_adj": -0.16,
+   "risk_adj": -0.18,
    "notes": [
+    {
+     "date": "2026-12-10",
+     "note": "SPY is below its 200-day (-2.3%) with crash radar at 45, so no new entries. XLF fails the 0.8:1 floor (about 0.46:1). SBUX is outside the lean-in sector and the game plan flags it. Hold XLY and SCHD to their stops and targets; JHX stays on watch and needs SPY above its 200-day."
+    },
     {
      "date": "2026-12-09",
      "note": "Financials has carried the book, so a 0.9:1 washout there is a valid starter even with SPY below its 200-day; keep sizes small in the down tape and keep the stop as the hard exit."
@@ -122,10 +126,6 @@
     {
      "date": "2026-12-09",
      "note": "SPY is below its 200-day and no candidate clears the 0.8:1 floor (SO ~0.70, NSC ~0.75, RSP ~0.34, SBUX ~0.52), so stay flat on new risk. Hold XLY and XEL to their stops and targets; JHX isn't in today's candidates."
-    },
-    {
-     "date": "2026-12-09",
-     "note": "SPY is below its 200-day, so I'm staying flat on new risk. SCHD (RSI(2) 9.7, about 0.84:1) is the only candidate that clears the floor in a lean-in sector, but the thin ratio in a down tape doesn't justify breaking the no-new-entries rule. Hold XLY and XEL to their stops and targets."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 932.96,
+   "equity": 929.21,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.93,
-   "progress_pct": 9.33,
+   "progress_pct": 9.29,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.62,
+   "risk_adj": -0.65,
    "notes": [],
    "thesis_review": null
   },
@@ -906,10 +906,10 @@
   {
    "date": "2026-12-10",
    "agents": {
-    "trend": 566.85,
-    "meanrev": 990.05,
+    "trend": 566.17,
+    "meanrev": 988.31,
     "volsell": 866.0,
-    "baseline": 932.96,
+    "baseline": 929.21,
     "monkey": 814.04,
     "blackswan": -411.26,
     "scalper": 1000.03,
@@ -928,7 +928,7 @@
    "opt_type": null,
    "qty": 0.0492,
    "entry": 1156.982,
-   "last": 1184.29,
+   "last": 1166.49,
    "mark": null,
    "stop": 1126.65,
    "expiry": null,
@@ -950,7 +950,7 @@
    "opt_type": null,
    "qty": 1.3676,
    "entry": 36.38,
-   "last": 34.87,
+   "last": 35.26,
    "mark": null,
    "stop": 32.74,
    "expiry": null,
@@ -972,7 +972,7 @@
    "opt_type": null,
    "qty": 0.5088,
    "entry": 111.822,
-   "last": 108.97,
+   "last": 108.31,
    "mark": null,
    "stop": 105.58,
    "expiry": null,
@@ -994,7 +994,7 @@
    "opt_type": null,
    "qty": 0.8497,
    "entry": 117.688,
-   "last": 115.85,
+   "last": 115.785,
    "mark": null,
    "stop": 114.51,
    "expiry": null,
@@ -1002,28 +1002,6 @@
    "thesis": "XLY RSI(2) 4.5 washout 1.9% above its 200-day; at the live 117.675 price, the 114.51 stop to the 120.22 target is about 0.80:1 (2.545 reward vs 3.165 risk), just clearing my 0.8:1 floor, so I'm taking a small starter in Consumer Discretionary, where I have a clean record.",
    "confidence": 2,
    "cost": 100.0,
-   "realized": null,
-   "play": null,
-   "width": null
-  },
-  {
-   "agent": "meanrev",
-   "position_id": "pos-4be88c9b42",
-   "kind": "stock",
-   "symbol": "XEL",
-   "underlying": null,
-   "structure": null,
-   "opt_type": null,
-   "qty": 1.2455,
-   "entry": 80.24,
-   "last": 79.0,
-   "mark": null,
-   "stop": 78.88,
-   "expiry": null,
-   "opened": "2026-12-08T10:07:27-05:00",
-   "thesis": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37).",
-   "confidence": 2,
-   "cost": 99.94,
    "realized": null,
    "play": null,
    "width": null
@@ -1038,7 +1016,7 @@
    "opt_type": null,
    "qty": 3.4393,
    "entry": 34.92,
-   "last": 34.925,
+   "last": 34.63,
    "mark": null,
    "stop": 34.28,
    "expiry": null,
@@ -1060,7 +1038,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 721.18,
+   "last": 718.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1082,7 +1060,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 721.18,
+   "last": 718.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1104,7 +1082,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 721.18,
+   "last": 718.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1140,6 +1118,34 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-10T10:05:47-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "SPCX, ANT, TSLA",
+   "note": "defensive: SPY is below its 200-day with crash radar in warning, so I'm keeping size at half. SPCX, ANT and TSLA are the only names trading above their opening range in an uptrend with decent dollar volume, so I'll take only VWAP bounces in those. LQD's 0.23% daily range is too small for a 0.5% target."
+  },
+  {
+   "time": "2026-12-10T10:05:33-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.41)"
+  },
+  {
+   "time": "2026-12-10T10:05:11-05:00",
+   "type": "close",
+   "agent": "meanrev",
+   "symbol": "XEL",
+   "qty": 1.2455,
+   "entry": 80.24,
+   "exit": 78.46,
+   "pnl": -2.22,
+   "note": "stop loss (underlying)",
+   "opened": "2026-12-08T10:07:27-05:00",
+   "confidence": 2,
+   "thesis": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37)."
+  },
   {
    "time": "2026-12-10T09:35:50-05:00",
    "type": "playbook",
@@ -1590,25 +1596,6 @@
    "agent": "scalper",
    "note": "After-close review: revise. Technology (-$4.03 over 62 trades) and Consumer Discretionary (-$0.96 over 12) keep losing, and today's only fill was XLF in Financials, which was positive. Stop slippage is worsening (-0.46% to -0.54% against a 0.3% setting), so I'm trimming the watchlist to the sectors with evidence and adding XLF on its VWAP-bounce setup.",
    "symbol": "PG, XLF"
-  },
-  {
-   "time": "2026-12-08T16:40:59-05:00",
-   "type": "focus",
-   "agent": "scalper",
-   "note": "Leaning into Consumer Staples, Industrials, Financials; avoiding Technology, Consumer Discretionary, Communication Services. Staples (+$1.03 over 7 trades) and Industrials (+$1.90 over 10) are positive, and Financials is 2-for-2 (+$1.49), though the samples are small. Technology and Consumer Discretionary are the largest drags, and Communication Services is near breakeven at 42%. Crash radar is calm at 38, but close to th"
-  },
-  {
-   "time": "2026-12-08T16:40:46-05:00",
-   "type": "scorecard",
-   "agent": "scalper",
-   "note": "Plan graded: 1 of 1 picks moved the planned way, avg +0.17%"
-  },
-  {
-   "time": "2026-12-08T16:40:46-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "After-close review: revise. BLK has rallied to 1134.64, so its target is now only about 0.8% away and its stop sits about 5% below, which is poor reward-to-risk; XEL is held but missing from the plan. JHX now trades below the 27.10 trigger on the scan.",
-   "symbol": "JHX"
   }
  ],
  "reviews": [
@@ -3926,26 +3913,26 @@
  ],
  "radar": {
   "now": {
-   "score": 43,
+   "score": 45,
    "tier": "warning",
-   "market_score": 53,
+   "market_score": 55,
    "economy_score": 13,
    "parts": {
     "trend": 75,
-    "drawdown": 52,
+    "drawdown": 54,
     "volatility": 61,
-    "breadth": 52,
+    "breadth": 60,
     "credit": 57,
     "safety": 15,
     "economy": 13
    },
    "facts": {
-    "spy_vs_sma50_pct": -4.0,
-    "spy_vs_sma200_pct": -1.9,
-    "spy_off_high_pct": 7.7,
-    "spy_iv_pct": 17.5,
+    "spy_vs_sma50_pct": -4.4,
+    "spy_vs_sma200_pct": -2.3,
+    "spy_off_high_pct": 8.1,
+    "spy_iv_pct": 16.1,
     "spy_realized_vol_pct": 26.0,
-    "pct_above_50d": 44.1,
+    "pct_above_50d": 40.9,
     "breadth_sample": 508,
     "junk_vs_treasuries_20d_pct": -1.3,
     "havens_vs_spy_20d_pct": 1.2
@@ -3959,7 +3946,7 @@
     "junk_bond_spread_pct": 3.6,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-10T09:35-05:00"
+   "at": "2026-12-10T10:05-05:00"
   },
   "history": [
    {
@@ -4169,7 +4156,7 @@
    },
    {
     "date": "2026-12-10",
-    "score": 43,
+    "score": 45,
     "tier": "warning"
    }
   ],
@@ -4191,16 +4178,14 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-10",
-   "made_at": "2026-12-10T09:35-05:00",
+   "made_at": "2026-12-10T10:05-05:00",
    "watch": [
     "SPCX",
     "ANT",
-    "XLF",
-    "XLP",
-    "SPY"
+    "TSLA"
    ],
-   "aggression": "stand_down",
-   "why": "Regime is bearish (SPY 1.9% below its 200-day, 20-day ROC -3.4%, crash radar in warning), and no candidate has a live setup yet. SPCX and ANT are the only clean uptrends above their opening range, and XLF and XLP are the lean-in sectors from the overnight plan, so I'm watching them and will revisit ",
+   "aggression": "defensive",
+   "why": "SPY is below its 200-day with crash radar in warning, so I'm keeping size at half. SPCX, ANT and TSLA are the only names trading above their opening range in an uptrend with decent dollar volume, so I'll take only VWAP bounces in those. LQD's 0.23% daily range is too small for a 0.5% target.",
    "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,
@@ -4371,6 +4356,13 @@
     "pnl": 0.45,
     "win_rate_pct": 33,
     "avg_pnl": 0.15
+   },
+   "Utilities": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -2.22,
+    "win_rate_pct": 0,
+    "avg_pnl": -2.22
    },
    "Consumer Staples": {
     "trades": 7,
