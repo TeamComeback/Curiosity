@@ -1,32 +1,5 @@
 [
  {
-  "time": "2026-11-19T16:41:05-05:00",
-  "type": "scorecard",
-  "agent": "scalper",
-  "note": "Plan graded: 0 of 1 picks moved the planned way, avg -2.20%"
- },
- {
-  "time": "2026-11-19T16:41:16-05:00",
-  "type": "plan",
-  "agent": "scalper",
-  "note": "After-close review: revise. Today's scan was a broad selloff: 17 of 19 names were down, IWM fell 2.2%, breadth is weak (35.9% of stocks above their 50-day), and crash radar is at 42 (warning). The pre-market trigger requires no broad selloff, so IWM needs a stricter entry filter and lower conviction.",
-  "symbol": "IWM"
- },
- {
-  "time": "2026-11-19T20:10:15-05:00",
-  "type": "plan",
-  "agent": "trend",
-  "note": "Evening check-in: revise. Both closed trades lost (TGT -$1.38 after a failed breakout, CLSX -$164 on an option stop), and the scan's only live setups are in Communication Services, where my record is one small loss. I'm keeping the Communication Services triggers but cutting DIS to $100 because its move was negative on my last scored pick and its conviction is only 2.",
-  "symbol": "IBN, DIS, NFLX, SE"
- },
- {
-  "time": "2026-11-19T20:10:45-05:00",
-  "type": "plan",
-  "agent": "meanrev",
-  "note": "Evening check-in: revise. TRV's forward reward-to-risk from the current 390.78 price is about 0.36:1, not the 0.83 in its thesis, and MRK is now in the scan at 132.74, already under the 134 trigger.",
-  "symbol": "MRK"
- },
- {
   "time": "2026-11-19T20:10:54-05:00",
   "type": "plan",
   "agent": "scalper",
@@ -5997,5 +5970,45 @@
   "agent": "scalper",
   "symbol": "XLP",
   "note": "VWAP pullback bounce skipped: 1.05x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-10T14:28:01-05:00",
+  "type": "open",
+  "agent": "scalper",
+  "symbol": "XLP",
+  "instrument": "stock",
+  "qty": 2.7765,
+  "price": 90.03,
+  "cost": 249.97,
+  "stop": 89.77,
+  "thesis": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-10T14:35:26-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.87)"
+ },
+ {
+  "time": "2026-12-10T14:35:40-05:00",
+  "type": "open",
+  "agent": "meanrev",
+  "symbol": "UPS",
+  "instrument": "stock",
+  "qty": 0.9134,
+  "price": 109.408,
+  "cost": 99.93,
+  "stop": 106.28,
+  "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+  "confidence": 2
+ },
+ {
+  "time": "2026-12-10T14:35:44-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "XLP, XLV, HYG, KRE, XLF",
+  "note": "defensive: SPY is in a downtrend with crash radar at 47 (warning), so I'm keeping size at half and taking only VWAP bounces. XLP is holding at VWAP with an open scalp, and XLV, HYG, KRE and XLF are the names sitting closest to VWAP on an up 1-minute trend; BAC has drifted further below VWAP, so I'm dropping it"
  }
 ]

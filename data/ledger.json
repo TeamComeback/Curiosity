@@ -27775,5 +27775,59 @@
   ],
   "aggression": "defensive",
   "why": "SPY is in a downtrend and the crash radar is at warning, so I'm keeping size small. XLP, XLV, BAC and HYG are the only names trading above or near VWAP on an up 1-minute trend, so VWAP bounces at half size are the only setups worth taking this afternoon."
+ },
+ {
+  "time": "2026-12-10T14:28:01-05:00",
+  "type": "trade_opened",
+  "agent": "scalper",
+  "position_id": "pos-2c2fd0d9f1",
+  "symbol": "XLP",
+  "underlying": "XLP",
+  "sector": "Consumer Staples",
+  "instrument": "stock",
+  "qty": 2.7765,
+  "price": 90.03,
+  "cost": 249.97,
+  "stop": 89.77,
+  "why": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+  "confidence": 3,
+  "signals": {},
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-10T14:35:40-05:00",
+  "type": "trade_opened",
+  "agent": "meanrev",
+  "position_id": "pos-32f424aa10",
+  "symbol": "UPS",
+  "underlying": "UPS",
+  "sector": "Materials",
+  "instrument": "stock",
+  "qty": 0.9134,
+  "price": 109.408,
+  "cost": 99.93,
+  "stop": 106.28,
+  "why": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+  "confidence": 2,
+  "signals": {
+   "rsi2": 1.9,
+   "pct_vs_sma200": 4.7,
+   "pct_vs_sma5": -4.5
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-10T14:35:44-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "XLP",
+   "XLV",
+   "HYG",
+   "KRE",
+   "XLF"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is in a downtrend with crash radar at 47 (warning), so I'm keeping size at half and taking only VWAP bounces. XLP is holding at VWAP with an open scalp, and XLV, HYG, KRE and XLF are the names sitting closest to VWAP on an up 1-minute trend; BAC has drifted further below VWAP, so I'm dropping it"
  }
 ]

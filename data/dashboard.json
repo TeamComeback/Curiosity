@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:05-05:00",
+ "updated": "2026-12-10T14:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -4.0,
+  "spy_vs_sma200_pct": -3.8,
   "spy_roc20_pct": -3.4,
   "crash_radar": 47
  },
@@ -39,7 +39,7 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 565.7,
+   "equity": 565.85,
    "cash": 405.45,
    "available": 405.45,
    "settling": 0,
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-10",
+     "note": "ADBE put is unaffordable: a 30-60 DTE ~0.5-delta put on a ~$199 stock likely costs $800+ per contract, above the $405 settled cash. Hold ARGX, NTSK, and BAH on default stops and only take breakdowns whose premium fits settled cash."
+    },
+    {
+     "date": "2026-12-10",
      "note": "Passed on NVDL and ADBE puts: NVDL's breakdown is marginal (price 9.52 vs 9.55 level, 3.19x volume vs a 3.0x floor) in my weakest bucket, and ADBE's 30-60 DTE put doesn't fit the $405 settled cash. Holding ARGX, NTSK, and BAH on default stops."
     },
     {
      "date": "2026-12-10",
      "note": "Broad market/other is my weakest bucket, so I'm sizing this put to the premium rather than the full stop distance, and I'm passing on ADBE because a ~$200 stock's 30-60 DTE put can't fit the cash."
-    },
-    {
-     "date": "2026-12-10",
-     "note": "Broad market/other has been a costly bucket (2 wins in 11 trades), so keep put budgets small and skip any setup whose premium doesn't fit settled cash."
     }
    ],
    "thesis_review": null
@@ -88,15 +88,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 986.17,
-   "cash": 668.13,
-   "available": 473.17,
+   "equity": 986.85,
+   "cash": 568.2,
+   "available": 373.24,
    "settling": 194.96,
    "status": "active",
    "status_reason": "",
    "multiple": 0.99,
-   "progress_pct": 9.86,
-   "open": 3,
+   "progress_pct": 9.87,
+   "open": 4,
    "closed": 39,
    "win_rate": 59.0,
    "max_dd_pct": 6.3,
@@ -113,8 +113,12 @@
     },
     "ratio": 0.6
    },
-   "risk_adj": -0.22,
+   "risk_adj": -0.21,
    "notes": [
+    {
+     "date": "2026-12-10",
+     "note": "Stayed out of ECL and the Financials names I already hold. Took UPS only because the live ratio is strong and the extension is modest; keep the Materials exposure small while SPY is below its 200-day."
+    },
     {
      "date": "2026-12-10",
      "note": "SPY is still below its 200-day with crash radar at 47, and the only lean-in candidates (XLF, SCHD) are already held. The non-Financials setups (UPS, SBUX, ECL) clear the 0.8:1 floor on paper, but they're outside the sector edge in a down tape, so stay flat on new risk and hold SCHD, XLF and IWD to t"
@@ -122,10 +126,6 @@
     {
      "date": "2026-12-10",
      "note": "SPY is still below its 200-day with crash radar at 47. The only Financials candidate, XLF, is already held, and adding would stack correlated risk. Other candidates are outside the lean-in sector or too extended. Stay flat on new risk and hold SCHD, XLF and IWD to their stops and targets."
-    },
-    {
-     "date": "2026-12-10",
-     "note": "Skipped XLF (candidate 0) because the position is already held and a third Financials add would stack correlated risk. Keep total Financials exposure small while SPY is below its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 912.98,
+   "equity": 915.3,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.91,
-   "progress_pct": 9.13,
+   "multiple": 0.92,
+   "progress_pct": 9.15,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.8,
+   "risk_adj": -0.78,
    "notes": [],
    "thesis_review": null
   },
@@ -295,15 +295,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 1000.03,
-   "cash": 1000.03,
-   "available": 1000.03,
+   "equity": 1000.0,
+   "cash": 750.06,
+   "available": 750.06,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
    "progress_pct": 10.0,
-   "open": 0,
+   "open": 1,
    "closed": 112,
    "win_rate": 45.5,
    "max_dd_pct": 1.0,
@@ -906,13 +906,13 @@
   {
    "date": "2026-12-10",
    "agents": {
-    "trend": 565.7,
-    "meanrev": 986.17,
+    "trend": 565.85,
+    "meanrev": 986.85,
     "volsell": 866.0,
-    "baseline": 912.98,
+    "baseline": 915.3,
     "monkey": 814.04,
     "blackswan": -411.26,
-    "scalper": 1000.03,
+    "scalper": 1000.0,
     "hyper": 999.71
    }
   }
@@ -928,7 +928,7 @@
    "opt_type": null,
    "qty": 0.0492,
    "entry": 1156.982,
-   "last": 1157.81,
+   "last": 1155.16,
    "mark": null,
    "stop": 1126.65,
    "expiry": null,
@@ -950,7 +950,7 @@
    "opt_type": null,
    "qty": 1.3676,
    "entry": 36.38,
-   "last": 34.745,
+   "last": 34.82,
    "mark": null,
    "stop": 32.74,
    "expiry": null,
@@ -972,7 +972,7 @@
    "opt_type": null,
    "qty": 0.5088,
    "entry": 111.822,
-   "last": 109.615,
+   "last": 109.96,
    "mark": null,
    "stop": 105.58,
    "expiry": null,
@@ -994,7 +994,7 @@
    "opt_type": null,
    "qty": 3.4393,
    "entry": 34.92,
-   "last": 34.42,
+   "last": 34.46,
    "mark": null,
    "stop": 34.28,
    "expiry": null,
@@ -1016,7 +1016,7 @@
    "opt_type": null,
    "qty": 1.817,
    "entry": 55.03,
-   "last": 54.885,
+   "last": 55.035,
    "mark": null,
    "stop": 53.89,
    "expiry": null,
@@ -1038,7 +1038,7 @@
    "opt_type": null,
    "qty": 0.3988,
    "entry": 250.598,
-   "last": 250.59,
+   "last": 251.12,
    "mark": null,
    "stop": 246.61,
    "expiry": null,
@@ -1046,6 +1046,28 @@
    "thesis": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF.",
    "confidence": 2,
    "cost": 99.94,
+   "realized": null,
+   "play": null,
+   "width": null
+  },
+  {
+   "agent": "meanrev",
+   "position_id": "pos-32f424aa10",
+   "kind": "stock",
+   "symbol": "UPS",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 0.9134,
+   "entry": 109.408,
+   "last": 109.47,
+   "mark": null,
+   "stop": 106.28,
+   "expiry": null,
+   "opened": "2026-12-10T14:35:40-05:00",
+   "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+   "confidence": 2,
+   "cost": 99.93,
    "realized": null,
    "play": null,
    "width": null
@@ -1060,7 +1082,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 705.65,
+   "last": 707.455,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1082,7 +1104,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 705.65,
+   "last": 707.455,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1104,7 +1126,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 705.65,
+   "last": 707.455,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1137,9 +1159,78 @@
    "realized": null,
    "play": "weak_stock",
    "width": 5.0
+  },
+  {
+   "agent": "scalper",
+   "position_id": "pos-2c2fd0d9f1",
+   "kind": "stock",
+   "symbol": "XLP",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 2.7765,
+   "entry": 90.03,
+   "last": 90.02,
+   "mark": null,
+   "stop": 89.77,
+   "expiry": null,
+   "opened": "2026-12-10T14:28:01-05:00",
+   "thesis": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+   "confidence": 3,
+   "cost": 249.97,
+   "realized": null,
+   "play": "scalp",
+   "width": null
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-10T14:35:44-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "XLP, XLV, HYG, KRE, XLF",
+   "note": "defensive: SPY is in a downtrend with crash radar at 47 (warning), so I'm keeping size at half and taking only VWAP bounces. XLP is holding at VWAP with an open scalp, and XLV, HYG, KRE and XLF are the names sitting closest to VWAP on an up 1-minute trend; BAC has drifted further below VWAP, so I'm dropping it"
+  },
+  {
+   "time": "2026-12-10T14:35:40-05:00",
+   "type": "open",
+   "agent": "meanrev",
+   "symbol": "UPS",
+   "instrument": "stock",
+   "qty": 0.9134,
+   "price": 109.408,
+   "cost": 99.93,
+   "stop": 106.28,
+   "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+   "confidence": 2
+  },
+  {
+   "time": "2026-12-10T14:35:26-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.87)"
+  },
+  {
+   "time": "2026-12-10T14:28:01-05:00",
+   "type": "open",
+   "agent": "scalper",
+   "symbol": "XLP",
+   "instrument": "stock",
+   "qty": 2.7765,
+   "price": 90.03,
+   "cost": 249.97,
+   "stop": 89.77,
+   "thesis": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+   "confidence": 3
+  },
+  {
+   "time": "2026-12-10T14:25:57-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "XLP",
+   "note": "VWAP pullback bounce skipped: 1.05x volume < 1.5x"
+  },
   {
    "time": "2026-12-10T14:05:47-05:00",
    "type": "playbook",
@@ -1548,41 +1639,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.56)"
-  },
-  {
-   "time": "2026-12-09T12:05:40-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "MU, AMD, NVDA, SMH, SPCX",
-   "note": "stand_down: SPY is below its VWAP (-0.31%), in a 1-minute downtrend, and 1.6% under its 200-day, which trips the overnight plan's stand-down rule. Most candidates are also trending down, so VWAP bounces are unlikely to hold; I'm keeping the one remaining slice for a clean setup if SPY reclaims VWAP."
-  },
-  {
-   "time": "2026-12-09T12:05:25-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.48)"
-  },
-  {
-   "time": "2026-12-09T11:37:27-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "MU, AMD, NVDA, SPCX, SMH",
-   "note": "defensive: SPY is still in a 1-minute downtrend and 1.4% below its 200-day, so I'm keeping half size and taking only VWAP bounces. I'm dropping ANT because its 1-minute trend is down, and keeping the liquid uptrending leaders MU, AMD, NVDA, SPCX and SMH. With 3 of 4 slices used, only one round trip is left tod"
-  },
-  {
-   "time": "2026-12-09T11:37:15-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-99%) (tried 0.01; mark 0.03, natural -3.47)"
-  },
-  {
-   "time": "2026-12-09T11:36:09-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-98%) (tried 0.03, 0.02, 0.01; mark 0.08, natural -3.47)"
   }
  ],
  "reviews": [
@@ -3906,20 +3962,20 @@
    "economy_score": 13,
    "parts": {
     "trend": 75,
-    "drawdown": 65,
+    "drawdown": 63,
     "volatility": 61,
-    "breadth": 67,
+    "breadth": 66,
     "credit": 57,
     "safety": 15,
     "economy": 13
    },
    "facts": {
-    "spy_vs_sma50_pct": -6.1,
-    "spy_vs_sma200_pct": -4.0,
-    "spy_off_high_pct": 9.7,
-    "spy_iv_pct": 20.4,
+    "spy_vs_sma50_pct": -5.8,
+    "spy_vs_sma200_pct": -3.8,
+    "spy_off_high_pct": 9.5,
+    "spy_iv_pct": 20.3,
     "spy_realized_vol_pct": 26.0,
-    "pct_above_50d": 38.2,
+    "pct_above_50d": 38.6,
     "breadth_sample": 508,
     "junk_vs_treasuries_20d_pct": -1.3,
     "havens_vs_spy_20d_pct": 1.2
@@ -3933,7 +3989,7 @@
     "junk_bond_spread_pct": 3.6,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-10T14:05-05:00"
+   "at": "2026-12-10T14:35-05:00"
   },
   "history": [
    {
@@ -4158,22 +4214,23 @@
   }
  },
  "compliance_today": {
-  "approved": 3,
+  "approved": 5,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
    "date": "2026-12-10",
-   "made_at": "2026-12-10T14:05-05:00",
+   "made_at": "2026-12-10T14:35-05:00",
    "watch": [
     "XLP",
     "XLV",
-    "BAC",
-    "HYG"
+    "HYG",
+    "KRE",
+    "XLF"
    ],
    "aggression": "defensive",
-   "why": "SPY is in a downtrend and the crash radar is at warning, so I'm keeping size small. XLP, XLV, BAC and HYG are the only names trading above or near VWAP on an up 1-minute trend, so VWAP bounces at half size are the only setups worth taking this afternoon.",
+   "why": "SPY is in a downtrend with crash radar at 47 (warning), so I'm keeping size at half and taking only VWAP bounces. XLP is holding at VWAP with an open scalp, and XLV, HYG, KRE and XLF are the names sitting closest to VWAP on an up 1-minute trend; BAC has drifted further below VWAP, so I'm dropping it",
    "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,

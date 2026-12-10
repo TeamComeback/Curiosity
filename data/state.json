@@ -11,7 +11,8 @@
  "entries": {
   "date": "2026-12-10",
   "counts": {
-   "meanrev": 2
+   "meanrev": 3,
+   "scalper": 1
   }
  },
  "agents": {
@@ -38,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1157.81,
+     "last": 1155.16,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -60,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.745,
+     "last": 34.82,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -82,7 +83,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 109.615,
+     "last": 109.96,
      "high_water": 111.56
     }
    },
@@ -94,10 +95,6 @@
    "peak": 1340.54,
    "max_dd": 0.578,
    "notes": [
-    {
-     "date": "2026-12-07",
-     "note": "Pass sub-penny BFLR shorts (stop far above price, no workable 30-60 DTE put, Broad market on avoid list). Hold ARGX and NTSK on existing stops and wait for a clean 3x-volume breakout in Communication Services."
-    },
     {
      "date": "2026-12-08",
      "note": "No candidates today and SPY is below its 200-day SMA, so I'm holding ARGX and NTSK on their existing stops and keeping settled cash for a clean 3x-volume breakout."
@@ -253,6 +250,10 @@
     {
      "date": "2026-12-10",
      "note": "Passed on NVDL and ADBE puts: NVDL's breakdown is marginal (price 9.52 vs 9.55 level, 3.19x volume vs a 3.0x floor) in my weakest bucket, and ADBE's 30-60 DTE put doesn't fit the $405 settled cash. Holding ARGX, NTSK, and BAH on default stops."
+    },
+    {
+     "date": "2026-12-10",
+     "note": "ADBE put is unaffordable: a 30-60 DTE ~0.5-delta put on a ~$199 stock likely costs $800+ per contract, above the $405 settled cash. Hold ARGX, NTSK, and BAH on default stops and only take breakdowns whose premium fits settled cash."
     }
    ],
    "last_exits": {
@@ -1276,7 +1277,7 @@
    ]
   },
   "meanrev": {
-   "cash": 668.13,
+   "cash": 568.2,
    "reserved": 0.0,
    "positions": {
     "pos-e7386b089f": {
@@ -1297,7 +1298,7 @@
       "pct_vs_sma5": -1.5
      },
      "sector": "Financials",
-     "last": 34.42
+     "last": 34.46
     },
     "pos-ee52793fd3": {
      "kind": "stock",
@@ -1317,7 +1318,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.885
+     "last": 55.035
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1337,7 +1338,27 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 250.59
+     "last": 251.12
+    },
+    "pos-32f424aa10": {
+     "kind": "stock",
+     "symbol": "UPS",
+     "qty": 0.9134,
+     "entry": 109.408,
+     "cost": 99.93,
+     "direction": "long",
+     "stop": 106.28,
+     "atr": 2.554,
+     "opened": "2026-12-10T14:35:40-05:00",
+     "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+     "confidence": 2,
+     "signals": {
+      "rsi2": 1.9,
+      "pct_vs_sma200": 4.7,
+      "pct_vs_sma5": -4.5
+     },
+     "sector": "Materials",
+     "last": 109.47
     }
    },
    "status": "active",
@@ -1348,10 +1369,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-07",
-     "note": "14:36: No entries. BLK (about 0.66:1 at 1128.79, stop 1091.92, target 1153.19) and QUAL (about 0.68:1 at 53.70) fail the 0.8:1 floor. Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22) to their exits, with no adds while SPY is below its 200-day."
-    },
     {
      "date": "2026-12-07",
      "note": "15:06: No entries. BLK (about 0.62:1 at 1130.80, stop 1093.93, target 1153.59) and QUAL (about 0.68:1 at 53.70) fail the 0.8:1 floor. Hold BNY (stop 140.41, target 148.01) and XLY (stop 114.51, target 120.22). MSFT is not a live candidate, and its plan only applies at the open if it trades at or bel"
@@ -1507,6 +1524,10 @@
     {
      "date": "2026-12-10",
      "note": "SPY is still below its 200-day with crash radar at 47, and the only lean-in candidates (XLF, SCHD) are already held. The non-Financials setups (UPS, SBUX, ECL) clear the 0.8:1 floor on paper, but they're outside the sector edge in a down tape, so stay flat on new risk and hold SCHD, XLF and IWD to t"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "Stayed out of ECL and the Financials names I already hold. Took UPS only because the live ratio is strong and the extension is modest; keep the Materials exposure small while SPY is below its 200-day."
     }
    ],
    "last_exits": {
@@ -2957,7 +2978,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 705.65
+     "last": 707.455
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2973,7 +2994,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 705.65
+     "last": 707.455
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2989,7 +3010,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 705.65
+     "last": 707.455
     }
    },
    "status": "active",
@@ -3080,7 +3101,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.855,
+     "exit_half_spread": 1.845,
      "peak_mark": 1.09
     }
    },
@@ -3591,9 +3612,32 @@
    ]
   },
   "scalper": {
-   "cash": 1000.03,
+   "cash": 750.06,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-2c2fd0d9f1": {
+     "kind": "stock",
+     "symbol": "XLP",
+     "qty": 2.7765,
+     "entry": 90.03,
+     "cost": 249.97,
+     "play": "scalp",
+     "direction": "long",
+     "stop": 89.77,
+     "atr": 0,
+     "opened": "2026-12-10T14:28:01-05:00",
+     "thesis": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+     "confidence": 3,
+     "signals": {},
+     "sector": "Consumer Staples",
+     "setup": "VWAP pullback bounce",
+     "target_pct": 0.5,
+     "stop_pct": 0.3,
+     "max_hold_min": 30,
+     "last": 90.02,
+     "peak_gain": 0.0
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3657,15 +3701,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-10",
-    "made_at": "2026-12-10T14:05-05:00",
+    "made_at": "2026-12-10T14:35-05:00",
     "watch": [
      "XLP",
      "XLV",
-     "BAC",
-     "HYG"
+     "HYG",
+     "KRE",
+     "XLF"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a downtrend and the crash radar is at warning, so I'm keeping size small. XLP, XLV, BAC and HYG are the only names trading above or near VWAP on an up 1-minute trend, so VWAP bounces at half size are the only setups worth taking this afternoon.",
+    "why": "SPY is in a downtrend with crash radar at 47 (warning), so I'm keeping size at half and taking only VWAP bounces. XLP is holding at VWAP with an open scalp, and XLV, HYG, KRE and XLF are the names sitting closest to VWAP on an up 1-minute trend; BAC has drifted further below VWAP, so I'm dropping it",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
