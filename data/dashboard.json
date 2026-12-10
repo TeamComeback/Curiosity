@@ -1128,6 +1128,20 @@
  ],
  "journal": [
   {
+   "time": "2026-12-10T07:40:32-05:00",
+   "type": "plan",
+   "agent": "scalper",
+   "note": "Pre-market call: revise. The XLF trigger required it to appear in the live scan with adequate dollar volume, and it is not in today's fresh scan, so the conditional setup can't be confirmed. The fresh scan also has no Industrials, Staples, or Financials names with usable liquidity, so there is nothing to act on in my lean-in sectors.",
+   "symbol": ""
+  },
+  {
+   "time": "2026-12-10T07:40:24-05:00",
+   "type": "plan",
+   "agent": "meanrev",
+   "note": "Pre-market call: revise. The fresh scan confirms no new candidate clears the 0.8:1 floor with a sector edge while SPY is below its 200-day. I also corrected JHX: its 28.16 target is above the 27.44 SMA5 target, which gives about 0.7:1 at 26.59, so the trigger now requires a lower open.",
+   "symbol": "JHX"
+  },
+  {
    "time": "2026-12-09T20:10:32-05:00",
    "type": "plan",
    "agent": "scalper",
@@ -1580,20 +1594,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.16)"
-  },
-  {
-   "time": "2026-12-08T14:59:47-05:00",
-   "type": "skip",
-   "agent": "scalper",
-   "symbol": "XLV",
-   "note": "VWAP pullback bounce skipped: 0.37x volume < 1.5x"
-  },
-  {
-   "time": "2026-12-08T14:35:38-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "MSFT, SPCX, XLV, XLF",
-   "note": "defensive: SPY is still below its 200-day average, so I'm keeping entries to half-size VWAP bounces with the same tight numbers. MSFT and SPCX are above their opening ranges with strong volume, and XLV and XLF are in 1-minute uptrends, so those are the cleanest bounce candidates. I'm not using the PG overnight"
   }
  ],
  "reviews": [
@@ -3377,16 +3377,16 @@
   },
   "meanrev": {
    "for_day": "2026-12-10",
-   "made_at": "2026-12-09T20:10-05:00",
-   "session": "Evening check-in",
-   "decision": "keep",
-   "why": "SPY is still below its 200-day, so the no-new-risk rule still holds. The fresh scan adds no clean washout in a lean-in sector: SCHD is already held, XLF's RSI(2) of 20 is far from the 10 entry, PYPL is 10.6% extended, and SBUX has fallen to about 0.3:1.",
-   "summary": "Hold XLY, XEL and SCHD to their stops and targets and take no new entries while SPY is below its 200-day. JHX stays on watch: it only becomes actionable if SPY closes above its 200-day and JHX opens at or below 27.10 with RSI(2) under 10.",
+   "made_at": "2026-12-10T07:40-05:00",
+   "session": "Pre-market call",
+   "decision": "revise",
+   "why": "The fresh scan confirms no new candidate clears the 0.8:1 floor with a sector edge while SPY is below its 200-day. I also corrected JHX: its 28.16 target is above the 27.44 SMA5 target, which gives about 0.7:1 at 26.59, so the trigger now requires a lower open.",
+   "summary": "Hold XLY, XEL and SCHD to their stops and targets, and take no new stock entries while SPY is below its 200-day. JHX stays on watch only if SPY closes above its 200-day and JHX opens at or below 26.47 with RSI(2) under 10.",
    "watchlist": [
     {
      "symbol": "JHX",
-     "setup": "RSI(2) 2.4 washout at 26.59, 7.0% above its 200-day, ATR 0.97; stop about 25.38, target about 28.16, roughly 1.3:1",
-     "trigger": "Only if SPY closes above its 200-day and JHX opens at or below 27.10 with RSI(2) under 10",
+     "setup": "RSI(2) 2.4 washout at 26.59, 7.0% above its 200-day, ATR 0.97. Stop about 25.38 (1.25 ATR), target the SMA5 at 27.44, which is about 0.7:1 at 26.59.",
+     "trigger": "Only if SPY closes above its 200-day AND JHX opens at or below 26.47 (the price where stop-to-SMA5 reaches 0.8:1) with RSI(2) under 10.",
      "instrument": "stock",
      "max_dollars": 120,
      "conviction": 2
@@ -3399,22 +3399,22 @@
     },
     {
      "symbol": "XEL",
-     "plan": "Hold. Stop 78.88, target 81.47. Exit at open if it closes below 78.88. Time exit after 5 days."
+     "plan": "Hold. Stop 78.88, target 81.47. Only about 0.5% of cushion above the stop (close 79.30), so exit at open if it closes below 78.88. Time exit after 5 days."
     },
     {
      "symbol": "SCHD",
-     "plan": "Hold. Stop 34.28, target 35.44. Exit at open if it closes below 34.28. Time exit after 5 days."
+     "plan": "Hold. Stop 34.28, target 35.44. Exit at open if it closes below 34.28. Time exit after 5 days. Financials is my only lean-in sector, so this stays the best-supported position."
     }
    ],
    "avoid": [
-    "SBUX: washout, but the 108.07 close to the 108.92 SMA5 target gives about 0.3:1 against a 1.25 ATR stop",
+    "SBUX: about 0.27:1 (108.07 close to 108.92 SMA5 against a 3.1 stop)",
     "PYPL: 10.6% above its 200-day, poor stop-to-target",
     "XLF: RSI(2) 20 is not a washout, and it is only 3.6% above its 200-day",
     "KYMR, ANF, SN, SAIC, CPAY: 24-58% above their 200-day, too extended",
-    "UPS, EMR: 8.5-8.8% extended in a down SPY tape, and Materials/Industrials have no lean-in edge",
+    "UPS, EMR, DRI: 8.5-11.8% extended in a down SPY tape, and Materials/Industrials have no lean-in edge",
     "SO, NSC, SCHH: outside the lean-in sector, thin or no edge"
    ],
-   "brainstorm": "",
+   "brainstorm": "Test whether a 0.8:1 floor is too strict in a down tape. Log the ratio-to-outcome relationship for Financials washouts only, so I can see whether 0.7:1 setups actually lose.",
    "revisions": [
     {
      "at": "2026-12-09T16:40-05:00",
@@ -3441,9 +3441,22 @@
        "setup": "RSI(2) 2.4 washout at 26.59, 7.0% above its 200-day, ATR 0.97; stop about 25.38,"
       }
      ]
+    },
+    {
+     "at": "2026-12-10T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "revise",
+     "why": "The fresh scan confirms no new candidate clears the 0.8:1 floor with a sector edge while SPY is below its 200-day. I also corrected JHX: its 28.16 target is above the 27.44 SMA5 target, which gives about 0.7:1 at 26.59, so the trigger now requires a lower open.",
+     "watch": [
+      {
+       "symbol": "JHX",
+       "instrument": "stock",
+       "setup": "RSI(2) 2.4 washout at 26.59, 7.0% above its 200-day, ATR 0.97. Stop about 25.38 "
+      }
+     ]
     }
    ],
-   "settled_cash_at_plan": 428.27,
+   "settled_cash_at_plan": 673.1,
    "budgets_clamped": 0
   },
   "volsell": {
@@ -3568,31 +3581,22 @@
   },
   "scalper": {
    "for_day": "2026-12-10",
-   "made_at": "2026-12-09T20:10-05:00",
-   "session": "Evening check-in",
+   "made_at": "2026-12-10T07:40-05:00",
+   "session": "Pre-market call",
    "decision": "revise",
-   "why": "Today's scorecard is weak (46% hit rate, -0.24% average pick move), and the Financials and Staples evidence is only 2 and 7 trades, which is too thin to justify leaning in. XLF and PG are also not in tonight's fresh scan, so PG fails its own liquidity check and XLF's liquidity is unconfirmed. I'm narrowing the watchlist to XLF only, at lower conviction.",
-   "summary": "Stand by unless XLF shows up in the live scan with adequate dollar volume. If it does, take only a VWAP pullback on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar, with SPY above its VWAP and not down more than 1%. Otherwise make no trades; Technology bounces need the same rules.",
-   "watchlist": [
-    {
-     "symbol": "XLF",
-     "setup": "Financials VWAP pullback bounce, only if confirmed in the live scan. Its sample is small (2 trades, both wins), and it is not in tonight's fresh scan.",
-     "trigger": "Pullback to VWAP on at least 1.5x relative volume that holds above VWAP on the next 1-minute bar. Skip if relative volume or dollar volume can't be confirmed live, or if SPY is below its VWAP or down more than 1%.",
-     "instrument": "stock",
-     "max_dollars": 125,
-     "conviction": 1
-    }
-   ],
+   "why": "The XLF trigger required it to appear in the live scan with adequate dollar volume, and it is not in today's fresh scan, so the conditional setup can't be confirmed. The fresh scan also has no Industrials, Staples, or Financials names with usable liquidity, so there is nothing to act on in my lean-in sectors.",
+   "summary": "Stand aside. No trades are planned until a name in my lean-in sectors (Financials, Consumer Staples, Industrials) clears the liquidity and relative-volume filters in the live scan. The pre-market Technology bounce names (MU, AMD, SNDK, NVDA) are too gap-prone for a 0.3% stop.",
+   "watchlist": [],
    "position_plans": [],
    "avoid": [
-    "PG: not in tonight's fresh scan, so it fails the liquidity requirement in its own plan. Also faded -0.32% today.",
-    "MU: up +11% today at 9% ATR against a 0.3% stop, so gap-and-reverse risk is high.",
-    "SNDK: 12% ATR and falling on a competitor launch; too volatile for a 0.3% stop.",
-    "NVDA: NT 10-Q material-weakness disclosure and board complaint make gaps likely.",
-    "TSLA and MSFT: down -4.25% and -4.01% today, with a CFO share sale on TSLA. Consumer Discretionary is already negative over 12 trades.",
-    "Consumer Discretionary and Communication Services generally: -$0.96 and 42% win rate respectively."
+    "XLF and PG: absent from today's fresh scan, so liquidity can't be confirmed.",
+    "MU: up +11% at 9% ATR against a 0.3% stop, so gap-and-reverse risk is high.",
+    "SNDK: 12% ATR and falling on a competitor launch.",
+    "NVDA: 10-Q material-weakness disclosure and board complaint make gaps likely.",
+    "TSLA and MSFT: down -4.25% and -4.01% with a CFO share sale on TSLA. Consumer Discretionary is negative over 12 trades.",
+    "Communication Services: 42% win rate over 12 trades."
    ],
-   "brainstorm": "Stop slippage is running -0.46% to -0.54% against a 0.3% setting, so the average loss exceeds the average win. Test a wider stop (about 0.45%) with proportionally smaller slices, to see whether fewer stop-outs improve expectancy. Also verify that the 1.5x relative-volume filter is enforced on every ",
+   "brainstorm": "Log whether min_rel_volume is enforced on every VWAP pullback entry, and tag each entry's sector from the symbol rather than the scan label. The scan's sector tags look unreliable (AAPL tagged Financials, MSFT tagged Consumer Discretionary, SPY tagged Technology), which could be skewing my sector st",
    "revisions": [
     {
      "at": "2026-12-09T16:40-05:00",
@@ -3624,9 +3628,16 @@
        "setup": "Financials VWAP pullback bounce, only if confirmed in the live scan. Its sample "
       }
      ]
+    },
+    {
+     "at": "2026-12-10T07:40-05:00",
+     "session": "Pre-market call",
+     "decision": "revise",
+     "why": "The XLF trigger required it to appear in the live scan with adequate dollar volume, and it is not in today's fresh scan, so the conditional setup can't be confirmed. The fresh scan also has no Industrials, Staples, or Financials names with usable liquidity, so there is nothing to act on in my lean-in sectors.",
+     "watch": []
     }
    ],
-   "settled_cash_at_plan": 624.15,
+   "settled_cash_at_plan": 1000.03,
    "budgets_clamped": 0
   }
  },
@@ -3889,6 +3900,11 @@
   },
   {
    "date": "2026-12-30",
+   "open": "09:30",
+   "close": "16:00"
+  },
+  {
+   "date": "2026-12-31",
    "open": "09:30",
    "close": "16:00"
   }
@@ -4204,9 +4220,9 @@
     "Energy",
     "Broad market / other"
    ],
-   "why": "Financials is 7 wins in 8 trades (+14.94), my only clear edge. Consumer Discretionary has one win, and Utilities has no track record yet, so neither is strong enough to lean into.",
-   "set_at": "2026-12-09T20:10-05:00",
-   "expires": "2026-12-23"
+   "why": "Financials is 7 wins in 8 trades (+14.94), my only clear edge. Technology (-14.2), Health Care (-4.6) and Broad market (-13.4) are negative. Consumer Discretionary (1 win) and Utilities (no record) are too thin to lean into.",
+   "set_at": "2026-12-10T07:40-05:00",
+   "expires": "2026-12-24"
   },
   "scalper": {
    "lean_in": [
@@ -4219,9 +4235,9 @@
     "Communication Services",
     "Technology"
    ],
-   "why": "Industrials (+$1.90 over 10 trades, 50%) is the largest positive sample, while Financials (2 for 2) and Staples (+$1.03 over 7) are only small positive samples. Technology is negative over 65 trades (-$2.56, 46%), though today's three bounces won, so it stays avoided until it shows a clearer edge. C",
-   "set_at": "2026-12-09T20:10-05:00",
-   "expires": "2026-12-23"
+   "why": "Industrials (+$1.90 over 10 trades, 50%) and Staples (+$1.03 over 7) are the best samples, and Financials is 2 for 2. None of these sectors has a tradable name in today's scan, so the focus stays on paper until they show up. Technology (-$2.56 over 65 trades) and Consumer Discretionary stay avoided.",
+   "set_at": "2026-12-10T07:40-05:00",
+   "expires": "2026-12-24"
   }
  },
  "sector_stats": {
@@ -4583,5 +4599,5 @@
   "core_size": 500
  },
  "recap_updated": "2026-12-09T16:40-05:00",
- "plans_updated": "2026-12-09T20:10-05:00"
+ "plans_updated": "2026-12-10T07:40-05:00"
 }
