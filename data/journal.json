@@ -1,40 +1,5 @@
 [
  {
-  "time": "2026-11-20T10:39:34-05:00",
-  "type": "unfilled",
-  "agent": "volsell",
-  "symbol": "SLV",
-  "note": "credit not filled at 0.19, 0.18, 0.16, 0.15 (mid 0.19, natural 0.15, floor 0.15)"
- },
- {
-  "time": "2026-11-20T10:39:38-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "IWM, LQD",
-  "note": "stand_down: Regime is still bearish (SPY 3.1% below its 200-day SMA, crash radar 41) and most of the scan is red, with SPY and IWM both below VWAP. IWM hasn't pulled back to VWAP and held, so the overnight trigger isn't met; LQD is the only clean uptrend and I'm watching it for a defensive bounce, but I'm not t"
- },
- {
-  "time": "2026-11-20T11:06:30-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-67%) (tried 1.03, 0.68, 0.35, 0.01; mark 1.08, natural -0.66)"
- },
- {
-  "time": "2026-11-20T11:07:53-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-94%) (tried 0.21, 0.14, 0.08, 0.01; mark 0.26, natural -2.45)"
- },
- {
-  "time": "2026-11-20T11:07:59-05:00",
-  "type": "sizing",
-  "agent": "trend",
-  "symbol": "SE",
-  "note": "$150.00 -> $62.65: capped at 20% of the firm; half size while win rate 4/27 is under 30%"
- },
- {
   "time": "2026-11-20T11:08:00-05:00",
   "type": "rule_block",
   "agent": "trend",
@@ -6004,5 +5969,53 @@
   "agent": "scalper",
   "note": "Pre-market call: keep. The scan has no Industrials names and the crash radar is 48 (warning), so the standing rule still says no trades. Broad selling today (SPY -2.9%, QQQ -3.3%) makes the high-ATR names too gappy for a 0.3% stop.",
   "symbol": ""
+ },
+ {
+  "time": "2026-12-11T09:35:27-05:00",
+  "type": "close",
+  "agent": "meanrev",
+  "symbol": "SCHD",
+  "qty": 3.4393,
+  "entry": 34.92,
+  "exit": 34.23,
+  "pnl": -2.37,
+  "note": "stop loss (underlying)",
+  "opened": "2026-12-09T15:35:37-05:00",
+  "confidence": 2,
+  "thesis": "SCHD RSI(2) 9.1 washout 5.7% above its 200-day in Financials, my lean-in sector (7 wins in 8); stop 34.28 to target 35.44 from 34.89 is about 0.90:1, clearing the 0.8:1 floor, taken as a small starter despite the down SPY tape."
+ },
+ {
+  "time": "2026-12-11T09:36:31-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-98%) (tried 0.03, 0.02, 0.01; mark 0.08, natural -1.52)"
+ },
+ {
+  "time": "2026-12-11T09:38:06-05:00",
+  "type": "unfilled",
+  "agent": "volsell",
+  "symbol": "XLE",
+  "note": "credit not filled at 0.27, 0.25, 0.22, 0.20 (mid 0.27, natural 0.20, floor 0.15)"
+ },
+ {
+  "time": "2026-12-11T09:38:07-05:00",
+  "type": "open",
+  "agent": "monkey",
+  "symbol": "QQQ",
+  "instrument": "stock",
+  "qty": 0.7218,
+  "price": 632.02,
+  "cost": 456.19,
+  "stop": 596.54,
+  "thesis": "Dart landed on QQQ",
+  "confidence": 0
+ },
+ {
+  "time": "2026-12-11T09:38:10-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "SPY, QQQ, IWM",
+  "note": "stand_down: Crash radar is 56 (warning), SPY is down and 4.1% below its 200-day SMA, and no Industrials name clears the $200M dollar-volume bar, so the overnight plan's conditions for trading are not met. Standing down; I'll re-check if the radar drops below 40 and a qualifying Industrials name appears."
  }
 ]

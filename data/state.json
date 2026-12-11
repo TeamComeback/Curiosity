@@ -9,10 +9,9 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "counts": {
-   "meanrev": 3,
-   "scalper": 1
+   "monkey": 1
   }
  },
  "agents": {
@@ -39,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1151.595,
+     "last": 1147.7,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +60,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.89,
+     "last": 33.06,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -83,7 +82,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 109.78,
+     "last": 109.105,
      "high_water": 111.56
     }
    },
@@ -93,12 +92,8 @@
    "closed": 28,
    "wins": 4,
    "peak": 1340.54,
-   "max_dd": 0.5782,
+   "max_dd": 0.5803,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "SPY is below its 200-day SMA, so I'm keeping size small on longs; NIO passed because Broad market/other is on my avoid list and it has lost $221 there."
-    },
     {
      "date": "2026-12-08",
      "note": "Financials is a new sector for me, so keep the put premium to about half of equity; with SPY below its 200-day, only take breakdown puts on clean 3x-volume breaks, and don't chase CFG's blocked 50-strike if the premium won't fit."
@@ -254,6 +249,10 @@
     {
      "date": "2026-12-10",
      "note": "Passed on ADBE put again: a 30-60 DTE ~0.5-delta put on a ~$200 stock costs far more than the $405 settled cash, and SPY is in a downtrend with crash radar at 47. Holding ARGX, NTSK, and BAH on default stops; only take breakdowns whose premium fits settled cash."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "No candidates today and SPY is in a downtrend (crash radar 56). Holding ARGX, NTSK, and BAH on their default stops and keeping settled cash for a clean 3x-volume breakout."
     }
    ],
    "last_exits": {
@@ -1277,29 +1276,9 @@
    ]
   },
   "meanrev": {
-   "cash": 568.2,
+   "cash": 685.93,
    "reserved": 0.0,
    "positions": {
-    "pos-e7386b089f": {
-     "kind": "stock",
-     "symbol": "SCHD",
-     "qty": 3.4393,
-     "entry": 34.92,
-     "cost": 120.1,
-     "direction": "long",
-     "stop": 34.28,
-     "atr": 0.485,
-     "opened": "2026-12-09T15:35:37-05:00",
-     "thesis": "SCHD RSI(2) 9.1 washout 5.7% above its 200-day in Financials, my lean-in sector (7 wins in 8); stop 34.28 to target 35.44 from 34.89 is about 0.90:1, clearing the 0.8:1 floor, taken as a small starter despite the down SPY tape.",
-     "confidence": 2,
-     "signals": {
-      "rsi2": 9.1,
-      "pct_vs_sma200": 5.7,
-      "pct_vs_sma5": -1.5
-     },
-     "sector": "Financials",
-     "last": 34.45
-    },
     "pos-ee52793fd3": {
      "kind": "stock",
      "symbol": "XLF",
@@ -1318,7 +1297,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.785
+     "last": 54.63
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1338,7 +1317,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 250.39
+     "last": 249.825
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1358,21 +1337,17 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 109.54
+     "last": 109.53
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 39,
+   "closed": 40,
    "wins": 23,
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "No entries: every live candidate fails the 0.8:1 floor (BLK ~0.51:1, DRI ~0.58:1, SBUX ~0.29:1, GE ~0.53:1, XLY is already held). JHX is not in today's candidate list, so its game-plan trigger can't be executed. Hold BNY and XLY to their exits."
-    },
     {
      "date": "2026-12-08",
      "note": "Recheck the candidate math before accepting notes: GE (0.78:1) and NSC (0.79:1) sit just under the 0.8 floor and stay out; the planning notes' ratios for GE and BLK were too low, so recompute from live stop and target."
@@ -1528,6 +1503,10 @@
     {
      "date": "2026-12-10",
      "note": "SPY is below its 200-day at crash radar 47 with four starter positions already open. The only lean-in Financials setups (XLF, SCHD, IWD) are already held, so I'm staying flat on new risk and letting the open positions run to their stops and targets."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "SPY is 4.1% below its 200-day with crash radar at 56 (warning). The only Financials candidates (XLF, IWD) are already held, and SCHD was just stopped out today, so re-entering it would add a third Financials name and churn the same thesis. NSC and CPAY are outside the lean-in sector or too extended."
     }
    ],
    "last_exits": {
@@ -1567,7 +1546,8 @@
     "BNY": "2026-12-09",
     "BLK": "2026-12-09",
     "XEL": "2026-12-10",
-    "XLY": "2026-12-10"
+    "XLY": "2026-12-10",
+    "SCHD": "2026-12-11"
    },
    "plan": {
     "for_day": "2026-12-11",
@@ -1679,7 +1659,13 @@
     "settled_cash_at_plan": 568.2,
     "budgets_clamped": 0
    },
-   "unsettled": [],
+   "unsettled": [
+    {
+     "amount": 117.73,
+     "settles": "2026-12-14",
+     "note": "sold SCHD"
+    }
+   ],
    "focus": {
     "lean_in": [
      "Financials"
@@ -2346,10 +2332,6 @@
    "notes": [
     {
      "date": "2026-11-25",
-     "note": "Holding the TLT 80/79 bull put under default exits (0.18 mark vs 0.20 entry). The only candidate is a second TLT spread, which is blocked and would double single-name exposure at crash radar 48. Next entry needs a rich-vol setup on a different underlying or crash radar below 40."
-    },
-    {
-     "date": "2026-11-25",
      "note": "Holding the TLT 80/79 bull put under default exits. The only candidate duplicates that underlying, the system blocks a second TLT order, and crash radar is 48 (warning). Next entry needs a rich-vol setup on a different underlying or crash radar below 40."
     },
     {
@@ -2503,6 +2485,10 @@
     {
      "date": "2026-12-09",
      "note": "Edge is marginal at IV/RV 1.16 in a SPY downtrend, and recent XLF fills failed on wide natural prices, so keep to one contract and skip any setup that doesn't clear the 1.15 floor with a calm radar."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Take IV/RV-qualified setups at one contract with the 0.15 credit floor; crash radar in the warning zone calls for small size, not a pass."
     }
    ],
    "last_exits": {
@@ -2538,7 +2524,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 84.0,
+   "min_trade_seen": 123.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -3000,7 +2986,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 705.75
+     "last": 704.94
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -3016,7 +3002,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 705.75
+     "last": 704.94
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3032,7 +3018,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 705.75
+     "last": 704.94
     }
    },
    "status": "active",
@@ -3047,9 +3033,27 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 814.04,
+   "cash": 357.85,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-280352ab44": {
+     "kind": "stock",
+     "symbol": "QQQ",
+     "qty": 0.7218,
+     "entry": 632.02,
+     "cost": 456.19,
+     "hold_days": 1,
+     "direction": "long",
+     "stop": 596.54,
+     "atr": 19.27,
+     "opened": "2026-12-11T09:38:07-05:00",
+     "thesis": "Dart landed on QQQ",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Technology",
+     "last": 635.075
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3103,7 +3107,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0,
+     "mark": 0.08,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3123,7 +3127,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.84,
+     "exit_half_spread": 1.6,
      "peak_mark": 1.09
     }
    },
@@ -3699,18 +3703,19 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-10",
-    "made_at": "2026-12-10T15:35-05:00",
+    "date": "2026-12-11",
+    "made_at": "2026-12-11T09:38-05:00",
     "watch": [
-     "XLP",
-     "XLV"
+     "SPY",
+     "QQQ",
+     "IWM"
     ],
     "aggression": "stand_down",
-    "why": "It's 3:35 PM with only about 15 minutes before the 3:50 flatten, and SPY is down 1.8% and below its 200-day SMA with crash radar at 47, so new long entries have almost no room to work. XLP's time-limit exit lost 0.19%, and most candidates sit below VWAP on 1-minute downtrends, so I'm standing down a",
-    "slices": 2,
-    "target_pct": 0.5,
+    "why": "Crash radar is 56 (warning), SPY is down and 4.1% below its 200-day SMA, and no Industrials name clears the $200M dollar-volume bar, so the overnight plan's conditions for trading are not met. Standing down; I'll re-check if the radar drops below 40 and a qualifying Industrials name appears.",
+    "slices": 1,
+    "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-10",
