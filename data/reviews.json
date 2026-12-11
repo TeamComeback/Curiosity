@@ -2255,5 +2255,156 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "agents": {
+   "meanrev": {
+    "summary": "Review failed (ValueError).",
+    "applied": [],
+    "stats": {
+     "equity_now": 984.6,
+     "equity_week_ago": 987.95,
+     "closed_trades": 17,
+     "closed_this_week": 7,
+     "week_pnl": 1.97,
+     "win_rate": 52.9,
+     "avg_win": 1.69,
+     "avg_loss": -1.62,
+     "max_drawdown_pct": 6.3,
+     "avg_pnl_by_confidence": {
+      "2": 0.09,
+      "3": 0.82
+     },
+     "this_week_trades": [
+      {
+       "symbol": "PGR",
+       "pnl": 3.08,
+       "note": "snap-back (RSI2 72)",
+       "thesis": "PGR RSI(2) 9.4 washout 7.1% above its 200-day in a calm regime (crash radar 35); the 219.27 stop to the 234.37 target is about 0.93:1 at the live 227.08 price, clearing the 0.8:1 floor and meeting the game-plan trigger, sized at the planned $150 cap.",
+       "confidence": 2
+      },
+      {
+       "symbol": "CAH",
+       "pnl": 1.55,
+       "note": "snap-back (RSI2 68)",
+       "thesis": "CAH RSI(2) 5.6 washout 16.9% above its 200-day with a 257.50 stop and 278.66 target at the live 266.65 price, about 1.31:1 reward-to-risk, clearing the 0.8:1 floor; taken as a small starter despite the Consumer Staples avoid tag because the live ratio is clearly sound and the sector record is a small sample.",
+       "confidence": 2
+      },
+      {
+       "symbol": "BNY",
+       "pnl": 1.38,
+       "note": "snap-back (RSI2 51)",
+       "thesis": "BNY RSI(2) 6.6 washout 1.3% above its 200-day, with a 140.41 stop and 148.01 target from 144.57, about 0.83:1 reward-to-risk, clearing the 0.8:1 floor in a calm radar regime (37) and inside the Financials lean-in sector (5 wins in 6); starter size because SPY is below its 200-day.",
+       "confidence": 2
+      },
+      {
+       "symbol": "BLK",
+       "pnl": 3.31,
+       "note": "snap-back (RSI2 72)",
+       "thesis": "BLK RSI(2) 1.5 washout 3.9% above its 200-day; live stop 1078.78 to target 1143.55 from 1114.64 is about 0.81:1 (28.91 reward vs 35.86 risk), just clearing the 0.8:1 floor in a calm radar regime (39) and the Financials lean-in sector (5 wins in 6); starter size because SPY is below its 200-day.",
+       "confidence": 2
+      },
+      {
+       "symbol": "XEL",
+       "pnl": -2.22,
+       "note": "stop loss (underlying)",
+       "thesis": "XEL RSI(2) 9.1 washout 2.0% above its 200-day, stop 78.88 to target 81.47 at the live 80.285 price is about 0.84:1 (1.185 reward vs 1.405 risk), clearing the 0.8:1 floor; a small starter in Utilities, a sector with no track record, in a calm radar regime (37).",
+       "confidence": 2
+      },
+      {
+       "symbol": "XLY",
+       "pnl": -2.76,
+       "note": "stop loss (underlying)",
+       "thesis": "XLY RSI(2) 4.5 washout 1.9% above its 200-day; at the live 117.675 price, the 114.51 stop to the 120.22 target is about 0.80:1 (2.545 reward vs 3.165 risk), just clearing my 0.8:1 floor, so I'm taking a small starter in Consumer Discretionary, where I have a clean record.",
+       "confidence": 2
+      },
+      {
+       "symbol": "SCHD",
+       "pnl": -2.37,
+       "note": "stop loss (underlying)",
+       "thesis": "SCHD RSI(2) 9.1 washout 5.7% above its 200-day in Financials, my lean-in sector (7 wins in 8); stop 34.28 to target 35.44 from 34.89 is about 0.90:1, clearing the 0.8:1 floor, taken as a small starter despite the down SPY tape.",
+       "confidence": 2
+      }
+     ]
+    }
+   },
+   "scalper": {
+    "summary": "Equity was essentially flat this week (+$0.11 over the week by equity, -$0.58 realized across 8 trades), with a 46.7% win rate overall. Average loss (-0.83) is still larger than average win (0.69), and stops keep slipping past the 0.3% setting. With only 15 closed trades, the evidence is too thin to separate an edge problem from noise.",
+    "applied": [],
+    "stats": {
+     "equity_now": 999.5,
+     "equity_week_ago": 999.39,
+     "closed_trades": 15,
+     "closed_this_week": 8,
+     "week_pnl": -0.58,
+     "win_rate": 46.7,
+     "avg_win": 0.69,
+     "avg_loss": -0.83,
+     "max_drawdown_pct": 1.0,
+     "avg_pnl_by_confidence": {
+      "3": -0.12
+     },
+     "this_week_trades": [
+      {
+       "symbol": "MU",
+       "pnl": -0.69,
+       "note": "stop (-0.46%)",
+       "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SPY",
+       "pnl": -0.42,
+       "note": "lost VWAP: setup failed (-0.24%)",
+       "thesis": "VWAP pullback bounce on SPY: 1.59x volume, +0.03% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SMH",
+       "pnl": -0.59,
+       "note": "stop (-0.36%)",
+       "thesis": "VWAP pullback bounce on SMH: 2.49x volume, +0.37% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "XLF",
+       "pnl": 0.18,
+       "note": "time limit, 46 min (+0.06%)",
+       "thesis": "VWAP pullback bounce on XLF: 2.55x volume, +0.25% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "AMD",
+       "pnl": 1.13,
+       "note": "target hit (+0.86%)",
+       "thesis": "VWAP pullback bounce on AMD: 1.95x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "NVDA",
+       "pnl": -0.21,
+       "note": "stop (-0.31%)",
+       "thesis": "VWAP pullback bounce on NVDA: 1.67x volume, +0.28% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SMH",
+       "pnl": 0.55,
+       "note": "target hit (+0.51%)",
+       "thesis": "VWAP pullback bounce on SMH: 1.9x volume, +0.31% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "XLP",
+       "pnl": -0.53,
+       "note": "time limit, 32 min (-0.19%)",
+       "thesis": "VWAP pullback bounce on XLP: 1.84x volume, +0.06% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      }
+     ]
+    }
+   }
+  }
  }
 ]
