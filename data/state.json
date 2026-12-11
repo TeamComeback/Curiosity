@@ -39,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1165.375,
+     "last": 1164.62,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.3,
+     "last": 34.13,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -83,7 +83,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 109.53,
+     "last": 109.09,
      "high_water": 111.56
     },
     "pos-13012b482e": {
@@ -93,7 +93,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.4,
-     "mark": 0.31,
+     "mark": 0.35,
      "expiry": "2027-01-15",
      "strike": 12.0,
      "delta": -0.25,
@@ -111,7 +111,7 @@
       "pct_vs_sma200": -18.8
      },
      "sector": "Financials",
-     "low_water": 13.28,
+     "low_water": 13.14,
      "exit_half_spread": 0.025
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "Financials is a new sector, so I'm sizing the put near half of equity. Only take breakdown puts on clean 3x+ volume breaks while SPY is below its 200-day SMA."
-    },
     {
      "date": "2026-12-08",
      "note": "Passing on CFG: the 3.1x-volume breakdown is clean, but the 30-60 DTE 0.5-delta put likely costs more than half of equity, and Financials is a new sector. BAH is already held, so it's not a new entry. Keeping cash for a cleaner setup."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-11",
      "note": "HBAN put is already open (filled at 11:06), so the candidate is a duplicate. Don't resubmit blocked duplicates. Hold ARGX, NTSK, BAH, and HBAN on default stops and keep settled cash for a clean breakout."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "HBAN put is already filled, so candidate 0 is a duplicate and I'm not resubmitting it. Holding ARGX, NTSK, BAH, and HBAN on default stops with about $361 settled for a clean high-volume breakout while crash radar is at 54."
     }
    ],
    "last_exits": {
@@ -1326,7 +1326,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.875
+     "last": 54.755
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1346,7 +1346,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 251.15
+     "last": 250.88
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1366,7 +1366,7 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 111.45
+     "last": 111.3
     }
    },
    "status": "active",
@@ -1377,10 +1377,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "No entries: every live candidate fails the 0.8:1 floor on live stop-to-target math (BLK ~0.72:1 with stop 1082.61, XLF ~0.50, RSP ~0.46, SBUX ~0.34, GE ~0.63). Hold BNY, XLY, XEL and BLK to their stops and targets; no adds while SPY is below its 200-day."
-    },
     {
      "date": "2026-12-08",
      "note": "No entries: every live candidate fails the 0.8:1 floor (BLK 0.67:1 and already held, XLF 0.45:1, SBUX 0.34:1, LIN 0.67:1, XEL and XLY already held). JHX isn't in today's candidates. Hold BNY, XLY, XEL and BLK to their stops and targets; stay flat on new risk while SPY is below its 200-day."
@@ -1536,6 +1532,10 @@
     {
      "date": "2026-12-11",
      "note": "Stayed flat: SCHD was stopped out this morning and re-entering the same thesis is churn. CPAY's stop-to-target ratio is about 0.74:1 and it is 19.9% extended. SPY is below its 200-day in a warning-tier radar (54), so new risk waits for a reclaim of the 200-day. Holding XLF, IWD and UPS to their stop"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "SPY is 3.5% below its 200-day with crash radar at 54 (warning). SCHD was just stopped out and CPAY is 19.7% extended with a sub-0.8:1 ratio, so no new entries. Hold XLF, IWD and UPS to their stops and targets; new risk waits for SPY to reclaim its 200-day."
     }
    ],
    "last_exits": {
@@ -3015,7 +3015,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 710.89
+     "last": 709.33
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -3031,7 +3031,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 710.89
+     "last": 709.33
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3047,7 +3047,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 710.89
+     "last": 709.33
     }
    },
    "status": "active",
@@ -3080,7 +3080,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 644.51
+     "last": 643.045
     }
    },
    "status": "active",
@@ -3136,7 +3136,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.3,
+     "mark": 0.32,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3156,7 +3156,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.975,
+     "exit_half_spread": 2.0,
      "peak_mark": 1.09
     }
    },
@@ -3733,14 +3733,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-11",
-    "made_at": "2026-12-11T11:36-05:00",
+    "made_at": "2026-12-11T12:06-05:00",
     "watch": [
      "SPY",
      "QQQ",
      "IWM"
     ],
     "aggression": "stand_down",
-    "why": "The crash radar is still at 54, above the 40 re-engage threshold, and SPY is below its 200-day SMA with a -7.4% 20-day rate of change, so the regime doesn't support new scalps. Today's strength in semis and AI names is tempting, but I'm keeping the book flat and watching SPY, QQQ, and IWM for a rada",
+    "why": "The crash radar is still 54, well above the 40 re-engage threshold, and SPY is below its 200-day SMA with a -7.4% 20-day rate of change, so the regime doesn't support new scalps despite strength in semis. Stay flat and keep watching SPY, QQQ, and IWM for the radar to drop below 40.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
