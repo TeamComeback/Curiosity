@@ -17,7 +17,7 @@
  },
  "agents": {
   "trend": {
-   "cash": 360.95,
+   "cash": 443.45,
    "reserved": 0.0,
    "positions": {
     "pos-360ea7ac3b": {
@@ -39,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1149.995,
+     "last": 1142.815,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 33.445,
+     "last": 33.535,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -83,50 +83,18 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 108.47,
+     "last": 107.97,
      "high_water": 111.56
-    },
-    "pos-13012b482e": {
-     "kind": "option",
-     "symbol": "HBAN270115P00012000",
-     "underlying": "HBAN",
-     "opt_type": "put",
-     "qty": 1,
-     "entry": 0.4,
-     "mark": 0.84,
-     "expiry": "2027-01-15",
-     "strike": 12.0,
-     "delta": -0.25,
-     "cost": 44.5,
-     "direction": "short",
-     "stop": 13.93,
-     "atr": 0.386,
-     "opened": "2026-12-11T11:06:39-05:00",
-     "thesis": "HBAN broke below its 40-day level of 13.52 on 5.75x relative volume with ROC20 -14.7% and price 18.8% under its 200-day SMA, so the trend-breakdown rule is met; the 14.01 underlying stop caps the loss at the premium, and I'm keeping about $285 settled for later setups.",
-     "confidence": 3,
-     "signals": {
-      "rel_volume": 5.75,
-      "roc20_pct": -14.7,
-      "pct_vs_sma50": -13.1,
-      "pct_vs_sma200": -18.8
-     },
-     "sector": "Financials",
-     "low_water": 12.77,
-     "exit_half_spread": 0.025
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 28,
-   "wins": 4,
+   "closed": 29,
+   "wins": 5,
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-09",
-     "note": "No affordable setups today: IMUX is a sub-$1 name with a stop 177% away, and ADBE's 0.5-delta put would cost more than my $405 settled cash. Hold ARGX, NTSK, and BAH on their stops and wait for a fresh 3x-volume breakout that fits settled cash."
-    },
     {
      "date": "2026-12-09",
      "note": "No affordable setups: IMUX is a sub-$1 short with a stop about 174% away, and ADBE's 30-60 DTE 0.5-delta put would cost well over the $405 settled cash. Hold ARGX, NTSK, and BAH on their stops and wait for a fresh 3x-volume breakout that fits settled cash."
@@ -282,6 +250,10 @@
     {
      "date": "2026-12-11",
      "note": "Candidate 0 duplicates the HBAN put already open, so no new orders. Hold ARGX, NTSK, BAH, and HBAN on default stops and wait for a fresh 3x+ volume breakout that fits settled cash while SPY is in a downtrend."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "HBAN put hit its +114% target, so candidate 0 is a stale re-entry, not a fresh breakout. Price is already about 6% under the 13.52 breakdown level with 25 minutes left. Wait for a new 3x+ volume breakout that fits settled cash."
     }
    ],
    "last_exits": {
@@ -311,7 +283,8 @@
     "GLD": "2026-11-16",
     "DIS": "2026-11-17",
     "TGT": "2026-11-19",
-    "CLSX": "2026-11-19"
+    "CLSX": "2026-11-19",
+    "HBAN": "2026-12-11"
    },
    "plan": {
     "for_day": "2026-11-24",
@@ -397,7 +370,13 @@
     "settled_cash_at_plan": 626.52,
     "budgets_clamped": 0
    },
-   "unsettled": [],
+   "unsettled": [
+    {
+     "amount": 82.5,
+     "settles": "2026-12-14",
+     "note": "sold HBAN270115P00012000"
+    }
+   ],
    "focus": {
     "lean_in": [
      "Communication Services"
@@ -1326,7 +1305,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.435
+     "last": 54.37
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1346,7 +1325,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 249.33
+     "last": 249.27
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1366,7 +1345,7 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 110.225
+     "last": 110.0
     }
    },
    "status": "active",
@@ -1377,10 +1356,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "No entries: SBUX is about 0.2:1 (108.70 price vs 105.36 stop and 109.35 target), BLK, XLY and XEL are already held, and JHX is not in today's candidates. Hold BNY, XLY, XEL and BLK to their stops and targets while SPY is below its 200-day."
-    },
     {
      "date": "2026-12-09",
      "note": "No new entries: SBUX (~0.22:1), NSC (~0.56:1) and UPS (~0.79:1) fail the 0.8:1 floor, XLY/XEL/BLK are already held, and JHX is not in today's candidates so its 27.10 trigger can't be checked. Stay flat on new risk while SPY is below its 200-day."
@@ -1536,6 +1511,10 @@
     {
      "date": "2026-12-11",
      "note": "SPY is still below its 200-day in a warning-tier radar (55). Hold XLF, IWD and UPS to their stops and targets, and re-enter only on a fresh setup that clears 0.8:1 once SPY reclaims its 200-day."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "SPY is below its 200-day with crash radar at 55 (warning). SBUX (RSI2 0.3, about 1.1:1) is the only new setup that clears the ratio, but it is Consumer Discretionary, outside the lean-in sector, in a down tape, so I'm passing. Hold XLF, IWD and UPS to their stops and targets, and wait for SPY to rec"
     }
    ],
    "last_exits": {
@@ -3015,7 +2994,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 706.62
+     "last": 706.39
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -3031,7 +3010,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.62
+     "last": 706.39
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3047,7 +3026,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.62
+     "last": 706.39
     }
    },
    "status": "active",
@@ -3080,7 +3059,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 640.43
+     "last": 640.25
     }
    },
    "status": "active",
@@ -3136,7 +3115,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.32,
+     "mark": 0.29,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3156,7 +3135,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.0,
+     "exit_half_spread": 2.025,
      "peak_mark": 1.09
     }
    },
@@ -3733,19 +3712,20 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-11",
-    "made_at": "2026-12-11T15:07-05:00",
+    "made_at": "2026-12-11T15:36-05:00",
     "watch": [
      "SPY",
+     "QQQ",
+     "NVDA",
      "AVGO",
-     "MU",
-     "NVDA"
+     "MU"
     ],
     "aggression": "stand_down",
-    "why": "Crash radar is still 55, above the 40 re-engage threshold, and SPY remains below its 200-day SMA with a negative 20-day rate of change, so the risk-off regime holds. With about 44 minutes until the 3:50 flat deadline, there isn't enough time to justify new entries.",
+    "why": "Only about 14 minutes remain before the 3:50 PM flat deadline, which is too little time for a clean scalp. The risk-off regime also persists: SPY is 3.9% below its 200-day SMA, its 20-day rate of change is -7.4%, and the crash radar reads 55, above the re-engage threshold of 40.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 15
    },
    "scalp_day": {
     "date": "2026-12-11",
