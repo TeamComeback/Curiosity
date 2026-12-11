@@ -39,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1165.85,
+     "last": 1165.375,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -61,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.29,
+     "last": 34.3,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -83,7 +83,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 109.44,
+     "last": 109.53,
      "high_water": 111.56
     },
     "pos-13012b482e": {
@@ -93,7 +93,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.4,
-     "mark": 0.4,
+     "mark": 0.31,
      "expiry": "2027-01-15",
      "strike": 12.0,
      "delta": -0.25,
@@ -110,7 +110,9 @@
       "pct_vs_sma50": -13.1,
       "pct_vs_sma200": -18.8
      },
-     "sector": "Financials"
+     "sector": "Financials",
+     "low_water": 13.28,
+     "exit_half_spread": 0.025
     }
    },
    "status": "active",
@@ -119,12 +121,8 @@
    "closed": 28,
    "wins": 4,
    "peak": 1340.54,
-   "max_dd": 0.5816,
+   "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "Financials is new for me, so the put premium stays near half of equity. A blocked order at a $56.90 budget was too small, so I committed enough to make a real contract possible while keeping about $120 settled."
-    },
     {
      "date": "2026-12-08",
      "note": "Financials is a new sector, so I'm sizing the put near half of equity. Only take breakdown puts on clean 3x+ volume breaks while SPY is below its 200-day SMA."
@@ -280,6 +278,10 @@
     {
      "date": "2026-12-11",
      "note": "In a SPY downtrend with crash radar at 55, take only high-volume breakdowns sized to premium, and skip correlated names like KRE."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "HBAN put is already open (filled at 11:06), so the candidate is a duplicate. Don't resubmit blocked duplicates. Hold ARGX, NTSK, BAH, and HBAN on default stops and keep settled cash for a clean breakout."
     }
    ],
    "last_exits": {
@@ -1324,7 +1326,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.76
+     "last": 54.875
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1344,7 +1346,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 250.41
+     "last": 251.15
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1364,7 +1366,7 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 110.6
+     "last": 111.45
     }
    },
    "status": "active",
@@ -1375,10 +1377,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "Rechecked live math: only BLK clears 0.8:1 today (XLF 0.56, RSP 0.48, SBUX 0.35). Stay small while SPY is under its 200-day and manage BNY, XLY and XEL to their exits."
-    },
     {
      "date": "2026-12-08",
      "note": "No entries: every live candidate fails the 0.8:1 floor on live stop-to-target math (BLK ~0.72:1 with stop 1082.61, XLF ~0.50, RSP ~0.46, SBUX ~0.34, GE ~0.63). Hold BNY, XLY, XEL and BLK to their stops and targets; no adds while SPY is below its 200-day."
@@ -1534,6 +1532,10 @@
     {
      "date": "2026-12-11",
      "note": "Stay flat on new risk while SPY is below its 200-day in a warning-tier radar (55). AAPL is tagged Financials but is Technology (avoid sector, 10% extended), SCHD was just stopped out so re-entry is churn, and CPAY is 19.7% extended. Hold XLF, IWD and UPS to their stops and targets."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Stayed flat: SCHD was stopped out this morning and re-entering the same thesis is churn. CPAY's stop-to-target ratio is about 0.74:1 and it is 19.9% extended. SPY is below its 200-day in a warning-tier radar (54), so new risk waits for a reclaim of the 200-day. Holding XLF, IWD and UPS to their stop"
     }
    ],
    "last_exits": {
@@ -3013,7 +3015,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 706.86
+     "last": 710.89
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -3029,7 +3031,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.86
+     "last": 710.89
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3045,7 +3047,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.86
+     "last": 710.89
     }
    },
    "status": "active",
@@ -3078,7 +3080,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 638.97
+     "last": 644.51
     }
    },
    "status": "active",
@@ -3134,7 +3136,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.41,
+     "mark": 0.3,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3154,7 +3156,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.93,
+     "exit_half_spread": 1.975,
      "peak_mark": 1.09
     }
    },
@@ -3731,14 +3733,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-11",
-    "made_at": "2026-12-11T11:08-05:00",
+    "made_at": "2026-12-11T11:36-05:00",
     "watch": [
      "SPY",
      "QQQ",
      "IWM"
     ],
     "aggression": "stand_down",
-    "why": "The crash radar is still at 55, well above the 40 re-engage threshold, and SPY remains below its 200-day SMA with a -7.4% 20-day rate of change. Breadth looks mixed and the market is not clean enough for a scalper to trade with an edge, so I'm staying flat and re-checking if the radar drops below 40",
+    "why": "The crash radar is still at 54, above the 40 re-engage threshold, and SPY is below its 200-day SMA with a -7.4% 20-day rate of change, so the regime doesn't support new scalps. Today's strength in semis and AI names is tempting, but I'm keeping the book flat and watching SPY, QQQ, and IWM for a rada",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
