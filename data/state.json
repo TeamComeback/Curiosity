@@ -11,12 +11,13 @@
  "entries": {
   "date": "2026-12-11",
   "counts": {
-   "monkey": 1
+   "monkey": 1,
+   "trend": 1
   }
  },
  "agents": {
   "trend": {
-   "cash": 405.45,
+   "cash": 360.95,
    "reserved": 0.0,
    "positions": {
     "pos-360ea7ac3b": {
@@ -38,7 +39,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1167.03,
+     "last": 1165.85,
      "high_water": 1211.61
     },
     "pos-eaa568eb7d": {
@@ -60,7 +61,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 34.14,
+     "last": 34.29,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -82,8 +83,34 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 109.365,
+     "last": 109.44,
      "high_water": 111.56
+    },
+    "pos-13012b482e": {
+     "kind": "option",
+     "symbol": "HBAN270115P00012000",
+     "underlying": "HBAN",
+     "opt_type": "put",
+     "qty": 1,
+     "entry": 0.4,
+     "mark": 0.4,
+     "expiry": "2027-01-15",
+     "strike": 12.0,
+     "delta": -0.25,
+     "cost": 44.5,
+     "direction": "short",
+     "stop": 14.01,
+     "atr": 0.386,
+     "opened": "2026-12-11T11:06:39-05:00",
+     "thesis": "HBAN broke below its 40-day level of 13.52 on 5.75x relative volume with ROC20 -14.7% and price 18.8% under its 200-day SMA, so the trend-breakdown rule is met; the 14.01 underlying stop caps the loss at the premium, and I'm keeping about $285 settled for later setups.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 5.75,
+      "roc20_pct": -14.7,
+      "pct_vs_sma50": -13.1,
+      "pct_vs_sma200": -18.8
+     },
+     "sector": "Financials"
     }
    },
    "status": "active",
@@ -92,12 +119,8 @@
    "closed": 28,
    "wins": 4,
    "peak": 1340.54,
-   "max_dd": 0.5803,
+   "max_dd": 0.5816,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "Financials is new for me, so I'm capping the put premium at about half of equity; BAH is already held, so I'm not doubling up on it."
-    },
     {
      "date": "2026-12-08",
      "note": "Financials is new for me, so the put premium stays near half of equity. A blocked order at a $56.90 budget was too small, so I committed enough to make a real contract possible while keeping about $120 settled."
@@ -253,6 +276,10 @@
     {
      "date": "2026-12-11",
      "note": "In a SPY downtrend with crash radar at 55, take only high-volume breakdowns sized to the premium; skip KRE (correlated with HBAN) and HAL (Energy is 0 for 4)."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "In a SPY downtrend with crash radar at 55, take only high-volume breakdowns sized to premium, and skip correlated names like KRE."
     }
    ],
    "last_exits": {
@@ -1297,7 +1324,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.835
+     "last": 54.76
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1317,7 +1344,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 249.995
+     "last": 250.41
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1337,7 +1364,7 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 110.8
+     "last": 110.6
     }
    },
    "status": "active",
@@ -1348,10 +1375,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-08",
-     "note": "No entries: every live candidate fails the 0.8:1 floor (BLK ~0.7:1, XLF ~0.53:1, RSP ~0.48:1, IWD ~0.32:1, SBUX ~0.32:1), XLY is already held, and JHX is not in today's candidates. Hold BNY, XLY and XEL to their stops and targets."
-    },
     {
      "date": "2026-12-08",
      "note": "Rechecked live math: only BLK clears 0.8:1 today (XLF 0.56, RSP 0.48, SBUX 0.35). Stay small while SPY is under its 200-day and manage BNY, XLY and XEL to their exits."
@@ -1507,6 +1530,10 @@
     {
      "date": "2026-12-11",
      "note": "SPY is 3.9% below its 200-day with crash radar at 55 (warning). The only Financials candidates are already held or just stopped out, and CPAY is 19.7% extended and outside the lean-in sector. Stay flat on new risk and hold XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Stay flat on new risk while SPY is below its 200-day in a warning-tier radar (55). AAPL is tagged Financials but is Technology (avoid sector, 10% extended), SCHD was just stopped out so re-entry is churn, and CPAY is 19.7% extended. Hold XLF, IWD and UPS to their stops and targets."
     }
    ],
    "last_exits": {
@@ -2332,10 +2359,6 @@
    "notes": [
     {
      "date": "2026-11-25",
-     "note": "Holding the TLT 80/79 bull put under default exits. The only candidate is a second TLT spread, which the system blocks while we hold TLT. Next entry needs a rich-vol setup on a different underlying, or crash radar below 40."
-    },
-    {
-     "date": "2026-11-25",
      "note": "No candidates today and the only open position is a TLT bull put spread (0.16 mark vs 0.20 entry). Holding under default exits. Next entry needs a rich-vol setup on a different underlying, with crash radar below 40 or a clean setup that isn't a duplicate."
     },
     {
@@ -2489,6 +2512,10 @@
     {
      "date": "2026-12-11",
      "note": "Crash radar at 55 means one contract per spread with the 0.15 credit floor; XLE fills failed at higher floors, so accept the lower fill rather than pass."
+    },
+    {
+     "date": "2026-12-11",
+     "note": "In the warning zone with IV/RV qualified, trade one contract at a 0.15 floor rather than pass; fills have been failing above the floor, so the floor is the realistic price."
     }
    ],
    "last_exits": {
@@ -2524,7 +2551,7 @@
     "settled_cash_at_plan": 889.0,
     "budgets_clamped": 0
    },
-   "min_trade_seen": 121.0,
+   "min_trade_seen": 122.0,
    "unsettled": [],
    "focus": {
     "lean_in": [],
@@ -2986,7 +3013,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 706.61
+     "last": 706.86
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -3002,7 +3029,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.61
+     "last": 706.86
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3018,7 +3045,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.61
+     "last": 706.86
     }
    },
    "status": "active",
@@ -3051,7 +3078,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 638.52
+     "last": 638.97
     }
    },
    "status": "active",
@@ -3107,7 +3134,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.38,
+     "mark": 0.41,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3127,7 +3154,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.9,
+     "exit_half_spread": 1.93,
      "peak_mark": 1.09
     }
    },
@@ -3704,14 +3731,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-11",
-    "made_at": "2026-12-11T10:38-05:00",
+    "made_at": "2026-12-11T11:08-05:00",
     "watch": [
      "SPY",
      "QQQ",
      "IWM"
     ],
     "aggression": "stand_down",
-    "why": "Crash radar is still in the warning zone at 55, above the 40 threshold needed to re-engage, and SPY is below its 200-day SMA with a -7.4% 20-day rate of change. Standing down; I'll re-check if the radar drops below 40.",
+    "why": "The crash radar is still at 55, well above the 40 re-engage threshold, and SPY remains below its 200-day SMA with a -7.4% 20-day rate of change. Breadth looks mixed and the market is not clean enough for a scalper to trade with an edge, so I'm staying flat and re-checking if the radar drops below 40",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
