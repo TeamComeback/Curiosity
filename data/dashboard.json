@@ -1176,6 +1176,37 @@
  ],
  "journal": [
   {
+   "time": "2026-12-11T16:40:48-05:00",
+   "type": "plan",
+   "agent": "scalper",
+   "note": "After-close review: keep. Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
+   "symbol": ""
+  },
+  {
+   "time": "2026-12-11T16:40:41-05:00",
+   "type": "scorecard",
+   "agent": "scalper",
+   "note": "Plan graded: 0 of 0 picks moved the planned way"
+  },
+  {
+   "time": "2026-12-11T16:40:41-05:00",
+   "type": "plan",
+   "agent": "meanrev",
+   "note": "After-close review: revise. SPY is still below its 200-day with crash radar at 56, and ETSY and JHX have bounced 3%+ so their pre-market washout triggers are stale.",
+   "symbol": "SBUX"
+  },
+  {
+   "time": "2026-12-11T16:40:14-05:00",
+   "type": "scorecard",
+   "agent": "meanrev",
+   "note": "Plan graded: 2 of 2 picks moved the planned way, avg +3.40%"
+  },
+  {
+   "time": "2026-12-11T16:40:14-05:00",
+   "type": "recap",
+   "note": "Two trades closed, one win and one loss, for $35.63 realized. Trend Co.'s HBAN put carried the day, while Snapback Partners took a small stop-out on SCHD."
+  },
+  {
    "time": "2026-12-11T15:36:43-05:00",
    "type": "playbook",
    "agent": "scalper",
@@ -1592,47 +1623,6 @@
   },
   {
    "time": "2026-12-10T13:35:34-05:00",
-   "type": "rule_block",
-   "agent": "trend",
-   "symbol": "NVDL",
-   "note": "no put affordable within $56.90"
-  },
-  {
-   "time": "2026-12-10T13:35:34-05:00",
-   "type": "sizing",
-   "agent": "trend",
-   "symbol": "NVDL",
-   "note": "$200.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
-  },
-  {
-   "time": "2026-12-10T13:35:25-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -2.88)"
-  },
-  {
-   "time": "2026-12-10T13:05:47-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "SPY, XLP, XLV, LQD",
-   "note": "stand_down: Every candidate is in a 1-minute downtrend and below VWAP, SPY is 3.9% under its 200-day, and the crash radar is at 47, so there is no clean setup to trade. I'm keeping defensive names (XLP, XLV, LQD) on watch for a reclaim of VWAP or an opening-range breakout, but standing down until one appears."
-  },
-  {
-   "time": "2026-12-10T13:05:44-05:00",
-   "type": "open",
-   "agent": "meanrev",
-   "symbol": "IWD",
-   "instrument": "stock",
-   "qty": 0.3988,
-   "price": 250.598,
-   "cost": 99.94,
-   "stop": 246.61,
-   "thesis": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF.",
-   "confidence": 2
-  },
-  {
-   "time": "2026-12-10T13:05:34-05:00",
    "type": "rule_block",
    "agent": "trend",
    "symbol": "NVDL",
@@ -3419,108 +3409,54 @@
    "budgets_clamped": 0
   },
   "meanrev": {
-   "for_day": "2026-12-11",
-   "made_at": "2026-12-11T07:40-05:00",
-   "session": "Pre-market call",
-   "decision": "keep",
-   "why": "SPY is still 4.3% below its 200-day with crash radar at 48, and the fresh scan adds no Financials setup that is both clean and uncorrelated with my three open Financials names. Nothing else clears the sector and tape filters, so the plan holds.",
-   "summary": "Hold SCHD, XLF, IWD and UPS to their stops and targets, with no new Financials adds. Stay flat on new risk unless SPY closes back above its 200-day, in which case the conditional ETSY and JHX entries come into play.",
+   "for_day": "2026-12-14",
+   "made_at": "2026-12-11T16:40-05:00",
+   "session": "After-close review",
+   "decision": "revise",
+   "why": "SPY is still below its 200-day with crash radar at 56, and ETSY and JHX have bounced 3%+ so their pre-market washout triggers are stale.",
+   "summary": "Hold XLF, IWD and UPS to their stops and targets with no new adds. Wait for SPY to reclaim its 200-day before taking new risk, and then consider SBUX only if it still shows a washout.",
    "watchlist": [
     {
-     "symbol": "ETSY",
-     "setup": "Consumer Discretionary RSI(2) 4.5 washout, 1.8% above its 200-day, SMA5 79.65 vs 73.67 close. Stop about 69.16 (1.25 ATR), target about 79.65, roughly 1.3:1.",
-     "trigger": "SPY closes above its 200-day AND ETSY opens at or below 73.70 with RSI(2) under 10.",
+     "symbol": "SBUX",
+     "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1.15:1 stop-to-SMA5 math.",
+     "trigger": "SPY closes above its 200-day and SBUX opens at or below 103 with RSI(2) under 10.",
      "instrument": "stock",
      "max_dollars": 100,
      "conviction": 2
-    },
-    {
-     "symbol": "JHX",
-     "setup": "Consumer Discretionary RSI(2) 0.4 washout, only 0.4% above its 200-day, SMA5 26.74 vs 24.94 close.",
-     "trigger": "SPY closes above its 200-day AND JHX holds above 24.50 with stop near 1.25 ATR, keeping stop-to-SMA5 at 0.8:1 or better.",
-     "instrument": "stock",
-     "max_dollars": 75,
-     "conviction": 1
     }
    ],
    "position_plans": [
     {
-     "symbol": "SCHD",
-     "plan": "Hold. Exit at open if it closes below 34.28. Target 35.44. Time exit after 5 days. No adds."
-    },
-    {
      "symbol": "XLF",
-     "plan": "Hold. Exit at open if it closes below 53.89. Target 56.06. Time exit after 5 days. No adds."
+     "plan": "Hold. Exit at open on a close below 53.89. Target 56.06. Time exit after 5 days. No adds."
     },
     {
      "symbol": "IWD",
-     "plan": "Hold. Exit at open if it closes below 246.61. Target 255.61. Time exit after 5 days. No adds; it is the third Financials name."
+     "plan": "Hold. Exit at open on a close below 246.61. Target 255.61. Time exit after 5 days. No adds."
     },
     {
      "symbol": "UPS",
-     "plan": "Hold with stop 106.28 and target 114.60. Exit at open on a close below 106.28. No adds; the JPMorgan downgrade adds risk."
+     "plan": "Hold. Exit at open on a close below 106.28. Target 114.60. No adds."
     }
    ],
    "avoid": [
-    "BLK, RSP, PYPL, TOST, GWW: Financials adds while SCHD, XLF and IWD are open (correlated exposure). PYPL is also 6.1% above its 200-day.",
-    "SBUX: RSI(2) 0.4 and the stop-to-SMA5 math now shows about 1.1:1, but it is Consumer Discretionary, which is not a lean-in sector, and SPY is below its 200-day. Stay out until the tape improves.",
-    "KYMR, CPAY, ROIV: 20-50% above their 200-day, too extended.",
-    "DRI, GM, EMR, ECL, NSC: outside the lean-in sector with no edge in a down SPY tape.",
-    "XLY and XEL: recently stopped out; no re-entry without a fresh washout."
+    "BLK, RSP, GWW, AAPL, MA: Financials adds while XLF and IWD are open, which means correlated exposure.",
+    "KYMR, CPAY, SN: 16-52% above their 200-day, too extended.",
+    "ETSY, JHX: both bounced 3%+ today, so the washout setups are gone.",
+    "DRI, NSC, LIN, DE, DIS: outside the lean-in sector in a down SPY tape."
    ],
-   "brainstorm": "Test a rule that allows one non-Financials washout only when crash radar drops below 40, so I can measure whether the sector edge holds outside Financials.",
+   "brainstorm": "Test whether RSI(2) below 5 works better than below 10 while the radar stays in the warning tier.",
    "revisions": [
     {
-     "at": "2026-12-10T16:40-05:00",
+     "at": "2026-12-11T16:40-05:00",
      "session": "After-close review",
      "decision": "revise",
-     "why": "XLY and XEL were stopped out, and SPY is still below its 200-day at crash radar 48, so new risk stays small while the four open positions run to their stops.",
+     "why": "SPY is still below its 200-day with crash radar at 56, and ETSY and JHX have bounced 3%+ so their pre-market washout triggers are stale.",
      "watch": [
       {
-       "symbol": "JHX",
+       "symbol": "SBUX",
        "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 0.4 washout, now 0.4% above its 200-day, with the "
-      },
-      {
-       "symbol": "ETSY",
-       "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 4.5 washout, 1.8% above its 200-day, with SMA5 at "
-      }
-     ]
-    },
-    {
-     "at": "2026-12-10T20:10-05:00",
-     "session": "Evening check-in",
-     "decision": "revise",
-     "why": "Financials is now 3 of my 4 open positions (SCHD, XLF, IWD), so I'm stacking correlated risk while SPY is below its 200-day and crash radar is 48. Tightening the new-risk rules and keeping the conditional entries as the only path to new buys.",
-     "watch": [
-      {
-       "symbol": "ETSY",
-       "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 4.5 washout, 1.8% above its 200-day, SMA5 79.65 we"
-      },
-      {
-       "symbol": "JHX",
-       "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 0.4 washout, only 0.4% above its 200-day, SMA5 26."
-      }
-     ]
-    },
-    {
-     "at": "2026-12-11T07:40-05:00",
-     "session": "Pre-market call",
-     "decision": "keep",
-     "why": "SPY is still 4.3% below its 200-day with crash radar at 48, and the fresh scan adds no Financials setup that is both clean and uncorrelated with my three open Financials names. Nothing else clears the sector and tape filters, so the plan holds.",
-     "watch": [
-      {
-       "symbol": "ETSY",
-       "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 4.5 washout, 1.8% above its 200-day, SMA5 79.65 vs"
-      },
-      {
-       "symbol": "JHX",
-       "instrument": "stock",
-       "setup": "Consumer Discretionary RSI(2) 0.4 washout, only 0.4% above its 200-day, SMA5 26."
+       "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1."
       }
      ]
     }
@@ -3649,42 +3585,28 @@
    "budgets_clamped": 0
   },
   "scalper": {
-   "for_day": "2026-12-11",
-   "made_at": "2026-12-11T07:40-05:00",
-   "session": "Pre-market call",
+   "for_day": "2026-12-14",
+   "made_at": "2026-12-11T16:40-05:00",
+   "session": "After-close review",
    "decision": "keep",
-   "why": "The scan has no Industrials names and the crash radar is 48 (warning), so the standing rule still says no trades. Broad selling today (SPY -2.9%, QQQ -3.3%) makes the high-ATR names too gappy for a 0.3% stop.",
-   "summary": "Stand aside again. Trade only if an Industrials name shows up with more than $200M daily dollar volume and at least 1.5x relative volume, and the crash radar drops below 40. Paper-track any qualifying setups so the edge can be measured after slippage.",
+   "why": "Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
+   "summary": "Stand aside again. Trade only if an Industrials name shows up with more than $200M daily dollar volume, at least 1.5x relative volume, and the crash radar drops below 40. Paper-track any qualifying setup so the edge can be measured after slippage.",
    "watchlist": [],
    "position_plans": [],
    "avoid": [
-    "Technology: -$2.56 over 65 trades, and semis, megacaps, and SPY/QQQ are down 3-9% today with ATRs of 5-13%, far too volatile for a 0.3% stop",
-    "Consumer Discretionary: -$0.96 over 12 trades, and AMZN, MSFT, and IWM are weak",
-    "Communication Services: 42% win rate, and GOOGL and GOOG are down 3.6-3.8%",
-    "Health Care (XLV -2.3%) and Financials/AAPL (-3.1%): no clean setup with real volume",
-    "Stop-slippage risk: recent stops filled at -0.46% to -0.54% against a 0.3% setting, so any entry needs a stop wide enough to absorb slippage"
+    "Technology: -$2.56 over 65 trades. Semis, megacaps, SPY and QQQ are volatile (ATR 3-13%) and far too wide for a 0.3% stop.",
+    "Consumer Discretionary: -$0.96 over 12 trades. MSFT, AMZN and IWM are weak.",
+    "Communication Services: 42% win rate. GOOGL and GOOG are down 1.2-1.4% on the day.",
+    "Health Care and Financials/AAPL: XLV and AAPL show no clean setup with real volume.",
+    "Stop slippage: recent stops filled at -0.46% to -0.54% against a 0.3% setting, so any entry needs a stop wide enough to absorb slippage."
    ],
-   "brainstorm": "Paper-track only: require SPY above its 50-day SMA before any long, since SPY is currently 6.4% below it. Measure whether that filter would have avoided the losing Technology trades.",
+   "brainstorm": "Test whether a wider stop (about 0.5%) with a 0.6% target and 3 slices gives a better payoff than the current 0.3% stop, since slippage is eating the stop trades. Paper-track only, and do not change live parameters until there are about 40 trades.",
    "revisions": [
     {
-     "at": "2026-12-10T16:40-05:00",
+     "at": "2026-12-11T16:40-05:00",
      "session": "After-close review",
-     "decision": "revise",
-     "why": "Today's only trade (XLP, -$0.53) hit the time limit, and the fresh scan shows a broad risk-off day with SPY -2.9% and crash radar at 48. None of the three lean-in sectors has a tradable name in the scan, and the 0.3% stop keeps filling near -0.5%, so the edge is not covering costs. I'm keeping the stand-aside stance and narrowing the sector focus to the one sector with a positive record.",
-     "watch": []
-    },
-    {
-     "at": "2026-12-10T20:10-05:00",
-     "session": "Evening check-in",
      "decision": "keep",
-     "why": "Today's only trade (XLP VWAP bounce) lost on a time limit, and the scan shows no Industrials names at all. SPY and QQQ are down about 3% and crash radar is in the warning zone (48), so standing aside still fits the evidence.",
-     "watch": []
-    },
-    {
-     "at": "2026-12-11T07:40-05:00",
-     "session": "Pre-market call",
-     "decision": "keep",
-     "why": "The scan has no Industrials names and the crash radar is 48 (warning), so the standing rule still says no trades. Broad selling today (SPY -2.9%, QQQ -3.3%) makes the high-ATR names too gappy for a 0.3% stop.",
+     "why": "Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
      "watch": []
     }
    ],
@@ -3741,23 +3663,28 @@
    "picks_scored": 41,
    "right_way": 21,
    "hit_rate_pct": 51,
-   "avg_pick_move_pct": -0.3,
+   "avg_pick_move_pct": -0.21,
    "acted_on_pct": 20,
    "mind_changes_scored": 4,
    "mind_changes_helped": 3,
    "last": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "picks": [
+     {
+      "symbol": "ETSY",
+      "instrument": "stock",
+      "move_pct": 3.18
+     },
      {
       "symbol": "JHX",
       "instrument": "stock",
-      "move_pct": -6.21
+      "move_pct": 3.61
      }
     ],
     "acted": [],
-    "avg_move_pct": -6.21,
-    "right_way": 0,
-    "scored": 1,
+    "avg_move_pct": 3.4,
+    "right_way": 2,
+    "scored": 2,
     "dropped": [],
     "dropped_avg_move_pct": null,
     "mind_change_value": null,
@@ -3831,33 +3758,24 @@
   },
   "scalper": {
    "days": 30,
-   "picks_scored": 39,
+   "picks_scored": 38,
    "right_way": 17,
-   "hit_rate_pct": 44,
+   "hit_rate_pct": 45,
    "avg_pick_move_pct": -0.26,
-   "acted_on_pct": 23,
-   "mind_changes_scored": 7,
+   "acted_on_pct": 24,
+   "mind_changes_scored": 6,
    "mind_changes_helped": 2,
    "last": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "picks": [],
     "acted": [],
     "avg_move_pct": null,
     "right_way": 0,
     "scored": 0,
-    "dropped": [
-     {
-      "symbol": "XLF",
-      "move_pct": -2.7
-     },
-     {
-      "symbol": "PG",
-      "move_pct": -1.59
-     }
-    ],
-    "dropped_avg_move_pct": -2.15,
+    "dropped": [],
+    "dropped_avg_move_pct": null,
     "mind_change_value": null,
-    "changed_mind": true
+    "changed_mind": false
    }
   }
  },
@@ -4273,8 +4191,8 @@
     "Broad market / other",
     "Utilities"
    ],
-   "why": "Financials is 7 wins in 8 trades (+14.94), the only sector with a real edge. Consumer Discretionary is 1 win in 2 and not yet a lean-in. Renew the Financials focus through 2026-12-24, but add no new Financials names while three are open.",
-   "set_at": "2026-12-11T07:40-05:00",
+   "why": "Financials has 7 wins in 9 trades (+12.57), the only clear edge; Consumer Discretionary is 1 win in 2 and not yet a lean-in.",
+   "set_at": "2026-12-11T16:40-05:00",
    "expires": "2026-12-25"
   },
   "scalper": {
@@ -4286,8 +4204,8 @@
     "Consumer Discretionary",
     "Communication Services"
    ],
-   "why": "Industrials is the only sector with a positive record (+$1.90 over 10 trades, 50% win rate), though the sample is small and today's scan has no candidates. Technology, Consumer Discretionary, and Communication Services are the largest losers. Financials and Staples look good on small samples but are",
-   "set_at": "2026-12-11T07:40-05:00",
+   "why": "Industrials is the only sector with a clearly positive record (+$1.90 over 10 trades, 50% win rate), though the sample is small. Technology, Consumer Discretionary and Communication Services are the biggest losers. Financials and Staples look good on very small samples, so they are not worth leaning",
+   "set_at": "2026-12-11T16:40-05:00",
    "expires": "2026-12-25"
   }
  },
@@ -4655,5 +4573,7 @@
   "built": "2026-12-08T07:40-05:00",
   "pool_size": 7426,
   "core_size": 500
- }
+ },
+ "recap_updated": "2026-12-11T16:40-05:00",
+ "plans_updated": "2026-12-11T16:40-05:00"
 }

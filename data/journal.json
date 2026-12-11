@@ -1,39 +1,5 @@
 [
  {
-  "time": "2026-11-20T14:08:00-05:00",
-  "type": "sizing",
-  "agent": "trend",
-  "symbol": "NFLX",
-  "note": "$150.00 -> $62.65: capped at 20% of the firm; half size while win rate 4/27 is under 30%"
- },
- {
-  "time": "2026-11-20T14:08:21-05:00",
-  "type": "unfilled",
-  "agent": "trend",
-  "symbol": "NFLX261224P00050000"
- },
- {
-  "time": "2026-11-20T14:08:35-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "SQQQ, SOXS",
-  "note": "defensive: Broad market is red with the regime in a downtrend, but SQQQ and SOXS are the only trending names above VWAP and their opening ranges, so I'll take only half-size VWAP bounces in them. SOXS is extended (+16.5%), so I'm keeping the size small, the stop tight, and the hold short."
- },
- {
-  "time": "2026-11-20T14:36:30-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-68%) (tried 0.99, 0.66, 0.33, 0.01; mark 1.04, natural -0.75)"
- },
- {
-  "time": "2026-11-20T14:37:53-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-90%) (tried 0.37, 0.25, 0.13, 0.01; mark 0.42, natural -2.11)"
- },
- {
   "time": "2026-11-20T14:38:52-05:00",
   "type": "unfilled",
   "agent": "volsell",
@@ -6010,5 +5976,36 @@
   "agent": "scalper",
   "symbol": "SPY, QQQ, NVDA, AVGO, MU",
   "note": "stand_down: Only about 14 minutes remain before the 3:50 PM flat deadline, which is too little time for a clean scalp. The risk-off regime also persists: SPY is 3.9% below its 200-day SMA, its 20-day rate of change is -7.4%, and the crash radar reads 55, above the re-engage threshold of 40."
+ },
+ {
+  "time": "2026-12-11T16:40:14-05:00",
+  "type": "recap",
+  "note": "Two trades closed, one win and one loss, for $35.63 realized. Trend Co.'s HBAN put carried the day, while Snapback Partners took a small stop-out on SCHD."
+ },
+ {
+  "time": "2026-12-11T16:40:14-05:00",
+  "type": "scorecard",
+  "agent": "meanrev",
+  "note": "Plan graded: 2 of 2 picks moved the planned way, avg +3.40%"
+ },
+ {
+  "time": "2026-12-11T16:40:41-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "After-close review: revise. SPY is still below its 200-day with crash radar at 56, and ETSY and JHX have bounced 3%+ so their pre-market washout triggers are stale.",
+  "symbol": "SBUX"
+ },
+ {
+  "time": "2026-12-11T16:40:41-05:00",
+  "type": "scorecard",
+  "agent": "scalper",
+  "note": "Plan graded: 0 of 0 picks moved the planned way"
+ },
+ {
+  "time": "2026-12-11T16:40:48-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "After-close review: keep. Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
+  "symbol": ""
  }
 ]
