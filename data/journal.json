@@ -1,29 +1,5 @@
 [
  {
-  "time": "2026-11-20T16:40:16-05:00",
-  "type": "recap",
-  "note": "A rough tape: the SPY baseline fell 3.71%, and the day's two closed trades netted -$80.45 (one win, one loss). The risk radar sits at 46, in 'warning'."
- },
- {
-  "time": "2026-11-20T16:40:16-05:00",
-  "type": "scorecard",
-  "agent": "trend",
-  "note": "Plan graded: 3 of 4 picks moved the planned way, avg +1.91%"
- },
- {
-  "time": "2026-11-20T16:40:30-05:00",
-  "type": "plan",
-  "agent": "trend",
-  "note": "After-close review: revise. The fresh scan moved the levels (NFLX now 58.19, SE now 65.89, IBN now 35.20), so the old triggers are stale. SE is already about 5% below its level, which makes a new put an extended chase, so I'm dropping it. Cash is down to $626.52 after $373 of realized losses, and crash radar is at 46 with SPY below its 50- and 200-day averages, so I'm keeping size small.",
-  "symbol": "IBN, DIS, NFLX"
- },
- {
-  "time": "2026-11-20T16:40:30-05:00",
-  "type": "scorecard",
-  "agent": "meanrev",
-  "note": "Plan graded: 1 of 2 picks moved the planned way, avg -0.10%"
- },
- {
   "time": "2026-11-20T16:41:03-05:00",
   "type": "plan",
   "agent": "meanrev",
@@ -6014,5 +5990,33 @@
   "agent": "scalper",
   "symbol": "AVGO, TSLA, MU, NVDA, SPY",
   "note": "defensive: SPY is below its 200-day average with a 60 crash-radar warning, so I'm limiting size to VWAP bounces at half size. The 0.3% stop from the current playbook is too tight for these names, which are moving 2-3% a day, so I widened it to 0.5% with a 0.8% target and a shorter 30-minute hold."
+ },
+ {
+  "time": "2026-12-14T10:05:26-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.56)"
+ },
+ {
+  "time": "2026-12-14T10:05:33-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
+ },
+ {
+  "time": "2026-12-14T10:05:33-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "no put affordable within $60.70"
+ },
+ {
+  "time": "2026-12-14T10:05:42-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "MU, AMD, CSCO, AMZN, XLP",
+  "note": "defensive: Crash radar is at warning (59) and SPY is 3.4% below its 200-day average, so I'm keeping size at half and limiting trades to VWAP bounces and clean breakouts in names with real volume. MU, AMD, and CSCO are trending above their opening ranges, and I'm widening the stop to 0.6% and the target to 1.0%"
  }
 ]
