@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:05-05:00",
+ "updated": "2026-12-14T13:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -4.8,
+  "spy_vs_sma200_pct": -4.4,
   "spy_roc20_pct": -6.8,
-  "crash_radar": 61
+  "crash_radar": 60
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,7 +39,7 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 598.48,
+   "equity": 598.47,
    "cash": 488.09,
    "available": 443.45,
    "settling": 44.64,
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-14",
+     "note": "No candidates today and crash radar is at 60 (warning). Keep ARGX and BAH on their default stops, add no size, and only take breakouts that fit normal risk size."
+    },
+    {
+     "date": "2026-12-14",
      "note": "Passed BA put: the $60.70 budget was blocked, and the only fix was raising it to $260, about 43% of equity on one premium-only bet with crash radar at 61. Keep the ARGX and BAH longs on default stops, add no size in the warning band, and skip setups that can't fill at normal risk size rather than ra"
     },
     {
      "date": "2026-12-14",
      "note": "Passed BA put: the $60.70 budget was blocked, and raising it to $260 would commit about 43% of equity to one premium-only bet in a warning-band crash radar (61). Don't keep raising the budget to force a fill; take setups that fit a normal risk size."
-    },
-    {
-     "date": "2026-12-14",
-     "note": "Trend-aligned put in a SPY downtrend. Skip rather than raise the budget again if $260 doesn't buy a contract. Keep the longs on default stops and no added size while crash radar is in the warning band."
     }
    ],
    "thesis_review": null
@@ -88,14 +88,14 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 981.21,
+   "equity": 981.8,
    "cash": 783.63,
    "available": 685.93,
    "settling": 97.7,
    "status": "active",
    "status_reason": "",
    "multiple": 0.98,
-   "progress_pct": 9.81,
+   "progress_pct": 9.82,
    "open": 2,
    "closed": 41,
    "win_rate": 56.1,
@@ -113,8 +113,12 @@
     },
     "ratio": 0.64
    },
-   "risk_adj": -0.3,
+   "risk_adj": -0.29,
    "notes": [
+    {
+     "date": "2026-12-14",
+     "note": "SPY is still below its 200-day and crash radar is at 60, so I'm staying flat on new risk. Holding IWD and UPS to their stops and targets. SPGI and SCHD would be correlated Financials adds beside open IWD, so I'm passing. Revisit SBUX only if SPY reclaims its 200-day."
+    },
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with crash radar at 61, so I'm staying flat on new risk. Holding IWD and UPS to their stops and targets; SBUX only if SPY reclaims its 200-day."
@@ -122,10 +126,6 @@
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with crash radar at 61 (warning), so I'm staying flat on new risk. SCHD's 1.35:1 washout would be a third correlated Financials name after the 12/11 stop, so I'm passing. Holding IWD and UPS to their stops and targets; SBUX only if SPY reclaims its 200-day."
-    },
-    {
-     "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with radar at 60. SCHD (about 1.3:1) would be a third correlated Financials name after a 12/11 stop, so I'm staying flat on new risk and holding XLF, IWD and UPS to their stops and targets."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 905.99,
+   "equity": 909.38,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.91,
-   "progress_pct": 9.06,
+   "progress_pct": 9.09,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.87,
+   "risk_adj": -0.84,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -411.26,
+   "equity": -407.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.41,
-   "progress_pct": -4.11,
+   "progress_pct": -4.07,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -932,12 +932,12 @@
   {
    "date": "2026-12-14",
    "agents": {
-    "trend": 598.48,
-    "meanrev": 981.21,
+    "trend": 598.47,
+    "meanrev": 981.8,
     "volsell": 866.0,
-    "baseline": 905.99,
+    "baseline": 909.38,
     "monkey": 823.78,
-    "blackswan": -411.26,
+    "blackswan": -407.26,
     "scalper": 999.57,
     "hyper": 999.71
    }
@@ -954,7 +954,7 @@
    "opt_type": null,
    "qty": 0.0492,
    "entry": 1156.982,
-   "last": 1129.04,
+   "last": 1129.0,
    "mark": null,
    "stop": 1126.65,
    "expiry": null,
@@ -976,7 +976,7 @@
    "opt_type": null,
    "qty": 0.5088,
    "entry": 111.822,
-   "last": 107.79,
+   "last": 107.76,
    "mark": null,
    "stop": 105.58,
    "expiry": null,
@@ -998,7 +998,7 @@
    "opt_type": null,
    "qty": 0.3988,
    "entry": 250.598,
-   "last": 246.84,
+   "last": 247.7,
    "mark": null,
    "stop": 246.61,
    "expiry": null,
@@ -1020,7 +1020,7 @@
    "opt_type": null,
    "qty": 0.9134,
    "entry": 109.408,
-   "last": 108.535,
+   "last": 108.805,
    "mark": null,
    "stop": 106.28,
    "expiry": null,
@@ -1042,7 +1042,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 700.22,
+   "last": 702.85,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1064,7 +1064,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 700.22,
+   "last": 702.85,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1086,7 +1086,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 700.22,
+   "last": 702.85,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1109,7 +1109,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0,
+   "mark": 0.02,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1122,6 +1122,13 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-14T13:35:30-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.02, natural -3.52)"
+  },
   {
    "time": "2026-12-14T13:05:43-05:00",
    "type": "playbook",
@@ -1577,13 +1584,6 @@
    "stop": 14.01,
    "thesis": "HBAN broke below its 40-day level of 13.52 on 5.75x relative volume with ROC20 -14.7% and price 18.8% under its 200-day SMA, so the trend-breakdown rule is met; the 14.01 underlying stop caps the loss at the premium, and I'm keeping about $285 settled for later setups.",
    "confidence": 3
-  },
-  {
-   "time": "2026-12-11T11:06:38-05:00",
-   "type": "sizing",
-   "agent": "trend",
-   "symbol": "HBAN",
-   "note": "$120.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
   }
  ],
  "reviews": [
@@ -3638,26 +3638,26 @@
  ],
  "radar": {
   "now": {
-   "score": 61,
+   "score": 60,
    "tier": "warning",
    "market_score": 76,
    "economy_score": 14,
    "parts": {
     "trend": 75,
-    "drawdown": 69,
+    "drawdown": 67,
     "volatility": 66,
-    "breadth": 78,
+    "breadth": 75,
     "credit": 94,
     "safety": 77,
     "economy": 14
    },
    "facts": {
-    "spy_vs_sma50_pct": -6.5,
-    "spy_vs_sma200_pct": -4.8,
-    "spy_off_high_pct": 10.4,
-    "spy_iv_pct": 19.2,
+    "spy_vs_sma50_pct": -6.2,
+    "spy_vs_sma200_pct": -4.4,
+    "spy_off_high_pct": 10.1,
+    "spy_iv_pct": 19.5,
     "spy_realized_vol_pct": 27.3,
-    "pct_above_50d": 34.0,
+    "pct_above_50d": 35.2,
     "breadth_sample": 509,
     "junk_vs_treasuries_20d_pct": -2.75,
     "havens_vs_spy_20d_pct": 6.1
@@ -3671,7 +3671,7 @@
     "junk_bond_spread_pct": 3.76,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-14T13:05-05:00"
+   "at": "2026-12-14T13:35-05:00"
   },
   "history": [
    {
@@ -3891,7 +3891,7 @@
    },
    {
     "date": "2026-12-14",
-    "score": 61,
+    "score": 60,
     "tier": "warning"
    }
   ],
@@ -3913,15 +3913,15 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-14",
-   "made_at": "2026-12-14T13:05-05:00",
+   "made_at": "2026-12-14T13:35-05:00",
    "watch": [
     "ANT"
    ],
    "aggression": "defensive",
-   "why": "SPY is still below its 200-day with the crash radar at 61, so only half-size VWAP bounces are allowed. ANT is the one name with a clean uptrend, a breakout above its opening range, and heavy dollar volume, but its 9% daily range makes the old 0.7% stop too tight, so I widened it slightly.",
+   "why": "SPY is 4.4% below its 200-day with the crash radar at 60, so I'm keeping size at half and limiting activity to ANT, the only name with a clean uptrend, an opening-range breakout, and heavy dollar volume. ANT's 9.7% daily range justifies the 1.0% stop, and the 1.5% target keeps reward above risk, tho",
    "slices": 2,
-   "target_pct": 1.2,
-   "stop_pct": 0.8,
+   "target_pct": 1.5,
+   "stop_pct": 1.0,
    "max_hold_min": 30
   },
   "hyper": {

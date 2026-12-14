@@ -38,7 +38,7 @@
       "pct_vs_sma200": 33.2
      },
      "sector": "Health Care",
-     "last": 1129.04,
+     "last": 1129.0,
      "high_water": 1211.61
     },
     "pos-cb31c9fca7": {
@@ -60,7 +60,7 @@
       "pct_vs_sma200": 46.0
      },
      "sector": "Real Estate",
-     "last": 107.79,
+     "last": 107.76,
      "high_water": 111.56
     }
    },
@@ -72,10 +72,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-09",
-     "note": "No candidates and SPY is below its 200-day SMA with crash radar at 40. Hold ARGX, NTSK, and BAH on their existing stops and keep settled cash for a fresh breakout with at least 3x relative volume."
-    },
     {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA. Holding ARGX, NTSK, and BAH on their default stops and keeping settled cash for a fresh breakout with at least 3x relative volume."
@@ -231,6 +227,10 @@
     {
      "date": "2026-12-14",
      "note": "Passed BA put: the $60.70 budget was blocked, and the only fix was raising it to $260, about 43% of equity on one premium-only bet with crash radar at 61. Keep the ARGX and BAH longs on default stops, add no size in the warning band, and skip setups that can't fill at normal risk size rather than ra"
+    },
+    {
+     "date": "2026-12-14",
+     "note": "No candidates today and crash radar is at 60 (warning). Keep ARGX and BAH on their default stops, add no size, and only take breakouts that fit normal risk size."
     }
    ],
    "last_exits": {
@@ -1283,7 +1283,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 246.84
+     "last": 247.7
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1303,7 +1303,7 @@
       "pct_vs_sma5": -4.5
      },
      "sector": "Materials",
-     "last": 108.535
+     "last": 108.805
     }
    },
    "status": "active",
@@ -1314,10 +1314,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-09",
-     "note": "SPY is below its 200-day and no candidate clears the 0.8:1 floor with a sector edge (UPS is about 0.83:1 but 8.9% extended in a down tape). Hold XLY and XEL to their stops and targets; JHX and RSP aren't in today's candidates, so their triggers can't be checked."
-    },
     {
      "date": "2026-12-09",
      "note": "SPY is below its 200-day and no candidate clears the 0.8:1 floor (RSP ~0.36:1, SBUX ~0.65:1, SO ~0.69:1, NSC ~0.78:1). JHX isn't in today's candidates, so its trigger can't be checked. Hold XLY and XEL to their stops and targets."
@@ -1473,6 +1469,10 @@
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with crash radar at 61, so I'm staying flat on new risk. Holding IWD and UPS to their stops and targets; SBUX only if SPY reclaims its 200-day."
+    },
+    {
+     "date": "2026-12-14",
+     "note": "SPY is still below its 200-day and crash radar is at 60, so I'm staying flat on new risk. Holding IWD and UPS to their stops and targets. SPGI and SCHD would be correlated Financials adds beside open IWD, so I'm passing. Revisit SBUX only if SPY reclaims its 200-day."
     }
    ],
    "last_exits": {
@@ -2914,7 +2914,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 700.22
+     "last": 702.85
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2930,7 +2930,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 700.22
+     "last": 702.85
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2946,7 +2946,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 700.22
+     "last": 702.85
     }
    },
    "status": "active",
@@ -3023,7 +3023,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0,
+     "mark": 0.02,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3043,7 +3043,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.565,
+     "exit_half_spread": 3.54,
      "peak_mark": 1.09
     }
    },
@@ -3630,15 +3630,15 @@
    ],
    "playbook": {
     "date": "2026-12-14",
-    "made_at": "2026-12-14T13:05-05:00",
+    "made_at": "2026-12-14T13:35-05:00",
     "watch": [
      "ANT"
     ],
     "aggression": "defensive",
-    "why": "SPY is still below its 200-day with the crash radar at 61, so only half-size VWAP bounces are allowed. ANT is the one name with a clean uptrend, a breakout above its opening range, and heavy dollar volume, but its 9% daily range makes the old 0.7% stop too tight, so I widened it slightly.",
+    "why": "SPY is 4.4% below its 200-day with the crash radar at 60, so I'm keeping size at half and limiting activity to ANT, the only name with a clean uptrend, an opening-range breakout, and heavy dollar volume. ANT's 9.7% daily range justifies the 1.0% stop, and the 1.5% target keeps reward above risk, tho",
     "slices": 2,
-    "target_pct": 1.2,
-    "stop_pct": 0.8,
+    "target_pct": 1.5,
+    "stop_pct": 1.0,
     "max_hold_min": 30
    },
    "scalp_day": {
