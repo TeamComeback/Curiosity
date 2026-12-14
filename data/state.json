@@ -1559,16 +1559,16 @@
    },
    "plan": {
     "for_day": "2026-12-14",
-    "made_at": "2026-12-11T16:40-05:00",
-    "session": "After-close review",
+    "made_at": "2026-12-14T07:40-05:00",
+    "session": "Pre-market call",
     "decision": "revise",
-    "why": "SPY is still below its 200-day with crash radar at 56, and ETSY and JHX have bounced 3%+ so their pre-market washout triggers are stale.",
-    "summary": "Hold XLF, IWD and UPS to their stops and targets with no new adds. Wait for SPY to reclaim its 200-day before taking new risk, and then consider SBUX only if it still shows a washout.",
+    "why": "Live prices moved the setups: XLF and IWD sit above their stops, UPS is near its entry, and the fresh scan adds no clean new Financials washout, since the remaining Financials names are correlated with open positions. SPY is still below its 200-day with radar at 56, so new risk stays gated.",
+    "summary": "Hold XLF, IWD and UPS to their stops and targets with no adds. Keep SBUX as the only conditional watch, and take nothing new unless SPY reclaims its 200-day.",
     "watchlist": [
      {
       "symbol": "SBUX",
-      "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1.15:1 stop-to-SMA5 math.",
-      "trigger": "SPY closes above its 200-day and SBUX opens at or below 103 with RSI(2) under 10.",
+      "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1.16:1 stop-to-SMA5 math from 102.75 (ATR 2.62, stop 1.25 ATR).",
+      "trigger": "SPY closes above its 200-day and SBUX opens at or below 103 with RSI(2) under 10. If SPY stays below its 200-day, do nothing.",
       "instrument": "stock",
       "max_dollars": 100,
       "conviction": 2
@@ -1577,24 +1577,26 @@
     "position_plans": [
      {
       "symbol": "XLF",
-      "plan": "Hold. Exit at open on a close below 53.89. Target 56.06. Time exit after 5 days. No adds."
+      "plan": "Hold. Exit at open on a close below 53.89. Target 56.06. Time exit after 5 trading days from entry. No adds."
      },
      {
       "symbol": "IWD",
-      "plan": "Hold. Exit at open on a close below 246.61. Target 255.61. Time exit after 5 days. No adds."
+      "plan": "Hold. Exit at open on a close below 246.61. Target 255.61. Time exit after 5 trading days from entry. No adds."
      },
      {
       "symbol": "UPS",
-      "plan": "Hold. Exit at open on a close below 106.28. Target 114.60. No adds."
+      "plan": "Hold. Exit at open on a close below 106.28. Target 114.60. No adds; the stop is about 3% below the live 109.60."
      }
     ],
     "avoid": [
-     "BLK, RSP, GWW, AAPL, MA: Financials adds while XLF and IWD are open, which means correlated exposure.",
-     "KYMR, CPAY, SN: 16-52% above their 200-day, too extended.",
-     "ETSY, JHX: both bounced 3%+ today, so the washout setups are gone.",
-     "DRI, NSC, LIN, DE, DIS: outside the lean-in sector in a down SPY tape."
+     "SCHD: stopped out 12/11, re-entry is churn, and it is correlated with XLF and IWD.",
+     "BLK, RSP, GWW, AAPL, MA: Financials adds while XLF and IWD are open mean correlated exposure, and MA/AAPL/GWW are too extended or lack a clean washout.",
+     "KYMR, SN, CPAY: 16-52% above their 200-day, too extended.",
+     "DIS: 24.6% above its 200-day and outside the lean-in sector.",
+     "NUE, DE, DRI, LIN, NSC, HST: outside the lean-in sector in a down SPY tape.",
+     "ETSY, JHX: bounced 3%+ on 12/11, so the washout setups are gone."
     ],
-    "brainstorm": "Test whether RSI(2) below 5 works better than below 10 while the radar stays in the warning tier.",
+    "brainstorm": "Test a rule that during warning-tier radar (40-70) a washout needs RSI(2) under 5 instead of 10 before any new entry, to see if it improves the hit rate.",
     "revisions": [
      {
       "at": "2026-12-11T16:40-05:00",
@@ -1608,18 +1610,25 @@
         "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1."
        }
       ]
+     },
+     {
+      "at": "2026-12-14T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "revise",
+      "why": "Live prices moved the setups: XLF and IWD sit above their stops, UPS is near its entry, and the fresh scan adds no clean new Financials washout, since the remaining Financials names are correlated with open positions. SPY is still below its 200-day with radar at 56, so new risk stays gated.",
+      "watch": [
+       {
+        "symbol": "SBUX",
+        "instrument": "stock",
+        "setup": "Consumer Discretionary RSI(2) 0.2 washout, 1.2% above its 200-day, with about 1."
+       }
+      ]
      }
     ],
-    "settled_cash_at_plan": 568.2,
+    "settled_cash_at_plan": 685.93,
     "budgets_clamped": 0
    },
-   "unsettled": [
-    {
-     "amount": 117.73,
-     "settles": "2026-12-14",
-     "note": "sold SCHD"
-    }
-   ],
+   "unsettled": [],
    "focus": {
     "lean_in": [
      "Financials"
@@ -1629,12 +1638,12 @@
      "Health Care",
      "Consumer Staples",
      "Energy",
-     "Broad market / other",
-     "Utilities"
+     "Utilities",
+     "Broad market / other"
     ],
-    "why": "Financials has 7 wins in 9 trades (+12.57), the only clear edge; Consumer Discretionary is 1 win in 2 and not yet a lean-in.",
-    "set_at": "2026-12-11T16:40-05:00",
-    "expires": "2026-12-25"
+    "why": "Financials is still the only clear edge at 7 wins in 9 trades (+12.57). Consumer Discretionary is 1 win in 2 and Communication Services has a single win, so neither is a lean-in yet. The focus expires 12/25 and needs renewing on continued Financials results.",
+    "set_at": "2026-12-14T07:40-05:00",
+    "expires": "2026-12-28"
    },
    "scorecard": [
     {
@@ -3683,27 +3692,35 @@
    },
    "plan": {
     "for_day": "2026-12-14",
-    "made_at": "2026-12-11T16:40-05:00",
-    "session": "After-close review",
+    "made_at": "2026-12-14T07:40-05:00",
+    "session": "Pre-market call",
     "decision": "keep",
-    "why": "Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
-    "summary": "Stand aside again. Trade only if an Industrials name shows up with more than $200M daily dollar volume, at least 1.5x relative volume, and the crash radar drops below 40. Paper-track any qualifying setup so the edge can be measured after slippage.",
+    "why": "The scan has no Industrials names, so the Industrials trigger (over $200M dollar volume, 1.5x relative volume, crash radar under 40) cannot be met. Crash radar is 56 (warning), and Technology, Communication Services and Consumer Discretionary have no edge in my results.",
+    "summary": "Stand aside again. No Industrials name in today's scan qualifies, and the crash radar is in warning territory. Keep paper-tracking the Industrials trigger and stay out of the high-ATR Technology names, where the 0.3% stop is far too tight.",
     "watchlist": [],
     "position_plans": [],
     "avoid": [
-     "Technology: -$2.56 over 65 trades. Semis, megacaps, SPY and QQQ are volatile (ATR 3-13%) and far too wide for a 0.3% stop.",
-     "Consumer Discretionary: -$0.96 over 12 trades. MSFT, AMZN and IWM are weak.",
-     "Communication Services: 42% win rate. GOOGL and GOOG are down 1.2-1.4% on the day.",
-     "Health Care and Financials/AAPL: XLV and AAPL show no clean setup with real volume.",
-     "Stop slippage: recent stops filled at -0.46% to -0.54% against a 0.3% setting, so any entry needs a stop wide enough to absorb slippage."
+     "Technology semis and megacaps (MU, AMD, AVGO, NVDA, SOXX, SPCX, TSM, TSLA, SPY, QQQ): ATR 3-13% against a 0.4% target and 0.3% stop, and Technology is -$2.56 over 65 trades.",
+     "META: global outage news and a +5.8% gap make it unstable for a tight-stop scalp.",
+     "MU: Wedbush cut its price target to $1,200 from $1,400 after a +6.6% day, which raises reversal risk.",
+     "GOOGL and GOOG: down 1.2-1.4% with Communication Services at a 42% win rate.",
+     "MSFT, AMZN and IWM: Consumer Discretionary is -$0.96 over 12 trades.",
+     "XLV, AAPL and LQD: no clean setup with real volume."
     ],
-    "brainstorm": "Test whether a wider stop (about 0.5%) with a 0.6% target and 3 slices gives a better payoff than the current 0.3% stop, since slippage is eating the stop trades. Paper-track only, and do not change live parameters until there are about 40 trades.",
+    "brainstorm": "Paper-track a Consumer Staples opening-range breakout with a wider stop (about 0.5%) and a smaller slice. Staples is 4-for-8 and positive, and a wider stop may absorb the slippage that is hurting the current setup.",
     "revisions": [
      {
       "at": "2026-12-11T16:40-05:00",
       "session": "After-close review",
       "decision": "keep",
       "why": "Nothing in today's scan qualifies. There are no Industrials names, the crash radar is 56 (warning, above the 40 gate), and the Technology-heavy scan has ATRs of 5-13%, too wide for a 0.4% target with a 0.3% stop. Nothing has changed enough to justify switching strategies.",
+      "watch": []
+     },
+     {
+      "at": "2026-12-14T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "keep",
+      "why": "The scan has no Industrials names, so the Industrials trigger (over $200M dollar volume, 1.5x relative volume, crash radar under 40) cannot be met. Crash radar is 56 (warning), and Technology, Communication Services and Consumer Discretionary have no edge in my results.",
       "watch": []
      }
     ],
@@ -3719,9 +3736,9 @@
      "Consumer Discretionary",
      "Communication Services"
     ],
-    "why": "Industrials is the only sector with a clearly positive record (+$1.90 over 10 trades, 50% win rate), though the sample is small. Technology, Consumer Discretionary and Communication Services are the biggest losers. Financials and Staples look good on very small samples, so they are not worth leaning",
-    "set_at": "2026-12-11T16:40-05:00",
-    "expires": "2026-12-25"
+    "why": "Industrials is the only clearly positive sector with a real sample (+$1.90 over 10 trades, 50% win rate), though small. Technology, Consumer Discretionary and Communication Services are the main losers. Financials (2 for 2) and Consumer Staples (+$0.50 over 8) look positive but samples are too small",
+    "set_at": "2026-12-14T07:40-05:00",
+    "expires": "2026-12-28"
    },
    "scorecard": [
     {
