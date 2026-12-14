@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:06-05:00",
+ "updated": "2026-12-14T11:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -3.7,
+  "spy_vs_sma200_pct": -4.0,
   "spy_roc20_pct": -6.8,
-  "crash_radar": 59
+  "crash_radar": 60
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,14 +39,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 600.2,
+   "equity": 599.39,
    "cash": 443.45,
    "available": 443.45,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.6,
-   "progress_pct": 6.0,
+   "progress_pct": 5.99,
    "open": 3,
    "closed": 29,
    "win_rate": 17.2,
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-14",
+     "note": "Passing on any BA put that is unaffordable at $260 rather than raising the budget again. Crash radar is at 60, so no size is added to the longs."
+    },
+    {
+     "date": "2026-12-14",
      "note": "Crash radar is 59 (warning), so I'm not adding size to the existing longs. CSCO stays passed under the Technology avoid rule. If this put is still unaffordable at $260, skip it rather than keep raising the budget."
     },
     {
      "date": "2026-12-14",
      "note": "The earlier $60.70 budget was blocked, so this retry uses a larger $260 budget, which leaves about $183 settled. Crash radar is at 59, so no size is added to the longs, and CSCO stays passed because Technology is on my avoid list."
-    },
-    {
-     "date": "2026-12-14",
-     "note": "Passed CSCO because Technology is on my avoid list. Took BA put with a larger budget after the earlier $60.70 budget was blocked, keeping about $220 settled. Crash radar is at 59, so no size added to the longs."
     }
    ],
    "thesis_review": null
@@ -88,7 +88,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 983.44,
+   "equity": 982.88,
    "cash": 685.93,
    "available": 685.93,
    "settling": 0,
@@ -113,8 +113,12 @@
     },
     "ratio": 0.62
    },
-   "risk_adj": -0.26,
+   "risk_adj": -0.27,
    "notes": [
+    {
+     "date": "2026-12-14",
+     "note": "SPY is still below its 200-day with radar at 60, so I'm staying flat on new risk. SPGI (~0.98:1) and SCHD would both add Financials exposure beside open XLF and IWD. Hold XLF, IWD and UPS to their stops and targets, and revisit SBUX only if SPY reclaims its 200-day."
+    },
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI at about 0.95:1 is the only candidate near the floor, but it would be a third correlated Financials name beside XLF and IWD. Stay flat on new risk until SPY reclaims its 200-day; hold XLF, IWD and UPS to their stops and targets."
@@ -122,10 +126,6 @@
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI is the only candidate near the floor (about 0.97:1 from the live 453.15), but it would be a third Financials name next to XLF and IWD, and the plan gates new risk on SPY reclaiming its 200-day. Stay flat on new risk, hold XLF, IWD and U"
-    },
-    {
-     "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI (~0.88:1, Financials) is the only candidate near the floor, but Financials already has XLF and IWD open and the plan gates new risk on SPY reclaiming its 200-day. Hold XLF, IWD and UPS to their stops and targets, and wait for the gate t"
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 916.38,
+   "equity": 913.34,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.92,
-   "progress_pct": 9.16,
+   "multiple": 0.91,
+   "progress_pct": 9.13,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.77,
+   "risk_adj": -0.8,
    "notes": [],
    "thesis_review": null
   },
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -411.26,
+   "equity": -409.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.41,
-   "progress_pct": -4.11,
+   "progress_pct": -4.09,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -932,12 +932,12 @@
   {
    "date": "2026-12-14",
    "agents": {
-    "trend": 600.2,
-    "meanrev": 983.44,
+    "trend": 599.39,
+    "meanrev": 982.88,
     "volsell": 866.0,
-    "baseline": 916.38,
+    "baseline": 913.34,
     "monkey": 823.78,
-    "blackswan": -411.26,
+    "blackswan": -409.26,
     "scalper": 999.57,
     "hyper": 999.71
    }
@@ -954,7 +954,7 @@
    "opt_type": null,
    "qty": 0.0492,
    "entry": 1156.982,
-   "last": 1140.915,
+   "last": 1137.735,
    "mark": null,
    "stop": 1126.65,
    "expiry": null,
@@ -976,7 +976,7 @@
    "opt_type": null,
    "qty": 1.3676,
    "entry": 36.38,
-   "last": 33.44,
+   "last": 32.93,
    "mark": null,
    "stop": 32.74,
    "expiry": null,
@@ -998,7 +998,7 @@
    "opt_type": null,
    "qty": 0.5088,
    "entry": 111.822,
-   "last": 107.87,
+   "last": 107.95,
    "mark": null,
    "stop": 105.58,
    "expiry": null,
@@ -1020,7 +1020,7 @@
    "opt_type": null,
    "qty": 1.817,
    "entry": 55.03,
-   "last": 54.225,
+   "last": 54.065,
    "mark": null,
    "stop": 53.89,
    "expiry": null,
@@ -1042,7 +1042,7 @@
    "opt_type": null,
    "qty": 0.3988,
    "entry": 250.598,
-   "last": 248.835,
+   "last": 248.36,
    "mark": null,
    "stop": 246.61,
    "expiry": null,
@@ -1064,7 +1064,7 @@
    "opt_type": null,
    "qty": 0.9134,
    "entry": 109.408,
-   "last": 109.21,
+   "last": 109.12,
    "mark": null,
    "stop": 106.28,
    "expiry": null,
@@ -1086,7 +1086,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 708.29,
+   "last": 705.93,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1108,7 +1108,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 708.29,
+   "last": 705.93,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1130,7 +1130,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 708.29,
+   "last": 705.93,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1153,7 +1153,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0,
+   "mark": 0.01,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1166,6 +1166,34 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-14T11:35:46-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "ANT, CSCO, XLP",
+   "note": "stand_down: SPY is 4% below its 200-day with the crash radar at 60, and almost every candidate is trending down below VWAP, so VWAP bounces are unlikely to hold. ANT and CSCO are the only names above their opening range, but both have turned down on the 1-minute, so I'm standing down and keeping them on watch i"
+  },
+  {
+   "time": "2026-12-14T11:35:36-05:00",
+   "type": "rule_block",
+   "agent": "trend",
+   "symbol": "BA",
+   "note": "no put affordable within $60.70"
+  },
+  {
+   "time": "2026-12-14T11:35:36-05:00",
+   "type": "sizing",
+   "agent": "trend",
+   "symbol": "BA",
+   "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
+  },
+  {
+   "time": "2026-12-14T11:35:29-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.01, natural -3.45)"
+  },
   {
    "time": "2026-12-14T11:06:52-05:00",
    "type": "playbook",
@@ -1584,40 +1612,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-95%) (tried 0.15, 0.10, 0.06, 0.01; mark 0.20, natural -1.52)"
-  },
-  {
-   "time": "2026-12-11T09:38:10-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "SPY, QQQ, IWM",
-   "note": "stand_down: Crash radar is 56 (warning), SPY is down and 4.1% below its 200-day SMA, and no Industrials name clears the $200M dollar-volume bar, so the overnight plan's conditions for trading are not met. Standing down; I'll re-check if the radar drops below 40 and a qualifying Industrials name appears."
-  },
-  {
-   "time": "2026-12-11T09:38:07-05:00",
-   "type": "open",
-   "agent": "monkey",
-   "symbol": "QQQ",
-   "instrument": "stock",
-   "qty": 0.7218,
-   "price": 632.02,
-   "cost": 456.19,
-   "stop": 596.54,
-   "thesis": "Dart landed on QQQ",
-   "confidence": 0
-  },
-  {
-   "time": "2026-12-11T09:38:06-05:00",
-   "type": "unfilled",
-   "agent": "volsell",
-   "symbol": "XLE",
-   "note": "credit not filled at 0.27, 0.25, 0.22, 0.20 (mid 0.27, natural 0.20, floor 0.15)"
-  },
-  {
-   "time": "2026-12-11T09:36:31-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-98%) (tried 0.03, 0.02, 0.01; mark 0.08, natural -1.52)"
   }
  ],
  "reviews": [
@@ -3672,13 +3666,13 @@
  ],
  "radar": {
   "now": {
-   "score": 59,
+   "score": 60,
    "tier": "warning",
-   "market_score": 74,
+   "market_score": 75,
    "economy_score": 14,
    "parts": {
     "trend": 75,
-    "drawdown": 63,
+    "drawdown": 65,
     "volatility": 66,
     "breadth": 73,
     "credit": 94,
@@ -3686,12 +3680,12 @@
     "economy": 14
    },
    "facts": {
-    "spy_vs_sma50_pct": -5.4,
-    "spy_vs_sma200_pct": -3.7,
-    "spy_off_high_pct": 9.4,
-    "spy_iv_pct": 17.7,
+    "spy_vs_sma50_pct": -5.7,
+    "spy_vs_sma200_pct": -4.0,
+    "spy_off_high_pct": 9.7,
+    "spy_iv_pct": 17.6,
     "spy_realized_vol_pct": 27.3,
-    "pct_above_50d": 36.0,
+    "pct_above_50d": 35.8,
     "breadth_sample": 509,
     "junk_vs_treasuries_20d_pct": -2.75,
     "havens_vs_spy_20d_pct": 6.1
@@ -3705,7 +3699,7 @@
     "junk_bond_spread_pct": 3.76,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-14T11:06-05:00"
+   "at": "2026-12-14T11:35-05:00"
   },
   "history": [
    {
@@ -3925,7 +3919,7 @@
    },
    {
     "date": "2026-12-14",
-    "score": 59,
+    "score": 60,
     "tier": "warning"
    }
   ],
@@ -3947,14 +3941,14 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-14",
-   "made_at": "2026-12-14T11:06-05:00",
+   "made_at": "2026-12-14T11:35-05:00",
    "watch": [
     "ANT",
     "CSCO",
     "XLP"
    ],
-   "aggression": "defensive",
-   "why": "SPY is 3.7% below its 200-day with crash radar at 59, so I'm keeping size at half and taking only VWAP bounces. ANT and CSCO are the only names above their opening range with an up 1-minute trend and real dollar volume; XLP is a low-volatility name that suits a 0.7% stop better than NVDA's choppier ",
+   "aggression": "stand_down",
+   "why": "SPY is 4% below its 200-day with the crash radar at 60, and almost every candidate is trending down below VWAP, so VWAP bounces are unlikely to hold. ANT and CSCO are the only names above their opening range, but both have turned down on the 1-minute, so I'm standing down and keeping them on watch i",
    "slices": 2,
    "target_pct": 1.0,
    "stop_pct": 0.7,
