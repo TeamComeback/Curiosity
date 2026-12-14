@@ -60,7 +60,7 @@
       "pct_vs_sma200": 155.8
      },
      "sector": "Technology",
-     "last": 33.5,
+     "last": 33.44,
      "high_water": 36.905
     },
     "pos-cb31c9fca7": {
@@ -94,10 +94,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-09",
-     "note": "No candidates and SPY is below its 200-day SMA, so I'm holding ARGX, NTSK, and BAH on their existing stops and keeping settled cash for a fresh 3x-volume breakout."
-    },
     {
      "date": "2026-12-09",
      "note": "No candidates and SPY is below its 200-day SMA. Hold ARGX, NTSK, and BAH on their default stops and keep settled cash for a fresh 3x-volume breakout that fits budget."
@@ -253,6 +249,10 @@
     {
      "date": "2026-12-14",
      "note": "The earlier $60.70 budget was blocked, so this retry uses a larger $260 budget, which leaves about $183 settled. Crash radar is at 59, so no size is added to the longs, and CSCO stays passed because Technology is on my avoid list."
+    },
+    {
+     "date": "2026-12-14",
+     "note": "Crash radar is 59 (warning), so I'm not adding size to the existing longs. CSCO stays passed under the Technology avoid rule. If this put is still unaffordable at $260, skip it rather than keep raising the budget."
     }
    ],
    "last_exits": {
@@ -1298,7 +1298,7 @@
       "pct_vs_sma5": -1.8
      },
      "sector": "Financials",
-     "last": 54.215
+     "last": 54.225
     },
     "pos-eae25bc252": {
      "kind": "stock",
@@ -1318,7 +1318,7 @@
       "pct_vs_sma5": -1.9
      },
      "sector": "Financials",
-     "last": 248.615
+     "last": 248.835
     },
     "pos-32f424aa10": {
      "kind": "stock",
@@ -1349,10 +1349,6 @@
    "peak": 1029.08,
    "max_dd": 0.0633,
    "notes": [
-    {
-     "date": "2026-12-09",
-     "note": "SPY is below its 200-day, so I'm staying flat on new risk. DRI (0.91:1) was the only candidate near the floor and I'm passing it under the game-plan rule. XLY and XEL run to their stops and targets; BNY and BLK are already closed."
-    },
     {
      "date": "2026-12-09",
      "note": "SPY is below its 200-day and no candidate clears the 0.8:1 floor with a lean-in sector. Hold XLY and XEL to their stops and targets. UPS is about 0.8:1 and outside my focus, so pass. JHX and RSP aren't in today's candidates, so their triggers can't be checked."
@@ -1508,6 +1504,10 @@
     {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI is the only candidate near the floor (about 0.97:1 from the live 453.15), but it would be a third Financials name next to XLF and IWD, and the plan gates new risk on SPY reclaiming its 200-day. Stay flat on new risk, hold XLF, IWD and U"
+    },
+    {
+     "date": "2026-12-14",
+     "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI at about 0.95:1 is the only candidate near the floor, but it would be a third correlated Financials name beside XLF and IWD. Stay flat on new risk until SPY reclaims its 200-day; hold XLF, IWD and UPS to their stops and targets."
     }
    ],
    "last_exits": {
@@ -2942,7 +2942,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 708.495
+     "last": 708.29
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2958,7 +2958,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 708.495
+     "last": 708.29
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2974,7 +2974,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 708.495
+     "last": 708.29
     }
    },
    "status": "active",
@@ -3071,7 +3071,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.46,
+     "exit_half_spread": 3.48,
      "peak_mark": 1.09
     }
    },
@@ -3658,18 +3658,17 @@
    ],
    "playbook": {
     "date": "2026-12-14",
-    "made_at": "2026-12-14T11:05-05:00",
+    "made_at": "2026-12-14T11:06-05:00",
     "watch": [
-     "CSCO",
      "ANT",
-     "NVDA",
+     "CSCO",
      "XLP"
     ],
     "aggression": "defensive",
-    "why": "SPY is 3.6% below its 200-day with crash radar at 59 and a down trend, so size stays at half with VWAP bounces only. CSCO and ANT are the only names above their opening range with an up 1-minute trend and real dollar volume; NVDA and XLP stay on for pullback setups.",
+    "why": "SPY is 3.7% below its 200-day with crash radar at 59, so I'm keeping size at half and taking only VWAP bounces. ANT and CSCO are the only names above their opening range with an up 1-minute trend and real dollar volume; XLP is a low-volatility name that suits a 0.7% stop better than NVDA's choppier ",
     "slices": 2,
     "target_pct": 1.0,
-    "stop_pct": 0.6,
+    "stop_pct": 0.7,
     "max_hold_min": 30
    },
    "scalp_day": {
