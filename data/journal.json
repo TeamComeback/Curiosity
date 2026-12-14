@@ -1,30 +1,5 @@
 [
  {
-  "time": "2026-11-20T17:30:15-05:00",
-  "type": "param_change",
-  "agent": "meanrev",
-  "note": "max_hold_days: 5 -> 7 (Five days may be too short for slower reversions, especially with wider stops. Seven days gives trades time to reach the RSI exit instead of leaving as stop-outs or time exits, and it is still a short)"
- },
- {
-  "time": "2026-11-22T22:46:40-05:00",
-  "type": "focus",
-  "agent": "trend",
-  "note": "Leaning into Communication Services; avoiding Financials, Industrials, Broad market / other, Energy, Consumer Discretionary, Consumer Staples, Technology. Communication Services has the scan's clearest cluster of setups that fit the ATR and budget limits, but my record there is one losing trade (-$3.12), so sizing stays small. Financials and Industrials have many scan breakdowns but ATR too large for the budget and negative or untested results. The ot"
- },
- {
-  "time": "2026-11-22T22:46:40-05:00",
-  "type": "plan",
-  "agent": "trend",
-  "note": "Evening check-in: revise. The plan's triggers still hold, but the strategy params now require 3.0x relative volume while the plan says 2.5x, and my scorecard (44% hit rate, -0.23% average pick move) doesn't support loosening the bar. SPY is below its 50- and 200-day averages with crash radar at 46, so I'm tightening confirmation to 3.0x and keeping the Communication Services lean-in small. The fresh scan also no longer sho",
-  "symbol": "IBN, NFLX, DIS"
- },
- {
-  "time": "2026-11-22T22:47:08-05:00",
-  "type": "focus",
-  "agent": "meanrev",
-  "note": "Leaning into no sector; avoiding Technology. Financials is 2-for-2 for +8.21 on a tiny sample, but it now makes up 4 of 10 positions, so lean-in is dropped until the book diversifies; Technology stays avoided at 1-for-3 for -14.20."
- },
- {
   "time": "2026-11-22T22:47:08-05:00",
   "type": "plan",
   "agent": "meanrev",
@@ -6035,5 +6010,33 @@
   "opened": "2026-12-14T10:07:47-05:00",
   "confidence": 3,
   "thesis": "VWAP pullback bounce on XLP: 1.61x volume, +0.23% vs VWAP; target +1.0%, stop -0.6%"
+ },
+ {
+  "time": "2026-12-14T11:05:26-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.48)"
+ },
+ {
+  "time": "2026-12-14T11:05:32-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
+ },
+ {
+  "time": "2026-12-14T11:05:32-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "no put affordable within $60.70"
+ },
+ {
+  "time": "2026-12-14T11:05:42-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "CSCO, ANT, NVDA, XLP",
+  "note": "defensive: SPY is 3.6% below its 200-day with crash radar at 59 and a down trend, so size stays at half with VWAP bounces only. CSCO and ANT are the only names above their opening range with an up 1-minute trend and real dollar volume; NVDA and XLP stay on for pullback setups."
  }
 ]
