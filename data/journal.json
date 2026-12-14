@@ -1,40 +1,5 @@
 [
  {
-  "time": "2026-11-23T09:37:50-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-82%) (tried 0.68, 0.45, 0.23, 0.01; mark 0.73, natural -2.83)"
- },
- {
-  "time": "2026-11-23T09:38:04-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "SPY, IWM, TSLA, MU",
-  "note": "stand_down: Market is broadly red: SPY is down 0.84% with a down 1-minute trend, about 24 of 30 scan names are negative, and the crash radar is at warning (48). The overnight IWM trigger fails on its SPY-down-no-more-than-0.5% condition and the breadth condition, so no new trades until conditions change."
- },
- {
-  "time": "2026-11-23T10:05:05-05:00",
-  "type": "close",
-  "agent": "meanrev",
-  "symbol": "MCO",
-  "qty": 0.2479,
-  "entry": 485.082,
-  "exit": 480.142,
-  "pnl": -1.22,
-  "note": "snap-back (RSI2 66)",
-  "opened": "2026-11-17T13:08:26-05:00",
-  "confidence": 2,
-  "thesis": "MCO RSI(2) 2.8 washout only 3.9% above its 200-day in a calm regime (crash radar 34); live reward-to-risk is about 1.01:1 (484.04 to 503.94 target vs 464.40 stop), just clearing my 1:1 floor, so I'm taking a small starter."
- },
- {
-  "time": "2026-11-23T10:06:27-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-83%) (tried 0.52, 0.35, 0.18, 0.01; mark 0.57, natural -0.79)"
- },
- {
   "time": "2026-11-23T10:07:48-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6024,5 +5989,33 @@
   "agent": "scalper",
   "symbol": "ANT, CSCO, XLP",
   "note": "stand_down: SPY is 4% below its 200-day with the crash radar at 60, and almost every candidate is trending down below VWAP, so VWAP bounces are unlikely to hold. ANT and CSCO are the only names above their opening range, but both have turned down on the 1-minute, so I'm standing down and keeping them on watch i"
+ },
+ {
+  "time": "2026-12-14T12:05:30-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-99%) (tried 0.01; mark 0.03, natural -3.48)"
+ },
+ {
+  "time": "2026-12-14T12:05:37-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
+ },
+ {
+  "time": "2026-12-14T12:05:37-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "BA",
+  "note": "no put affordable within $60.70"
+ },
+ {
+  "time": "2026-12-14T12:05:47-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "ANT, CSCO",
+  "note": "stand_down: SPY is 4.3% below its 200-day with the crash radar at 60 and most candidates below VWAP, so VWAP bounces are unlikely to hold. ANT is the only name with an uptrend, above its opening range, and strong volume, so I'm keeping it on watch for a clean breakout, with CSCO as backup."
  }
 ]
