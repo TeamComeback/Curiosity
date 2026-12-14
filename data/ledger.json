@@ -28371,5 +28371,50 @@
   ],
   "aggression": "stand_down",
   "why": "SPY is 4.5% below its 200-day with crash radar at 61 and most names are below VWAP, so the tape is hostile. ANT is already 2.9% above VWAP after a 10% run, which makes a fresh entry chase-prone with only about 85 minutes left, so I'm standing down and keeping ANT on watch for a clean pullback."
+ },
+ {
+  "time": "2026-12-14T16:40:36-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-15",
+  "decision": "revise",
+  "why": "IWD closed at 246.35, below its 246.61 stop, so the exit is now mandatory at the open rather than a hold. XLF has already been stopped out. UPS (108.58 close) is still above its 106.28 stop, so it stays. SPY is still below its 200-day with crash radar at 62, so I'm keeping the gate and taking no new risk.",
+  "summary": "Exit IWD at the open because it closed below its stop. Hold UPS to its 106.28 stop and 114.60 target. Take no new trades unless SPY closes back above its 200-day; if it does, SPGI is the Financials washout to consider.",
+  "watchlist": [
+   {
+    "symbol": "SPGI",
+    "setup": "Financials RSI(2) 3.0 washout, 3.9% above its 200-day. Close 446.55, SMA5 464.17, ATR 10.66. Stop about 1.25 ATR below entry (~433), target SMA5 (~464), roughly 1.3:1.",
+    "trigger": "SPY closes above its 200-day, then SPGI opens at or below 447 with RSI(2) under 10 and the 1.3:1 math still intact. If SPY stays below its 200-day, do nothing.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-14T16:40:45-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-15",
+  "decision": "revise",
+  "why": "Today's only trade (XLP, +0.05% on a time limit) adds little evidence, but Consumer Staples now has a positive record (+$0.57 over 9 trades, 56% win rate). Consumer Staples is also the one defensive sector in a crash-radar warning (62), so I'm adding it to the lean-in list. Technology is still the largest loser and its ATRs are far too high for a 0.4% target and 0.3% stop.",
+  "summary": "Stand aside unless a Consumer Staples or Industrials name shows a clean VWAP pullback or opening-range breakout with at least 1.5x relative volume and a low ATR. Stay out of high-ATR Technology and the megacaps, and keep the 0.4% target and 0.3% stop unchanged.",
+  "watchlist": []
+ },
+ {
+  "time": "2026-12-14T16:40:45-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "lean_in": [
+   "Industrials",
+   "Consumer Staples"
+  ],
+  "avoid": [
+   "Technology",
+   "Consumer Discretionary"
+  ],
+  "why": "Industrials is the best sector with a real sample (+$1.90 over 10 trades, 50% win rate). Consumer Staples has a 56% win rate and +$0.57 over 9 trades, and is the defensive sector during a crash-radar warning. Technology (-$2.56 over 65) and Consumer Discretionary (-$0.96 over 12) are the main losers",
+  "expires": "2026-12-28"
  }
 ]
