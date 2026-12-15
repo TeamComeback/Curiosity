@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:35-05:00",
+ "updated": "2026-12-15T12:05-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -5.5,
+  "spy_vs_sma200_pct": -5.6,
   "spy_roc20_pct": -7.5,
-  "crash_radar": 64
+  "crash_radar": 65
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-15",
+     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
+    },
+    {
+     "date": "2026-12-15",
      "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely costs $700+ per contract, more than the $488 available, and raising the budget would break the normal-risk rule. Crash radar is 64 with SPY in a downtrend, so keep settled cash for a cleaner breakdown that fits."
     },
     {
      "date": "2026-12-15",
      "note": "Passed USAR (no put fits a normal budget) and IJR (an ATM 30-60 DTE put is roughly $350+ per contract, about 35-40% of equity, with only marginal 3.4x volume in a warning-band radar of 64). Keep settled cash for a cleaner breakdown."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "Passed IJR put: a $130 ETF put at 30-60 DTE likely costs more than the budget, and its 3.0x volume is only marginal. Keep per-trade premium near normal risk size and skip setups that need a larger budget."
     }
    ],
    "thesis_review": null
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. SCHD (1.26:1 live, Financials) is the closest candidate, but I'm passing and staying flat until SPY closes back above its 200-day. Re-check TRV first, then SCHD and SPGI."
+    },
+    {
+     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. TRV (about 1.27:1 live) and SCHD are the best Financials washouts; re-check them only after SPY closes back above its 200-day."
     },
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. Re-check TRV (1.28:1 live), SCHD, and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so my no-new-risk gate holds. No open positions. Re-check TRV and SPGI only after SPY closes back above its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 899.08,
+   "equity": 898.36,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.9,
-   "progress_pct": 8.99,
+   "progress_pct": 8.98,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.93,
+   "risk_adj": -0.94,
    "notes": [],
    "thesis_review": null
   },
@@ -948,7 +948,7 @@
     "trend": 596.91,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 899.08,
+    "baseline": 898.36,
     "monkey": 823.78,
     "blackswan": -411.26,
     "scalper": 999.57,
@@ -967,7 +967,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 694.845,
+   "last": 694.29,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -989,7 +989,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 694.845,
+   "last": 694.29,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1011,7 +1011,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 694.845,
+   "last": 694.29,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1047,6 +1047,20 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-15T12:05:40-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "NET, ORCL, AVGO, META, AMD",
+   "note": "defensive: SPY is still in a downtrend with crash radar at 65, so I'm keeping size small, but NET (above its opening range and 3.8% over VWAP), ORCL, AVGO, META and AMD are the only names with clean 1-minute uptrends and real volume. Defensive mode lets us take VWAP bounces at half size in those leaders while "
+  },
+  {
+   "time": "2026-12-15T12:05:27-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.55)"
+  },
   {
    "time": "2026-12-15T11:35:39-05:00",
    "type": "playbook",
@@ -1496,26 +1510,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.52)"
-  },
-  {
-   "time": "2026-12-14T10:07:47-05:00",
-   "type": "open",
-   "agent": "scalper",
-   "symbol": "XLP",
-   "instrument": "stock",
-   "qty": 2.7941,
-   "price": 89.436421,
-   "cost": 249.89,
-   "stop": 88.89,
-   "thesis": "VWAP pullback bounce on XLP: 1.61x volume, +0.23% vs VWAP; target +1.0%, stop -0.6%",
-   "confidence": 3
-  },
-  {
-   "time": "2026-12-14T10:05:42-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "MU, AMD, CSCO, AMZN, XLP",
-   "note": "defensive: Crash radar is at warning (59) and SPY is 3.4% below its 200-day average, so I'm keeping size at half and limiting trades to VWAP bounces and clean breakouts in names with real volume. MU, AMD, and CSCO are trending above their opening ranges, and I'm widening the stop to 0.6% and the target to 1.0%"
   }
  ],
  "reviews": [
@@ -3627,7 +3621,7 @@
  ],
  "radar": {
   "now": {
-   "score": 64,
+   "score": 65,
    "tier": "warning",
    "market_score": 81,
    "economy_score": 15,
@@ -3635,18 +3629,18 @@
     "trend": 75,
     "drawdown": 74,
     "volatility": 67,
-    "breadth": 86,
+    "breadth": 88,
     "credit": 100,
     "safety": 83,
     "economy": 15
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.0,
-    "spy_vs_sma200_pct": -5.5,
-    "spy_off_high_pct": 11.1,
-    "spy_iv_pct": 19.7,
+    "spy_vs_sma50_pct": -7.1,
+    "spy_vs_sma200_pct": -5.6,
+    "spy_off_high_pct": 11.2,
+    "spy_iv_pct": 19.5,
     "spy_realized_vol_pct": 27.4,
-    "pct_above_50d": 30.6,
+    "pct_above_50d": 29.8,
     "breadth_sample": 506,
     "junk_vs_treasuries_20d_pct": -3.25,
     "havens_vs_spy_20d_pct": 6.6
@@ -3660,7 +3654,7 @@
     "junk_bond_spread_pct": 3.8,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-15T11:35-05:00"
+   "at": "2026-12-15T12:05-05:00"
   },
   "history": [
    {
@@ -3885,7 +3879,7 @@
    },
    {
     "date": "2026-12-15",
-    "score": 64,
+    "score": 65,
     "tier": "warning"
    }
   ],
@@ -3907,15 +3901,16 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-15",
-   "made_at": "2026-12-15T11:35-05:00",
+   "made_at": "2026-12-15T12:05-05:00",
    "watch": [
-    "SPY",
     "NET",
     "ORCL",
-    "ANT"
+    "AVGO",
+    "META",
+    "AMD"
    ],
-   "aggression": "stand_down",
-   "why": "SPY is 5.5% below its 200-day average with a falling 20-day rate of change and crash radar at 64, and most names are below VWAP on down 1-minute trends. NET, ORCL and ANT are the only names with a possible VWAP setup, so I'm standing down and watching them in case the tape stabilizes.",
+   "aggression": "defensive",
+   "why": "SPY is still in a downtrend with crash radar at 65, so I'm keeping size small, but NET (above its opening range and 3.8% over VWAP), ORCL, AVGO, META and AMD are the only names with clean 1-minute uptrends and real volume. Defensive mode lets us take VWAP bounces at half size in those leaders while ",
    "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,

@@ -27,10 +27,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Passed on ADBE put: a 30-60 DTE ~0.5-delta put on a ~$201 stock likely costs well above the $405 available, and the prior $56.90 budget was too small. Holding ARGX, NTSK, and BAH on default stops; wait for a 3x-volume breakdown or breakout whose option premium fits the cash on hand."
-    },
-    {
-     "date": "2026-12-10",
      "note": "Passed on ADBE put: a 30-60 DTE ~0.5-delta put on a ~$201 stock likely costs roughly $900+, above the $405 available. Hold ARGX, NTSK, and BAH on default stops; wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
     },
     {
@@ -184,6 +180,10 @@
     {
      "date": "2026-12-15",
      "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely costs $700+ per contract, more than the $488 available, and raising the budget would break the normal-risk rule. Crash radar is 64 with SPY in a downtrend, so keep settled cash for a cleaner breakdown that fits."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
     }
    ],
    "last_exits": {
@@ -1235,10 +1235,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Taking a small Financials washout is allowed when the live ratio clears 0.8:1; refresh the ratio from the live price before dismissing a candidate from earlier notes."
-    },
-    {
-     "date": "2026-12-10",
      "note": "Skipped XLF (candidate 0) because the position is already held and a third Financials add would stack correlated risk. Keep total Financials exposure small while SPY is below its 200-day."
     },
     {
@@ -1392,6 +1388,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. TRV (about 1.27:1 live) and SCHD are the best Financials washouts; re-check them only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. SCHD (1.26:1 live, Financials) is the closest candidate, but I'm passing and staying flat until SPY closes back above its 200-day. Re-check TRV first, then SCHD and SPGI."
     }
    ],
    "last_exits": {
@@ -2870,7 +2870,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 694.845
+     "last": 694.29
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2886,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.845
+     "last": 694.29
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.845
+     "last": 694.29
     }
    },
    "status": "active",
@@ -3574,15 +3574,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
-    "made_at": "2026-12-15T11:35-05:00",
+    "made_at": "2026-12-15T12:05-05:00",
     "watch": [
-     "SPY",
      "NET",
      "ORCL",
-     "ANT"
+     "AVGO",
+     "META",
+     "AMD"
     ],
-    "aggression": "stand_down",
-    "why": "SPY is 5.5% below its 200-day average with a falling 20-day rate of change and crash radar at 64, and most names are below VWAP on down 1-minute trends. NET, ORCL and ANT are the only names with a possible VWAP setup, so I'm standing down and watching them in case the tape stabilizes.",
+    "aggression": "defensive",
+    "why": "SPY is still in a downtrend with crash radar at 65, so I'm keeping size small, but NET (above its opening range and 3.8% over VWAP), ORCL, AVGO, META and AMD are the only names with clean 1-minute uptrends and real volume. Defensive mode lets us take VWAP bounces at half size in those leaders while ",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
