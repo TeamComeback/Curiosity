@@ -10,7 +10,9 @@
  },
  "entries": {
   "date": "2026-12-15",
-  "counts": {}
+  "counts": {
+   "scalper": 1
+  }
  },
  "agents": {
   "trend": {
@@ -1235,10 +1237,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "SPY is below its 200-day with crash radar at 47. SBUX clears 0.8:1 on paper (about 1.09:1) but sits outside the Financials lean-in and the tape is weak, so I'm staying flat on new risk and holding SCHD, XLF, IWD and UPS to their stops and targets."
-    },
-    {
-     "date": "2026-12-10",
      "note": "SPY is below its 200-day at crash radar 47 with four starter positions already open. The only lean-in Financials setups (XLF, SCHD, IWD) are already held, so I'm staying flat on new risk and letting the open positions run to their stops and targets."
     },
     {
@@ -1392,6 +1390,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.9%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-6.0%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2870,7 +2872,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 692.27
+     "last": 691.52
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2886,7 +2888,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.27
+     "last": 691.52
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2902,7 +2904,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.27
+     "last": 691.52
     }
    },
    "status": "active",
@@ -2973,7 +2975,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0,
+     "mark": 0.0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2993,7 +2995,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.5,
+     "exit_half_spread": 3.45,
      "peak_mark": 1.09
     }
    },
@@ -3504,9 +3506,32 @@
    ]
   },
   "scalper": {
-   "cash": 999.57,
+   "cash": 749.69,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-9dc36e9697": {
+     "kind": "stock",
+     "symbol": "ANT",
+     "qty": 1.9363,
+     "entry": 129.05,
+     "cost": 249.88,
+     "play": "scalp",
+     "direction": "long",
+     "stop": 128.66,
+     "atr": 0,
+     "opened": "2026-12-15T14:03:57-05:00",
+     "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%",
+     "confidence": 3,
+     "signals": {},
+     "sector": "Broad market / other",
+     "setup": "VWAP pullback bounce",
+     "target_pct": 0.5,
+     "stop_pct": 0.3,
+     "max_hold_min": 25,
+     "last": 129.115,
+     "peak_gain": 0.05036807438976165
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3574,15 +3599,15 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
-    "made_at": "2026-12-15T13:35-05:00",
+    "made_at": "2026-12-15T14:05-05:00",
     "watch": [
+     "NET",
      "ORCL",
-     "MU",
      "ANT",
      "AMD"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm keeping size at half and taking only VWAP bounces. ORCL is the cleanest leader, above its opening range and VWAP with an uptrend, and MU and ANT are holding above VWAP; AMD is above VWAP but its 1-minute tren",
+    "why": "SPY is still weak with crash radar at 65, so I'm keeping half size and taking only VWAP bounces. NET is the strongest leader (above its opening range, +3.6% vs VWAP, up on 1-minute), ORCL is up 6.2% on the day, and ANT is already open and holding above VWAP; AMD is above VWAP but its 1-minute trend ",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
@@ -3594,7 +3619,8 @@
     "low_volume_skips": [
      "ORCL",
      "MU",
-     "IWM"
+     "IWM",
+     "ANT"
     ]
    },
    "plan": {

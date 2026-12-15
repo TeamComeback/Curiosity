@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:35-05:00",
+ "updated": "2026-12-15T14:05-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -5.9,
+  "spy_vs_sma200_pct": -6.0,
   "spy_roc20_pct": -7.5,
   "crash_radar": 65
  },
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-6.0%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.9%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     },
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. Stay flat and re-check Financials washouts (TRV, SCHD, SPGI) only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.6%) with the radar at 64, so the no-new-risk gate holds. Re-check TRV (about 1.16:1 live), SCHD, and SPGI only after SPY closes back above its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 895.76,
+   "equity": 894.8,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.9,
-   "progress_pct": 8.96,
+   "multiple": 0.89,
+   "progress_pct": 8.95,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.96,
+   "risk_adj": -0.97,
    "notes": [],
    "thesis_review": null
   },
@@ -295,15 +295,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 999.57,
-   "cash": 999.57,
-   "available": 999.57,
+   "equity": 999.7,
+   "cash": 749.69,
+   "available": 749.69,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
    "progress_pct": 10.0,
-   "open": 0,
+   "open": 1,
    "closed": 114,
    "win_rate": 45.6,
    "max_dd_pct": 1.0,
@@ -948,10 +948,10 @@
     "trend": 596.91,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 895.76,
+    "baseline": 894.8,
     "monkey": 823.78,
     "blackswan": -411.26,
-    "scalper": 999.57,
+    "scalper": 999.7,
     "hyper": 999.71
    }
   }
@@ -967,7 +967,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 692.27,
+   "last": 691.52,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -989,7 +989,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 692.27,
+   "last": 691.52,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1011,7 +1011,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 692.27,
+   "last": 691.52,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1034,7 +1034,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0,
+   "mark": 0.0,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1044,9 +1044,65 @@
    "realized": null,
    "play": "weak_stock",
    "width": 5.0
+  },
+  {
+   "agent": "scalper",
+   "position_id": "pos-9dc36e9697",
+   "kind": "stock",
+   "symbol": "ANT",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 1.9363,
+   "entry": 129.05,
+   "last": 129.115,
+   "mark": null,
+   "stop": 128.66,
+   "expiry": null,
+   "opened": "2026-12-15T14:03:57-05:00",
+   "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%",
+   "confidence": 3,
+   "cost": 249.88,
+   "realized": null,
+   "play": "scalp",
+   "width": null
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-15T14:05:39-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "NET, ORCL, ANT, AMD",
+   "note": "defensive: SPY is still weak with crash radar at 65, so I'm keeping half size and taking only VWAP bounces. NET is the strongest leader (above its opening range, +3.6% vs VWAP, up on 1-minute), ORCL is up 6.2% on the day, and ANT is already open and holding above VWAP; AMD is above VWAP but its 1-minute trend "
+  },
+  {
+   "time": "2026-12-15T14:05:29-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.45)"
+  },
+  {
+   "time": "2026-12-15T14:03:57-05:00",
+   "type": "open",
+   "agent": "scalper",
+   "symbol": "ANT",
+   "instrument": "stock",
+   "qty": 1.9363,
+   "price": 129.05,
+   "cost": 249.88,
+   "stop": 128.66,
+   "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%",
+   "confidence": 3
+  },
+  {
+   "time": "2026-12-15T14:01:54-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "ANT",
+   "note": "VWAP pullback bounce skipped: 1.18x volume < 1.5x"
+  },
   {
    "time": "2026-12-15T13:35:38-05:00",
    "type": "playbook",
@@ -1475,34 +1531,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-100%) (tried 0.01; mark 0.01, natural -3.45)"
-  },
-  {
-   "time": "2026-12-14T11:06:52-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "ANT, CSCO, XLP",
-   "note": "defensive: SPY is 3.7% below its 200-day with crash radar at 59, so I'm keeping size at half and taking only VWAP bounces. ANT and CSCO are the only names above their opening range with an up 1-minute trend and real dollar volume; XLP is a low-volatility name that suits a 0.7% stop better than NVDA's choppier "
-  },
-  {
-   "time": "2026-12-14T11:06:42-05:00",
-   "type": "rule_block",
-   "agent": "trend",
-   "symbol": "BA",
-   "note": "no put affordable within $60.70"
-  },
-  {
-   "time": "2026-12-14T11:06:42-05:00",
-   "type": "sizing",
-   "agent": "trend",
-   "symbol": "BA",
-   "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
-  },
-  {
-   "time": "2026-12-14T11:06:35-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.53)"
   }
  ],
  "reviews": [
@@ -3620,20 +3648,20 @@
    "economy_score": 15,
    "parts": {
     "trend": 75,
-    "drawdown": 76,
+    "drawdown": 77,
     "volatility": 67,
-    "breadth": 88,
+    "breadth": 90,
     "credit": 100,
     "safety": 83,
     "economy": 15
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.4,
-    "spy_vs_sma200_pct": -5.9,
-    "spy_off_high_pct": 11.4,
-    "spy_iv_pct": 19.5,
+    "spy_vs_sma50_pct": -7.5,
+    "spy_vs_sma200_pct": -6.0,
+    "spy_off_high_pct": 11.5,
+    "spy_iv_pct": 19.9,
     "spy_realized_vol_pct": 27.4,
-    "pct_above_50d": 29.6,
+    "pct_above_50d": 29.1,
     "breadth_sample": 506,
     "junk_vs_treasuries_20d_pct": -3.25,
     "havens_vs_spy_20d_pct": 6.6
@@ -3647,7 +3675,7 @@
     "junk_bond_spread_pct": 3.8,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-15T13:35-05:00"
+   "at": "2026-12-15T14:05-05:00"
   },
   "history": [
    {
@@ -3887,22 +3915,22 @@
   }
  },
  "compliance_today": {
-  "approved": 0,
+  "approved": 1,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
    "date": "2026-12-15",
-   "made_at": "2026-12-15T13:35-05:00",
+   "made_at": "2026-12-15T14:05-05:00",
    "watch": [
+    "NET",
     "ORCL",
-    "MU",
     "ANT",
     "AMD"
    ],
    "aggression": "defensive",
-   "why": "SPY is still in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm keeping size at half and taking only VWAP bounces. ORCL is the cleanest leader, above its opening range and VWAP with an uptrend, and MU and ANT are holding above VWAP; AMD is above VWAP but its 1-minute tren",
+   "why": "SPY is still weak with crash radar at 65, so I'm keeping half size and taking only VWAP bounces. NET is the strongest leader (above its opening range, +3.6% vs VWAP, up on 1-minute), ORCL is up 6.2% on the day, and ANT is already open and holding above VWAP; AMD is above VWAP but its 1-minute trend ",
    "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,

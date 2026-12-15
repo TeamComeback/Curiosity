@@ -1,40 +1,5 @@
 [
  {
-  "time": "2026-11-24T09:35:09-05:00",
-  "type": "close",
-  "agent": "meanrev",
-  "symbol": "UTHR",
-  "qty": 0.1628,
-  "entry": 554.12,
-  "exit": 565.258,
-  "pnl": 1.81,
-  "note": "snap-back (RSI2 77)",
-  "opened": "2026-11-20T11:08:06-05:00",
-  "confidence": 2,
-  "thesis": "UTHR RSI(2) 0.7 washout 2.4% above its 200-day, now at 552.55 and under the game-plan trigger of 562; stop 529.38 to target 572.17 is about 0.85:1, clearing the 0.8:1 floor. The stop is 4.2% away, so risk is about $3.80 on a $90 starter."
- },
- {
-  "time": "2026-11-24T09:35:30-05:00",
-  "type": "exit_unfilled",
-  "agent": "meanrev",
-  "symbol": "PYPL",
-  "note": "snap-back (RSI2 59)"
- },
- {
-  "time": "2026-11-24T09:36:53-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-71%) (tried 0.92, 0.61, 0.31, 0.01; mark 0.97, natural -1.42)"
- },
- {
-  "time": "2026-11-24T09:38:15-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-96%) (tried 0.10, 0.07, 0.04, 0.01; mark 0.15, natural -3.75)"
- },
- {
   "time": "2026-11-24T09:38:25-05:00",
   "type": "open",
   "agent": "monkey",
@@ -6028,5 +5993,39 @@
   "agent": "scalper",
   "symbol": "ORCL, MU, ANT, AMD",
   "note": "defensive: SPY is still in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm keeping size at half and taking only VWAP bounces. ORCL is the cleanest leader, above its opening range and VWAP with an uptrend, and MU and ANT are holding above VWAP; AMD is above VWAP but its 1-minute tren"
+ },
+ {
+  "time": "2026-12-15T14:01:54-05:00",
+  "type": "skip",
+  "agent": "scalper",
+  "symbol": "ANT",
+  "note": "VWAP pullback bounce skipped: 1.18x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-15T14:03:57-05:00",
+  "type": "open",
+  "agent": "scalper",
+  "symbol": "ANT",
+  "instrument": "stock",
+  "qty": 1.9363,
+  "price": 129.05,
+  "cost": 249.88,
+  "stop": 128.66,
+  "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-15T14:05:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.45)"
+ },
+ {
+  "time": "2026-12-15T14:05:39-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "NET, ORCL, ANT, AMD",
+  "note": "defensive: SPY is still weak with crash radar at 65, so I'm keeping half size and taking only VWAP bounces. NET is the strongest leader (above its opening range, +3.6% vs VWAP, up on 1-minute), ORCL is up 6.2% on the day, and ANT is already open and holding above VWAP; AMD is above VWAP but its 1-minute trend "
  }
 ]
