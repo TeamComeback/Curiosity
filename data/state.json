@@ -27,10 +27,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Passing on ADBE: a 30-60 DTE ~0.5-delta put on a ~$202 stock likely costs roughly $900+, which the $405 available can't cover, and retrying at the full budget would spend nearly all remaining cash on one Consumer Staples-labeled name where the firm is 0-for-2. Holding ARGX, NTSK, and BAH on their de"
-    },
-    {
-     "date": "2026-12-10",
      "note": "Passed on ADBE put: a 30-60 DTE ~0.5-delta put on a ~$201 stock likely costs well above the $405 available, and the prior $56.90 budget was too small. Holding ARGX, NTSK, and BAH on default stops; wait for a 3x-volume breakdown or breakout whose option premium fits the cash on hand."
     },
     {
@@ -184,6 +180,10 @@
     {
      "date": "2026-12-15",
      "note": "Passed USAR (no put fits a normal budget) and IJR (an ATM 30-60 DTE put is roughly $350+ per contract, about 35-40% of equity, with only marginal 3.4x volume in a warning-band radar of 64). Keep settled cash for a cleaner breakdown."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely costs $700+ per contract, more than the $488 available, and raising the budget would break the normal-risk rule. Crash radar is 64 with SPY in a downtrend, so keep settled cash for a cleaner breakdown that fits."
     }
    ],
    "last_exits": {
@@ -1235,10 +1235,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "SPY is still below its 200-day with crash radar at 46. No candidate clears the 0.8:1 floor inside Financials: XLF is about 0.75:1 and SCHD is already held. ECL (about 0.89:1, 8.9% extended, Materials) is outside the lean-in sector. Stay flat on new risk and hold XLY and SCHD to their stops and targe"
-    },
-    {
-     "date": "2026-12-10",
      "note": "Taking a small Financials washout is allowed when the live ratio clears 0.8:1; refresh the ratio from the live price before dismissing a candidate from earlier notes."
     },
     {
@@ -1392,6 +1388,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. Re-check TRV (1.28:1 live), SCHD, and SPGI only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. TRV (about 1.27:1 live) and SCHD are the best Financials washouts; re-check them only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2870,7 +2870,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 694.105
+     "last": 694.845
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2886,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.105
+     "last": 694.845
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.105
+     "last": 694.845
     }
    },
    "status": "active",
@@ -2973,7 +2973,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.0,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -2993,7 +2993,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.45,
+     "exit_half_spread": 3.5,
      "peak_mark": 1.09
     }
    },
@@ -3574,14 +3574,15 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
-    "made_at": "2026-12-15T11:05-05:00",
+    "made_at": "2026-12-15T11:35-05:00",
     "watch": [
+     "SPY",
      "NET",
      "ORCL",
      "ANT"
     ],
     "aggression": "stand_down",
-    "why": "SPY is 5.6% below its 200-day average with a falling 20-day rate of change and crash radar at 65, and most candidates are below VWAP on down 1-minute trends. NET (above its opening range) and ORCL are the only names with a possible VWAP reclaim, so I'm standing down and watching them in case the mar",
+    "why": "SPY is 5.5% below its 200-day average with a falling 20-day rate of change and crash radar at 64, and most names are below VWAP on down 1-minute trends. NET, ORCL and ANT are the only names with a possible VWAP setup, so I'm standing down and watching them in case the tape stabilizes.",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
