@@ -1235,10 +1235,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Skipped XLF (candidate 0) because the position is already held and a third Financials add would stack correlated risk. Keep total Financials exposure small while SPY is below its 200-day."
-    },
-    {
-     "date": "2026-12-10",
      "note": "SPY is still below its 200-day with crash radar at 47. The only Financials candidate, XLF, is already held, and adding would stack correlated risk. Other candidates are outside the lean-in sector or too extended. Stay flat on new risk and hold SCHD, XLF and IWD to their stops and targets."
     },
     {
@@ -1392,6 +1388,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. SCHD (1.26:1 live, Financials) is the closest candidate, but I'm passing and staying flat until SPY closes back above its 200-day. Re-check TRV first, then SCHD and SPGI."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (-5.8%) with crash radar at 65, so the no-new-risk gate holds. SCHD (about 1.37:1 at 33.14) and TRV are the candidates; re-check them only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2870,7 +2870,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 694.29
+     "last": 692.36
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2886,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.29
+     "last": 692.36
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 694.29
+     "last": 692.36
     }
    },
    "status": "active",
@@ -3574,16 +3574,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
-    "made_at": "2026-12-15T12:05-05:00",
+    "made_at": "2026-12-15T12:35-05:00",
     "watch": [
-     "NET",
      "ORCL",
-     "AVGO",
-     "META",
-     "AMD"
+     "NET",
+     "AMD",
+     "MU",
+     "ANT"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a downtrend with crash radar at 65, so I'm keeping size small, but NET (above its opening range and 3.8% over VWAP), ORCL, AVGO, META and AMD are the only names with clean 1-minute uptrends and real volume. Defensive mode lets us take VWAP bounces at half size in those leaders while ",
+    "why": "SPY is still in a downtrend with crash radar at 65, so size stays at half on VWAP bounces only. ORCL is the cleanest leader (above its opening range, uptrend, 6.5% up on $162M volume), and NET and AMD are secondary, but NET is 4.2% over VWAP and may be too extended to chase.",
     "slices": 2,
     "target_pct": 0.5,
     "stop_pct": 0.3,
