@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:05-05:00",
+ "updated": "2026-12-15T15:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -5.7,
+  "spy_vs_sma200_pct": -5.9,
   "spy_roc20_pct": -7.5,
   "crash_radar": 65
  },
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-15",
+     "note": "SPY is still 5.9% below its 200-day with crash radar at 65, so the no-new-risk gate holds. No positions are open (IWD and UPS already closed). Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
      "note": "SPY is still 5.7% below its 200-day with radar at 65, so the no-new-risk gate holds. Stay flat; SCHD (about 1.3:1) and TRV wait for a SPY close back above its 200-day."
     },
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.7%) with radar at 65, so the no-new-risk gate holds. Stay flat. The only clean candidate, SCHD (about 1.3:1), waits for SPY to close back above its 200-day, and TRV is the first Financials entry on the watchlist."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-6.0%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 897.73,
+   "equity": 895.85,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.9,
-   "progress_pct": 8.98,
+   "progress_pct": 8.96,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.94,
+   "risk_adj": -0.96,
    "notes": [],
    "thesis_review": null
   },
@@ -948,7 +948,7 @@
     "trend": 596.91,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 897.73,
+    "baseline": 895.85,
     "monkey": 823.78,
     "blackswan": -411.26,
     "scalper": 1001.02,
@@ -967,7 +967,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 693.8,
+   "last": 692.34,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -989,7 +989,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 693.8,
+   "last": 692.34,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1011,7 +1011,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 693.8,
+   "last": 692.34,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1034,7 +1034,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.0,
+   "mark": 0,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1047,6 +1047,13 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-15T15:35:28-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.55)"
+  },
   {
    "time": "2026-12-15T15:05:40-05:00",
    "type": "playbook",
@@ -1509,13 +1516,6 @@
    "agent": "trend",
    "symbol": "BA",
    "note": "$260.00 -> $60.70: capped at 20% of the firm; half size while win rate 5/29 is under 30%"
-  },
-  {
-   "time": "2026-12-14T12:05:30-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-99%) (tried 0.01; mark 0.03, natural -3.48)"
   }
  ],
  "reviews": [
@@ -3633,7 +3633,7 @@
    "economy_score": 15,
    "parts": {
     "trend": 75,
-    "drawdown": 75,
+    "drawdown": 76,
     "volatility": 67,
     "breadth": 87,
     "credit": 100,
@@ -3641,10 +3641,10 @@
     "economy": 15
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.2,
-    "spy_vs_sma200_pct": -5.7,
-    "spy_off_high_pct": 11.2,
-    "spy_iv_pct": 19.7,
+    "spy_vs_sma50_pct": -7.4,
+    "spy_vs_sma200_pct": -5.9,
+    "spy_off_high_pct": 11.4,
+    "spy_iv_pct": 19.2,
     "spy_realized_vol_pct": 27.4,
     "pct_above_50d": 30.0,
     "breadth_sample": 506,
@@ -3660,7 +3660,7 @@
     "junk_bond_spread_pct": 3.8,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-15T15:05-05:00"
+   "at": "2026-12-15T15:35-05:00"
   },
   "history": [
    {
@@ -3907,14 +3907,14 @@
  "playbooks": {
   "scalper": {
    "date": "2026-12-15",
-   "made_at": "2026-12-15T15:05-05:00",
+   "made_at": "2026-12-15T15:35-05:00",
    "watch": [
     "NET",
     "ORCL",
     "AMD"
    ],
    "aggression": "stand_down",
-   "why": "Only about 45 minutes remain before the 3:50 flatten, and SPY is in a downtrend, 5.7% below its 200-day average, with crash radar at 65. A new 20-minute scalp has little room to work before the forced exit, so I'm standing down and keeping NET, ORCL, and AMD on watch in case a clean VWAP bounce appe",
+   "why": "Only about 15 minutes remain before the 3:50 flatten, which is not enough room for a new scalp to play out. SPY is in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm standing down and keeping NET, ORCL, and AMD on watch for the open.",
    "slices": 2,
    "target_pct": 0.5,
    "stop_pct": 0.3,
