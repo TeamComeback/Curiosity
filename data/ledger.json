@@ -28505,5 +28505,86 @@
     "conviction": 1
    }
   ]
+ },
+ {
+  "time": "2026-12-15T09:35:09-05:00",
+  "type": "trade_closed",
+  "agent": "trend",
+  "position_id": "pos-360ea7ac3b",
+  "symbol": "ARGX",
+  "underlying": "ARGX",
+  "sector": "Health Care",
+  "instrument": "stock",
+  "entry": 1156.982,
+  "exit": 1124.342,
+  "pnl": -1.6,
+  "return_pct": -2.8,
+  "opened": "2026-12-02T10:07:57-05:00",
+  "why_entered": "ARGX cleared its 40-day breakout level of 1003.53 on 6.9x relative volume with ROC20 +13%, and the 1099.12 stop (2 ATR, about 4.9% below the price) caps the loss at roughly $12 on this size. The entry is extended about 15% above the breakout level, so I'm sizing small and keeping about $319 settled for a Communication Services trigger.",
+  "why_exited": "trailing stop on underlying"
+ },
+ {
+  "time": "2026-12-15T09:35:10-05:00",
+  "type": "trade_closed",
+  "agent": "trend",
+  "position_id": "pos-cb31c9fca7",
+  "symbol": "BAH",
+  "underlying": "BAH",
+  "sector": "Real Estate",
+  "instrument": "stock",
+  "entry": 111.822,
+  "exit": 105.156,
+  "pnl": -3.4,
+  "return_pct": -6.0,
+  "opened": "2026-12-08T10:36:35-05:00",
+  "why_entered": "BAH broke above its 40-day level of 107.31 on 3.2x relative volume with ROC20 +24% and 46% above its 200-day SMA; the 105.58 stop is about 5.6% below entry, so the risk is roughly $10 at this size, and I'm keeping about $280 settled for the ARGX and NTSK follow-through.",
+  "why_exited": "trailing stop on underlying"
+ },
+ {
+  "time": "2026-12-15T09:35:11-05:00",
+  "type": "trade_closed",
+  "agent": "meanrev",
+  "position_id": "pos-eae25bc252",
+  "symbol": "IWD",
+  "underlying": "IWD",
+  "sector": "Financials",
+  "instrument": "stock",
+  "entry": 250.598,
+  "exit": 245.382,
+  "pnl": -2.08,
+  "return_pct": -2.1,
+  "opened": "2026-12-10T13:05:44-05:00",
+  "why_entered": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF.",
+  "why_exited": "stop loss (underlying)"
+ },
+ {
+  "time": "2026-12-15T09:35:12-05:00",
+  "type": "trade_closed",
+  "agent": "meanrev",
+  "position_id": "pos-32f424aa10",
+  "symbol": "UPS",
+  "underlying": "UPS",
+  "sector": "Materials",
+  "instrument": "stock",
+  "entry": 109.408,
+  "exit": 109.256,
+  "pnl": -0.14,
+  "return_pct": -0.1,
+  "opened": "2026-12-10T14:35:40-05:00",
+  "why_entered": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+  "why_exited": "time stop"
+ },
+ {
+  "time": "2026-12-15T09:35:43-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "ORCL",
+   "IWM",
+   "XLE",
+   "SPY"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is in a downtrend with a crash-radar warning of 63, so I'm limiting this to VWAP bounces at half size. ORCL is the only clear leader (above its opening range, +2.8% vs VWAP), and IWM and XLE are the cleanest relative-strength names if the broad market stabilizes."
  }
 ]
