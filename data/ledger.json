@@ -28737,5 +28737,57 @@
   ],
   "aggression": "stand_down",
   "why": "Only about 45 minutes remain before the 3:50 flatten, and SPY is in a downtrend, 5.7% below its 200-day average, with crash radar at 65. A new 20-minute scalp has little room to work before the forced exit, so I'm standing down and keeping NET, ORCL, and AMD on watch in case a clean VWAP bounce appe"
+ },
+ {
+  "time": "2026-12-15T16:40:29-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-16",
+  "decision": "revise",
+  "why": "IWD and UPS are already closed, so the pre-market position plans are stale. Fresh-scan TRV (close 372.7, ATR 7.45) is about 2 points below my notes, which pushes its stop-to-target math to roughly 1.3:1 rather than 1.8:1. SPY is still 6.4% below its 200-day with radar at 66, so the no-new-risk gate holds.",
+  "summary": "Stay flat while SPY is below its 200-day (currently -6.4%, radar 66). If SPY closes back above, consider at most $100 starters in Financials only at the trigger prices below, with stops about 1.25 ATR under entry. Otherwise do nothing.",
+  "watchlist": [
+   {
+    "symbol": "TRV",
+    "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.81, ATR 7.45. Stop about 9.3 below entry (~363.4), target SMA5 (~384.8), roughly 1.3:1 at 372.7.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below about 373 with RSI(2) under 10. Skip above 373, where the reward-to-risk falls under 1.3:1.",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "SPGI",
+    "setup": "Financials RSI(2) washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 456.32, ATR 10.75. Stop about 13.4 below entry (~425.9), target SMA5 (~456.3), roughly 1.3:1.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if SPGI opens at or below about 440 with RSI(2) under 10. Skip if the reward-to-risk drops below 1.3:1.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "SCHD",
+    "setup": "Financials RSI(2) 1.1 washout, 1.7% above its 200-day, ATR 0.53, close 33.62 (from the pre-market notes; not in the fresh scan, so re-verify before acting).",
+    "trigger": "Only after SPY closes above its 200-day and SCHD holds above its 200-day. Re-verify RSI(2) and the stop level at the open. Skip if the stop level is breached.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-15T16:40:37-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-16",
+  "decision": "keep",
+  "why": "Today's only trade (ANT, +$1.45) was a small win, but the market is still weak: SPY is -7.9% below its 50-day average, the crash radar is at 66 (warning), and IWM fell 1.66% with no setup. Nothing in the scan gives a clean, volume-backed entry, so the stand-aside plan still holds.",
+  "summary": "Stand aside by default. Trade only IWM, and only if it reclaims VWAP after a shallow pullback on at least 1.5x relative volume while SPY holds its early-session low. Keep the 0.4% target, 0.3% stop and 45-minute hold. Skip Technology and Consumer Discretionary names.",
+  "watchlist": [
+   {
+    "symbol": "IWM",
+    "setup": "VWAP reclaim after a shallow pullback, Industrials proxy",
+    "trigger": "Price reclaims VWAP with at least 1.5x relative volume, and SPY does not break its early-session low",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]
