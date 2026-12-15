@@ -1,25 +1,5 @@
 [
  {
-  "time": "2026-11-24T09:38:25-05:00",
-  "type": "open",
-  "agent": "monkey",
-  "symbol": "FISV",
-  "instrument": "stock",
-  "qty": 3.3815,
-  "price": 57.98,
-  "cost": 196.06,
-  "stop": 52.7,
-  "thesis": "Dart landed on FISV",
-  "confidence": 0
- },
- {
-  "time": "2026-11-24T09:38:28-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "IWM, SPY, XLF",
-  "note": "stand_down: Most scan names are red (about 20 of 30) with SPY down 2.6% vs its 200-day SMA, a 20-day ROC of -5.6%, and crash radar at 49 (warning). The overnight IWM trigger requires fewer than half the names red, so it fails and no new trades should be taken. I'm keeping IWM, SPY, and XLF on watch in case brea"
- },
- {
   "time": "2026-11-24T10:05:10-05:00",
   "type": "close",
   "agent": "meanrev",
@@ -6027,5 +6007,26 @@
   "agent": "scalper",
   "symbol": "NET, ORCL, ANT, AMD",
   "note": "defensive: SPY is still weak with crash radar at 65, so I'm keeping half size and taking only VWAP bounces. NET is the strongest leader (above its opening range, +3.6% vs VWAP, up on 1-minute), ORCL is up 6.2% on the day, and ANT is already open and holding above VWAP; AMD is above VWAP but its 1-minute trend "
+ },
+ {
+  "time": "2026-12-15T14:27:58-05:00",
+  "type": "close",
+  "agent": "scalper",
+  "symbol": "ANT",
+  "qty": 1.9363,
+  "entry": 129.05,
+  "exit": 129.8,
+  "pnl": 1.45,
+  "note": "target hit (+0.60%)",
+  "opened": "2026-12-15T14:03:57-05:00",
+  "confidence": 3,
+  "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%"
+ },
+ {
+  "time": "2026-12-15T14:35:29-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.45)"
  }
 ]
