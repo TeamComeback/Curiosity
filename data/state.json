@@ -27,10 +27,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Picked BAC over ONON because both breakdowns are marginal on volume (about 3x), and BAC's Financials setup is the cleaner fit for the stop distance; keep premium budgets sized to real 30-60 DTE costs."
-    },
-    {
-     "date": "2026-12-10",
      "note": "Passing on ADBE: a 30-60 DTE ~0.5-delta put on a ~$202 stock costs well over the $405 available, and the Consumer Staples label doesn't fit a Tech name. Holding ARGX, NTSK, and BAH on their default stops and waiting for a 3x-volume breakout or breakdown that fits the budget."
     },
     {
@@ -184,6 +180,10 @@
     {
      "date": "2026-12-14",
      "note": "No candidates and no game plan with SPY below its 200-day SMA and crash radar at 61. Hold ARGX and BAH on default stops, add no size, and pass on any setup that only fits by raising the budget."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Passed IJR put: a $130 ETF put at 30-60 DTE likely costs more than the budget, and its 3.0x volume is only marginal. Keep per-trade premium near normal risk size and skip setups that need a larger budget."
     }
    ],
    "last_exits": {
@@ -1235,10 +1235,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "SPY is below its 200-day with crash radar at 46, and no candidate clears the 0.8:1 floor with a sector edge (XLF is about 0.69:1, and SBUX, UPS, CPAY and XEL are out). Hold XLY and SCHD to their stops and targets, and keep JHX on watch."
-    },
-    {
-     "date": "2026-12-10",
      "note": "SPY is below its 200-day with crash radar at 46, so no new entries. XLF is about 0.72:1 and fails the 0.8:1 floor. ECL is about 0.98:1 but outside the lean-in sector and 8.6% extended in a down tape. Hold XLY and SCHD to their stops and targets, and keep JHX on watch."
     },
     {
@@ -1392,6 +1388,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-4.7%) with radar at 63, so no new risk. SCHD at about 0.82:1 is marginal and fails my own gate, so I'm passing. Re-check Financials washouts (TRV, SPGI, SCHD) only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-15",
+     "note": "SPY is still below its 200-day (radar 63), so my no-new-risk gate holds. Passing on SCHD (~0.97:1), SPGI, and MAR. Re-check TRV and SPGI at the open only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2870,7 +2870,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 700.71
+     "last": 697.63
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2886,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 700.71
+     "last": 697.63
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 700.71
+     "last": 697.63
     }
    },
    "status": "active",
@@ -3574,19 +3574,18 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
-    "made_at": "2026-12-15T09:35-05:00",
+    "made_at": "2026-12-15T10:05-05:00",
     "watch": [
      "ORCL",
-     "IWM",
-     "XLE",
-     "SPY"
+     "ANT",
+     "NET"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a downtrend with a crash-radar warning of 63, so I'm limiting this to VWAP bounces at half size. ORCL is the only clear leader (above its opening range, +2.8% vs VWAP), and IWM and XLE are the cleanest relative-strength names if the broad market stabilizes.",
-    "slices": 3,
-    "target_pct": 0.4,
+    "why": "SPY is still in a downtrend with the crash radar at 63, so I'm keeping size small and trading only the names holding up: ORCL and ANT are up and trending above VWAP, and NET is trending up. Fewer slices and a slightly wider target keep the trades selective while the broad market is weak.",
+    "slices": 2,
+    "target_pct": 0.5,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 25
    },
    "scalp_day": {
     "date": "2026-12-15",
