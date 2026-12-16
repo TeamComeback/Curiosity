@@ -59,10 +59,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "HBAN put is already open (filled at 11:06), so the candidate is a duplicate. Don't resubmit blocked duplicates. Hold ARGX, NTSK, BAH, and HBAN on default stops and keep settled cash for a clean breakout."
-    },
-    {
-     "date": "2026-12-11",
      "note": "HBAN put is already filled, so candidate 0 is a duplicate and I'm not resubmitting it. Holding ARGX, NTSK, BAH, and HBAN on default stops with about $361 settled for a clean high-volume breakout while crash radar is at 54."
     },
     {
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed the only candidate, CSTE: at $0.17 the 0.37 breakdown level is far above price, so the setup is stale and its puts are likely illiquid. Holding STLA put to its 3.06 underlying stop and keeping settled cash for a fresh breakdown or breakout."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Passed CSTE again: at $0.185 the 0.37 breakdown level is far above price, so the setup is stale and its puts are likely illiquid. Hold the STLA put to its 3.06 underlying stop and wait for a fresh 40-day breakdown or breakout with 3x+ volume that fits a normal premium budget."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with crash radar at 59, so I'm staying flat on new risk. SCHD re-entry after a 12/11 stop is churn and correlated with XLF/IWD, GWW (~0.73:1) and DRI (~0.41:1) fail the 0.8:1 floor, and holding XLF, IWD and UPS to their stops and targets."
-    },
-    {
-     "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI (~0.88:1, Financials) is the only candidate near the floor, but Financials already has XLF and IWD open and the plan gates new risk on SPY reclaiming its 200-day. Hold XLF, IWD and UPS to their stops and targets, and wait for the gate t"
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "SPY is 5.1% below its 200-day with radar at 65, so the no-new-risk gate holds. TRV's trigger requires SPY to close back above its 200-day first. Stay flat and re-check TRV at or below 373 only after that."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate holds: SPY is 5.2% below its 200-day with radar at 65, so no new risk. TRV and SPGI wait for SPY to close back above its 200-day, then their triggers."
     }
    ],
    "last_exits": {
@@ -2886,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 697.93
+     "last": 697.15
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 697.93
+     "last": 697.15
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2918,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 697.93
+     "last": 697.15
     }
    },
    "status": "active",
@@ -2951,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.285
+     "last": 41.415
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2968,7 +2968,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 206.88
+     "last": 209.64
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2985,7 +2985,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 26.88
+     "last": 26.9
     }
    },
    "status": "active",
@@ -3061,7 +3061,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.61,
+     "exit_half_spread": 1.655,
      "peak_mark": 1.09
     }
    },
@@ -3643,15 +3643,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T15:05-05:00",
+    "made_at": "2026-12-16T15:35-05:00",
     "watch": [
-     "SPY",
      "IWM",
-     "MU",
-     "AAPL"
+     "SPY",
+     "MU"
     ],
     "aggression": "stand_down",
-    "why": "With about 45 minutes until the 3:50 flat, the crash radar at 65, and SPY 5.1% below its 200-day SMA, the remaining window is too short and too risky for new longs. Standing down keeps the account intact, and I'll revisit at the next update if a clean VWAP reclaim appears in the strongest names.",
+    "why": "It is 3:35 PM with about 15 minutes before the 3:50 flat, so a 25-minute hold cannot finish inside the window. SPY is down, 5.2% below its 200-day SMA, and crash radar is at 65, so I'm staying flat and will reassess tomorrow's open.",
     "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
