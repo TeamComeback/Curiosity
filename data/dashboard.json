@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:35-05:00",
+ "updated": "2026-12-16T11:05-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,7 +10,7 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -6.1,
+  "spy_vs_sma200_pct": -6.3,
   "spy_roc20_pct": -7.0,
   "crash_radar": 66
  },
@@ -39,14 +39,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 591.91,
+   "equity": 578.91,
    "cash": 546.91,
    "available": 546.91,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.59,
-   "progress_pct": 5.92,
+   "multiple": 0.58,
+   "progress_pct": 5.79,
    "open": 1,
    "closed": 32,
    "win_rate": 15.6,
@@ -64,8 +64,12 @@
     },
     "ratio": 2.1
    },
-   "risk_adj": -0.69,
+   "risk_adj": -0.72,
    "notes": [
+    {
+     "date": "2026-12-16",
+     "note": "Skipped CSTE (sub-$1 penny, illiquid puts) and the second STLA put (duplicate exposure to the open STLA put); in a warning-band radar, take only breakdowns that fit a normal budget."
+    },
     {
      "date": "2026-12-16",
      "note": "Skip CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE put likely costs over $300, too much of equity in a warning-band radar). Keep per-trade premium near normal risk size, and retry a blocked order only with a different budget or instrument."
@@ -73,10 +77,6 @@
     {
      "date": "2026-12-16",
      "note": "Passed CSTE (sub-$1 penny stock, puts unlikely to be liquid or fit), TFC and IEFA (ATM 30-60 DTE puts likely exceed a normal budget). Only take breakdowns that fit normal risk size."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
     }
    ],
    "thesis_review": null
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-16",
+     "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66. Stay flat; TRV and SPGI wait for SPY to close back above its 200-day and their own triggers."
+    },
+    {
+     "date": "2026-12-16",
      "note": "SPY is 6.1% below its 200-day with crash radar at 66, so the no-new-risk gate holds. Stay flat; re-check TRV and SPGI only after SPY closes back above its 200-day."
     },
     {
      "date": "2026-12-16",
      "note": "SPY is 6.3% below its 200-day with crash radar at 67, so the no-new-risk gate holds. Stay flat; TRV (only at or below 373 with RSI(2) under 10) and SPGI (only at or below 438) wait for SPY to close back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
-     "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 893.18,
+   "equity": 891.38,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.89,
-   "progress_pct": 8.93,
+   "progress_pct": 8.91,
    "open": 3,
    "closed": 0,
    "win_rate": null,
-   "max_dd_pct": 10.9,
+   "max_dd_pct": 11.0,
    "win_loss": null,
-   "risk_adj": -0.98,
+   "risk_adj": -0.99,
    "notes": [],
    "thesis_review": null
   },
@@ -210,15 +210,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 821.17,
-   "cash": 364.4,
-   "available": 364.4,
+   "equity": 813.44,
+   "cash": 249.96,
+   "available": 249.96,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.82,
-   "progress_pct": 8.21,
-   "open": 2,
+   "multiple": 0.81,
+   "progress_pct": 8.13,
+   "open": 3,
    "closed": 16,
    "win_rate": 50.0,
    "max_dd_pct": 19.3,
@@ -235,7 +235,7 @@
     },
     "ratio": 0.21
    },
-   "risk_adj": -0.93,
+   "risk_adj": -0.97,
    "notes": [],
    "thesis_review": null
   },
@@ -958,11 +958,11 @@
   {
    "date": "2026-12-16",
    "agents": {
-    "trend": 591.91,
+    "trend": 578.91,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 893.18,
-    "monkey": 821.17,
+    "baseline": 891.38,
+    "monkey": 813.44,
     "blackswan": -411.26,
     "scalper": 1001.02,
     "hyper": 999.71
@@ -981,7 +981,7 @@
    "qty": 1,
    "entry": 0.45,
    "last": null,
-   "mark": 0.45,
+   "mark": 0.32,
    "stop": 3.06,
    "expiry": "2027-01-15",
    "opened": "2026-12-16T10:35:37-05:00",
@@ -1002,7 +1002,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 690.26,
+   "last": 688.865,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1024,7 +1024,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 690.26,
+   "last": 688.865,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1046,7 +1046,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 690.26,
+   "last": 688.865,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1068,7 +1068,7 @@
    "opt_type": null,
    "qty": 5.7041,
    "entry": 40.64,
-   "last": 40.28,
+   "last": 39.905,
    "mark": null,
    "stop": 34.49,
    "expiry": null,
@@ -1090,7 +1090,7 @@
    "opt_type": null,
    "qty": 1.0879,
    "entry": 209.18,
-   "last": 208.67,
+   "last": 203.51,
    "mark": null,
    "stop": 173.98,
    "expiry": null,
@@ -1098,6 +1098,28 @@
    "thesis": "Dart landed on OKTA",
    "confidence": 0,
    "cost": 227.57,
+   "realized": null,
+   "play": null,
+   "width": null
+  },
+  {
+   "agent": "monkey",
+   "position_id": "pos-67e6711da0",
+   "kind": "stock",
+   "symbol": "PFF",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 4.2957,
+   "entry": 26.64,
+   "last": 26.645,
+   "mark": null,
+   "stop": 26.01,
+   "expiry": null,
+   "opened": "2026-12-16T11:05:37-05:00",
+   "thesis": "Dart landed on PFF",
+   "confidence": 0,
+   "cost": 114.44,
    "realized": null,
    "play": null,
    "width": null
@@ -1126,6 +1148,47 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-16T11:05:41-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "XLV, XLF, BAC",
+   "note": "defensive: SPY is still in a downtrend below VWAP with crash radar at 66, but XLV, XLF and BAC are the only names trending up above their opening ranges or VWAP, so I'm allowing VWAP bounces at half size on those three only. Everything else stays off-limits."
+  },
+  {
+   "time": "2026-12-16T11:05:37-05:00",
+   "type": "open",
+   "agent": "monkey",
+   "symbol": "PFF",
+   "instrument": "stock",
+   "qty": 4.2957,
+   "price": 26.64,
+   "cost": 114.44,
+   "stop": 26.01,
+   "thesis": "Dart landed on PFF",
+   "confidence": 0
+  },
+  {
+   "time": "2026-12-16T11:05:31-05:00",
+   "type": "rule_block",
+   "agent": "trend",
+   "symbol": "NVDL",
+   "note": "no put affordable within $59.69"
+  },
+  {
+   "time": "2026-12-16T11:05:31-05:00",
+   "type": "sizing",
+   "agent": "trend",
+   "symbol": "NVDL",
+   "note": "$120.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+  },
+  {
+   "time": "2026-12-16T11:05:25-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.74)"
+  },
   {
    "time": "2026-12-16T10:35:45-05:00",
    "type": "playbook",
@@ -1535,55 +1598,6 @@
    "agent": "trend",
    "symbol": "USAR",
    "note": "$90.00 -> $45.00: half size while win rate 5/32 is under 30%"
-  },
-  {
-   "time": "2026-12-15T10:05:27-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.45)"
-  },
-  {
-   "time": "2026-12-15T09:35:43-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "ORCL, IWM, XLE, SPY",
-   "note": "defensive: SPY is in a downtrend with a crash-radar warning of 63, so I'm limiting this to VWAP bounces at half size. ORCL is the only clear leader (above its opening range, +2.8% vs VWAP), and IWM and XLE are the cleanest relative-strength names if the broad market stabilizes."
-  },
-  {
-   "time": "2026-12-15T09:35:34-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.45)"
-  },
-  {
-   "time": "2026-12-15T09:35:12-05:00",
-   "type": "close",
-   "agent": "meanrev",
-   "symbol": "UPS",
-   "qty": 0.9134,
-   "entry": 109.408,
-   "exit": 109.256,
-   "pnl": -0.14,
-   "note": "time stop",
-   "opened": "2026-12-10T14:35:40-05:00",
-   "confidence": 2,
-   "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold."
-  },
-  {
-   "time": "2026-12-15T09:35:11-05:00",
-   "type": "close",
-   "agent": "meanrev",
-   "symbol": "IWD",
-   "qty": 0.3988,
-   "entry": 250.598,
-   "exit": 245.382,
-   "pnl": -2.08,
-   "note": "stop loss (underlying)",
-   "opened": "2026-12-10T13:05:44-05:00",
-   "confidence": 2,
-   "thesis": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF."
   }
  ],
  "reviews": [
@@ -3732,20 +3746,20 @@
    "economy_score": 14,
    "parts": {
     "trend": 75,
-    "drawdown": 78,
+    "drawdown": 79,
     "volatility": 65,
-    "breadth": 98,
+    "breadth": 96,
     "credit": 99,
     "safety": 86,
     "economy": 14
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.4,
-    "spy_vs_sma200_pct": -6.1,
-    "spy_off_high_pct": 11.7,
-    "spy_iv_pct": 19.9,
+    "spy_vs_sma50_pct": -7.6,
+    "spy_vs_sma200_pct": -6.3,
+    "spy_off_high_pct": 11.9,
+    "spy_iv_pct": 20.1,
     "spy_realized_vol_pct": 27.0,
-    "pct_above_50d": 25.8,
+    "pct_above_50d": 26.4,
     "breadth_sample": 511,
     "junk_vs_treasuries_20d_pct": -2.97,
     "havens_vs_spy_20d_pct": 6.9
@@ -3759,7 +3773,7 @@
     "junk_bond_spread_pct": 3.85,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-16T10:35-05:00"
+   "at": "2026-12-16T11:05-05:00"
   },
   "history": [
    {
@@ -4004,21 +4018,21 @@
   }
  },
  "compliance_today": {
-  "approved": 5,
+  "approved": 6,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
    "date": "2026-12-16",
-   "made_at": "2026-12-16T10:35-05:00",
+   "made_at": "2026-12-16T11:05-05:00",
    "watch": [
     "XLV",
     "XLF",
     "BAC"
    ],
-   "aggression": "stand_down",
-   "why": "SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes.",
+   "aggression": "defensive",
+   "why": "SPY is still in a downtrend below VWAP with crash radar at 66, but XLV, XLF and BAC are the only names trending up above their opening ranges or VWAP, so I'm allowing VWAP bounces at half size on those three only. Everything else stays off-limits.",
    "slices": 3,
    "target_pct": 0.4,
    "stop_pct": 0.3,

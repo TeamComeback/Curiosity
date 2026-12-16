@@ -1,47 +1,5 @@
 [
  {
-  "time": "2026-11-24T12:36:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-99%) (tried 0.01; mark 0.03, natural -3.86)"
- },
- {
-  "time": "2026-11-24T12:51:26-05:00",
-  "type": "close",
-  "agent": "scalper",
-  "symbol": "SPY",
-  "qty": 0.1742,
-  "entry": 718.202,
-  "exit": 718.478,
-  "pnl": 0.05,
-  "note": "gave back a +0.33% gain: out at breakeven",
-  "opened": "2026-11-24T12:11:15-05:00",
-  "confidence": 3,
-  "thesis": "VWAP pullback bounce on SPY: 1.88x volume, +0.31% vs VWAP; target +0.4%, stop -0.3%"
- },
- {
-  "time": "2026-11-24T13:06:29-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-70%) (tried 0.93, 0.62, 0.31, 0.01; mark 0.98, natural -1.42)"
- },
- {
-  "time": "2026-11-24T13:07:53-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-98%) (tried 0.05, 0.04, 0.02, 0.01; mark 0.10, natural -3.78)"
- },
- {
-  "time": "2026-11-24T13:08:08-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "IWM, XLV, XLP",
-  "note": "stand_down: Crash radar is at warning (47), SPY is down on the 1-minute trend and 1.9% below its 200-day, and most scan names are red, which fails the overnight IWM breadth condition, so no new trades. IWM, XLV and XLP are kept on watch in case breadth improves later."
- },
- {
   "time": "2026-11-24T13:36:30-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -5997,5 +5955,46 @@
   "agent": "scalper",
   "symbol": "XLV, XLF, BAC",
   "note": "stand_down: SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes."
+ },
+ {
+  "time": "2026-12-16T11:05:25-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.74)"
+ },
+ {
+  "time": "2026-12-16T11:05:31-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "NVDL",
+  "note": "$120.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-16T11:05:31-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "NVDL",
+  "note": "no put affordable within $59.69"
+ },
+ {
+  "time": "2026-12-16T11:05:37-05:00",
+  "type": "open",
+  "agent": "monkey",
+  "symbol": "PFF",
+  "instrument": "stock",
+  "qty": 4.2957,
+  "price": 26.64,
+  "cost": 114.44,
+  "stop": 26.01,
+  "thesis": "Dart landed on PFF",
+  "confidence": 0
+ },
+ {
+  "time": "2026-12-16T11:05:41-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "XLV, XLF, BAC",
+  "note": "defensive: SPY is still in a downtrend below VWAP with crash radar at 66, but XLV, XLF and BAC are the only names trending up above their opening ranges or VWAP, so I'm allowing VWAP bounces at half size on those three only. Everything else stays off-limits."
  }
 ]

@@ -11,7 +11,7 @@
  "entries": {
   "date": "2026-12-16",
   "counts": {
-   "monkey": 2,
+   "monkey": 3,
    "trend": 1
   }
  },
@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.45,
+     "mark": 0.32,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -44,7 +44,9 @@
       "pct_vs_sma50": -31.4,
       "pct_vs_sma200": -52.8
      },
-     "sector": "Broad market / other"
+     "sector": "Broad market / other",
+     "low_water": 2.74,
+     "exit_half_spread": 0.025
     }
    },
    "status": "active",
@@ -55,10 +57,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-10",
-     "note": "Broad market/other has been a costly bucket (2 wins in 11 trades), so keep put budgets small and skip any setup whose premium doesn't fit settled cash."
-    },
     {
      "date": "2026-12-10",
      "note": "Broad market/other is my weakest bucket, so I'm sizing this put to the premium rather than the full stop distance, and I'm passing on ADBE because a ~$200 stock's 30-60 DTE put can't fit the cash."
@@ -214,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Skip CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE put likely costs over $300, too much of equity in a warning-band radar). Keep per-trade premium near normal risk size, and retry a blocked order only with a different budget or instrument."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Skipped CSTE (sub-$1 penny, illiquid puts) and the second STLA put (duplicate exposure to the open STLA put); in a warning-band radar, take only breakdowns that fit a normal budget."
     }
    ],
    "last_exits": {
@@ -1254,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "SPY is 3.5% below its 200-day with crash radar at 54 (warning). SCHD was just stopped out and CPAY is 19.7% extended with a sub-0.8:1 ratio, so no new entries. Hold XLF, IWD and UPS to their stops and targets; new risk waits for SPY to reclaim its 200-day."
-    },
-    {
-     "date": "2026-12-11",
      "note": "SPY is below its 200-day in a warning-tier radar (54). The only Financials candidates are already held or just stopped out, and CPAY is about 19% extended with a sub-0.8:1 ratio. Stay flat on new risk and hold XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
     },
     {
@@ -1411,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "SPY is 6.1% below its 200-day with crash radar at 66, so the no-new-risk gate holds. Stay flat; re-check TRV and SPGI only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66. Stay flat; TRV and SPGI wait for SPY to close back above its 200-day and their own triggers."
     }
    ],
    "last_exits": {
@@ -2884,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 690.26
+     "last": 688.865
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2900,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 690.26
+     "last": 688.865
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2916,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 690.26
+     "last": 688.865
     }
    },
    "status": "active",
@@ -2925,13 +2927,13 @@
    "closed": 0,
    "wins": 0,
    "peak": 1001.41,
-   "max_dd": 0.1094,
+   "max_dd": 0.1099,
    "notes": [],
    "last_exits": {},
    "unsettled": []
   },
   "monkey": {
-   "cash": 364.4,
+   "cash": 249.96,
    "reserved": 0.0,
    "positions": {
     "pos-90b608e192": {
@@ -2949,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.28
+     "last": 39.905
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2966,7 +2968,24 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 208.67
+     "last": 203.51
+    },
+    "pos-67e6711da0": {
+     "kind": "stock",
+     "symbol": "PFF",
+     "qty": 4.2957,
+     "entry": 26.64,
+     "cost": 114.44,
+     "hold_days": 6,
+     "direction": "long",
+     "stop": 26.01,
+     "atr": 0.317,
+     "opened": "2026-12-16T11:05:37-05:00",
+     "thesis": "Dart landed on PFF",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Technology",
+     "last": 26.645
     }
    },
    "status": "active",
@@ -3624,14 +3643,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T10:35-05:00",
+    "made_at": "2026-12-16T11:05-05:00",
     "watch": [
      "XLV",
      "XLF",
      "BAC"
     ],
-    "aggression": "stand_down",
-    "why": "SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes.",
+    "aggression": "defensive",
+    "why": "SPY is still in a downtrend below VWAP with crash radar at 66, but XLV, XLF and BAC are the only names trending up above their opening ranges or VWAP, so I'm allowing VWAP bounces at half size on those three only. Everything else stays off-limits.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
