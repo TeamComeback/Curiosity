@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-11-24T10:36:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.01, natural -3.83)"
- },
- {
-  "time": "2026-11-24T11:05:08-05:00",
-  "type": "close",
-  "agent": "volsell",
-  "symbol": "TLT",
-  "qty": 1,
-  "entry": 0.18,
-  "exit": 0.07,
-  "pnl": 5.5,
-  "note": "profit target (65% of credit)",
-  "opened": "2026-11-19T11:38:13-05:00",
-  "confidence": 2,
-  "thesis": "TLT 78/77 bull put at 0.18 credit with IV/RV 1.23 and crash radar calm at 40; one contract risks $82 max loss, and I'm overriding my self-imposed Real Estate avoid list for a small test because passing on sector labels has left the firm with zero trades."
- },
- {
   "time": "2026-11-24T11:06:32-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6004,6 +5983,20 @@
   "type": "plan",
   "agent": "scalper",
   "note": "Evening check-in: keep. Nothing in the new data changes the thesis: the sector evidence still favors Industrials and Staples over Technology, and the crash radar at 66 argues for staying small. Today's only trade (ANT) was a small win, and IWM's -1.66% drop only reinforces the stand-aside default.",
+  "symbol": "IWM"
+ },
+ {
+  "time": "2026-12-16T07:40:15-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "Pre-market call: revise. The fresh scan confirms TRV's washout (RSI(2) 0.8, close 372.7) but SPY is still 6.4% below its 200-day with radar at 66, so the no-new-risk gate still holds. SPGI closed at 439.34, above its 438 entry trigger. SCHD is absent from today's fresh scan, so its data is stale and I'm dropping it.",
+  "symbol": "TRV, SPGI"
+ },
+ {
+  "time": "2026-12-16T07:40:24-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "Pre-market call: revise. The plan's core logic still holds: the edge is roughly zero across about 115 trades (total P&L about +$1.02, or under $0.01 per trade), and the crash radar has moved to warning (66) with SPY 7.9% below its 50-day average. I'm cutting the IWM size in half to reflect that stress and keeping the setup as the only candidate.",
   "symbol": "IWM"
  }
 ]

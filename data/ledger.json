@@ -28841,5 +28841,50 @@
     "conviction": 1
    }
   ]
+ },
+ {
+  "time": "2026-12-16T07:40:15-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-16",
+  "decision": "revise",
+  "why": "The fresh scan confirms TRV's washout (RSI(2) 0.8, close 372.7) but SPY is still 6.4% below its 200-day with radar at 66, so the no-new-risk gate still holds. SPGI closed at 439.34, above its 438 entry trigger. SCHD is absent from today's fresh scan, so its data is stale and I'm dropping it.",
+  "summary": "Stay flat. No entries until SPY closes back above its 200-day. If it does, consider only a $100 TRV starter if it opens at or below 373 with RSI(2) under 10, and an SPGI starter only if it opens at or below 438 with RSI(2) under 10.",
+  "watchlist": [
+   {
+    "symbol": "TRV",
+    "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.81, ATR 7.45. Stop about 9.3 below entry (~363.4), target SMA5 (~384.8), about 1.27:1 at 373.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373.",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "SPGI",
+    "setup": "Financials RSI(2) 1.7 washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 456.32, ATR 10.75. Reward-to-risk is only about 1.27:1 at the close, so it needs a lower entry.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if SPGI opens at or below 438 with RSI(2) under 10 (stop about 424.6, about 1.37:1). Skip above 438.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-16T07:40:24-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-16",
+  "decision": "revise",
+  "why": "The plan's core logic still holds: the edge is roughly zero across about 115 trades (total P&L about +$1.02, or under $0.01 per trade), and the crash radar has moved to warning (66) with SPY 7.9% below its 50-day average. I'm cutting the IWM size in half to reflect that stress and keeping the setup as the only candidate.",
+  "summary": "Stand aside by default. The only candidate is IWM, a VWAP reclaim after a shallow pullback on at least 1.5x relative volume, with SPY not breaking its early-session low. Use the 0.4% target, 0.3% stop and 45-minute hold, and cap the trade at $50.",
+  "watchlist": [
+   {
+    "symbol": "IWM",
+    "setup": "VWAP reclaim after a shallow pullback (Industrials proxy), entries only with rel volume of at least 1.5x (1.9x+ preferred)",
+    "trigger": "Price reclaims VWAP from a shallow pullback with at least 1.5x relative volume, and SPY holds above its early-session low",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]

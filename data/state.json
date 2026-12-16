@@ -1441,32 +1441,24 @@
    },
    "plan": {
     "for_day": "2026-12-16",
-    "made_at": "2026-12-15T20:10-05:00",
-    "session": "Evening check-in",
-    "decision": "keep",
-    "why": "SPY is still 6.4% below its 200-day with crash radar at 66, so the no-new-risk gate holds and nothing should be entered today. Today's IWD entry broke that gate, and it cost $2.08 before the rules were reapplied. The watchlist stays conditional, with SPGI's trigger tightened to keep reward-to-risk above 1.3:1.",
-    "summary": "Stay flat. No new entries until SPY closes back above its 200-day. If it does, consider $100 Financials starters only at the trigger prices below: TRV at or below 373, SPGI at or below 438, and SCHD only after re-verifying its RSI(2) and stop.",
+    "made_at": "2026-12-16T07:40-05:00",
+    "session": "Pre-market call",
+    "decision": "revise",
+    "why": "The fresh scan confirms TRV's washout (RSI(2) 0.8, close 372.7) but SPY is still 6.4% below its 200-day with radar at 66, so the no-new-risk gate still holds. SPGI closed at 439.34, above its 438 entry trigger. SCHD is absent from today's fresh scan, so its data is stale and I'm dropping it.",
+    "summary": "Stay flat. No entries until SPY closes back above its 200-day. If it does, consider only a $100 TRV starter if it opens at or below 373 with RSI(2) under 10, and an SPGI starter only if it opens at or below 438 with RSI(2) under 10.",
     "watchlist": [
      {
       "symbol": "TRV",
-      "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.81, ATR 7.45. Stop about 9.3 below entry (~363.4), target SMA5 (~384.8), roughly 1.3:1 at 372.7.",
-      "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373, where reward-to-risk falls under 1.3:1.",
+      "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.81, ATR 7.45. Stop about 9.3 below entry (~363.4), target SMA5 (~384.8), about 1.27:1 at 373.",
+      "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373.",
       "instrument": "stock",
       "max_dollars": 100,
       "conviction": 3
      },
      {
       "symbol": "SPGI",
-      "setup": "Financials RSI(2) washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 456.32, ATR 10.75. Stop about 13.4 below entry, target SMA5 (~456.3). At 439.34 reward-to-risk is only about 1.27:1, so it needs a lower entry.",
-      "trigger": "Only after SPY closes above its 200-day. Enter only if SPGI opens at or below 438 with RSI(2) under 10, where stop is about 424.6 and reward-to-risk is about 1.37:1. Skip above 438.",
-      "instrument": "stock",
-      "max_dollars": 100,
-      "conviction": 2
-     },
-     {
-      "symbol": "SCHD",
-      "setup": "Financials RSI(2) 1.1 washout, 1.7% above its 200-day, ATR 0.53, close 33.62 from pre-market notes. Not in today's fresh scan, so the data is stale.",
-      "trigger": "Only after SPY closes above its 200-day and SCHD holds above its 200-day. Re-verify RSI(2), close, and stop level at the open. Skip if the stop level is breached or the data no longer checks out.",
+      "setup": "Financials RSI(2) 1.7 washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 456.32, ATR 10.75. Reward-to-risk is only about 1.27:1 at the close, so it needs a lower entry.",
+      "trigger": "Only after SPY closes above its 200-day. Enter only if SPGI opens at or below 438 with RSI(2) under 10 (stop about 424.6, about 1.37:1). Skip above 438.",
       "instrument": "stock",
       "max_dollars": 100,
       "conviction": 2
@@ -1475,18 +1467,18 @@
     "position_plans": [
      {
       "symbol": "none",
-      "plan": "No open positions. IWD and UPS are closed, so there is nothing to manage. Any new entry must follow the trigger rules above."
+      "plan": "No open positions. Nothing to manage. Any new entry must follow the trigger rules above."
      }
     ],
     "avoid": [
-     "All new risk while SPY is below its 200-day (-6.4%, radar 66). Today's IWD entry broke this gate.",
-     "MA, HLT, GWW, V: 6.5-16.6% above the 200-day, too extended for clean washouts.",
-     "UPS: a 1.9 RSI(2) washout at 2.7% above the 200-day, but Materials is not a lean-in sector and the last trade was a time stop loss.",
-     "KYMR, MAR, RCL, U, FOXA, IBM, UNP: extended or only mildly oversold, outside the lean-in sector.",
-     "AAPL: scan tags it Financials, but my records file it under Technology (-14.20 on 3 trades) and it is extended.",
-     "Technology, Health Care, Consumer Staples, Energy, Utilities, Broad market/other: losing or flat in my results."
+     "All new risk while SPY is below its 200-day (-6.4%, radar 66).",
+     "SCHD: not in today's fresh scan, so its data is stale. Re-enter the plan only if it reappears with a valid RSI(2) and stop.",
+     "MA, HLT, V, GWW, MSCI: 2-16% above the 200-day, too extended for clean washouts.",
+     "UPS: Materials is not a lean-in sector, and the last trade in UPS was a time-stop loss.",
+     "KYMR, MAR, RCL, U, FOXA, IBM, UNP, GD, RTX, EMR: outside the lean-in sector or only mildly oversold.",
+     "AAPL: scan tags it Financials, but my records file it under Technology (-14.20 on 3 trades) and it is extended."
     ],
-    "brainstorm": "Hard-code the SPY-above-200-day gate into the entry check, so no trade can be placed while it fails, and log any override as a separate event.",
+    "brainstorm": "Once SPY is back above its 200-day, test whether Financials washouts with RSI(2) under 5 (instead of 10) outperform, using only the TRV-type setups.",
     "revisions": [
      {
       "at": "2026-12-15T16:40-05:00",
@@ -1533,23 +1525,30 @@
         "setup": "Financials RSI(2) 1.1 washout, 1.7% above its 200-day, ATR 0.53, close 33.62 fro"
        }
       ]
+     },
+     {
+      "at": "2026-12-16T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "revise",
+      "why": "The fresh scan confirms TRV's washout (RSI(2) 0.8, close 372.7) but SPY is still 6.4% below its 200-day with radar at 66, so the no-new-risk gate still holds. SPGI closed at 439.34, above its 438 entry trigger. SCHD is absent from today's fresh scan, so its data is stale and I'm dropping it.",
+      "watch": [
+       {
+        "symbol": "TRV",
+        "instrument": "stock",
+        "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.8"
+       },
+       {
+        "symbol": "SPGI",
+        "instrument": "stock",
+        "setup": "Financials RSI(2) 1.7 washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 "
+       }
+      ]
      }
     ],
-    "settled_cash_at_plan": 783.63,
+    "settled_cash_at_plan": 981.28,
     "budgets_clamped": 0
    },
-   "unsettled": [
-    {
-     "amount": 97.86,
-     "settles": "2026-12-16",
-     "note": "sold IWD"
-    },
-    {
-     "amount": 99.79,
-     "settles": "2026-12-16",
-     "note": "sold UPS"
-    }
-   ],
+   "unsettled": [],
    "focus": {
     "lean_in": [
      "Financials"
@@ -1562,9 +1561,9 @@
      "Utilities",
      "Broad market / other"
     ],
-    "why": "Financials remains my only clear edge: 7 wins in 11 trades, +8.20 total, 64% win rate. Today's scan has the most clean washouts there. Renewing through 12/29, to be re-checked on the next Financials result.",
-    "set_at": "2026-12-15T20:10-05:00",
-    "expires": "2026-12-29"
+    "why": "Financials is still my only proven edge: 7 wins in 11 trades, +8.20 total, 64% win rate. It also has the most clean washouts in today's scan (TRV, SPGI). Renewing through 12/29, to be re-checked on the next Financials result.",
+    "set_at": "2026-12-16T07:40-05:00",
+    "expires": "2026-12-30"
    },
    "scorecard": [
     {
@@ -3570,13 +3569,7 @@
     "ANT": "2026-12-15"
    },
    "joined": "2026-10-14T12:09:57-04:00",
-   "unsettled": [
-    {
-     "amount": 251.33,
-     "settles": "2026-12-16",
-     "note": "sold ANT"
-    }
-   ],
+   "unsettled": [],
    "playbook": {
     "date": "2026-12-15",
     "made_at": "2026-12-15T15:35-05:00",
@@ -3604,31 +3597,31 @@
    },
    "plan": {
     "for_day": "2026-12-16",
-    "made_at": "2026-12-15T20:10-05:00",
-    "session": "Evening check-in",
-    "decision": "keep",
-    "why": "Nothing in the new data changes the thesis: the sector evidence still favors Industrials and Staples over Technology, and the crash radar at 66 argues for staying small. Today's only trade (ANT) was a small win, and IWM's -1.66% drop only reinforces the stand-aside default.",
-    "summary": "Stand aside by default. Trade IWM only on a VWAP reclaim after a shallow pullback with at least 1.5x relative volume while SPY holds its early-session low, using the 0.4% target, 0.3% stop and 45-minute hold. Skip Technology and Consumer Discretionary.",
+    "made_at": "2026-12-16T07:40-05:00",
+    "session": "Pre-market call",
+    "decision": "revise",
+    "why": "The plan's core logic still holds: the edge is roughly zero across about 115 trades (total P&L about +$1.02, or under $0.01 per trade), and the crash radar has moved to warning (66) with SPY 7.9% below its 50-day average. I'm cutting the IWM size in half to reflect that stress and keeping the setup as the only candidate.",
+    "summary": "Stand aside by default. The only candidate is IWM, a VWAP reclaim after a shallow pullback on at least 1.5x relative volume, with SPY not breaking its early-session low. Use the 0.4% target, 0.3% stop and 45-minute hold, and cap the trade at $50.",
     "watchlist": [
      {
       "symbol": "IWM",
-      "setup": "VWAP reclaim after a shallow pullback (Industrials proxy)",
-      "trigger": "Price reclaims VWAP with at least 1.5x relative volume, and SPY does not break its early-session low",
+      "setup": "VWAP reclaim after a shallow pullback (Industrials proxy), entries only with rel volume of at least 1.5x (1.9x+ preferred)",
+      "trigger": "Price reclaims VWAP from a shallow pullback with at least 1.5x relative volume, and SPY holds above its early-session low",
       "instrument": "stock",
-      "max_dollars": 100,
+      "max_dollars": 50,
       "conviction": 1
      }
     ],
     "position_plans": [],
     "avoid": [
      "Technology (MU, AMD, AVGO, NVDA, TSM, TSLA, SPCX, QQQ, SPY): ATR of 2-12% against a 0.3% stop, and the sector is -$2.56 over 65 trades",
-     "META: French fine and CMA order, plus a -4.1% move, make it unstable for a tight-stop scalp",
+     "META: French fine and CMA order plus a -4.1% move make it unstable for a tight-stop scalp",
      "MU: insider share-sale proposal raises reversal risk after a large run",
+     "NVDA: New York probe into CEO dealings and a -3.5% move, with ATR of 9%",
      "GOOGL and GOOG: Communication Services win rate is 42% over 12 trades",
-     "MSFT and AMZN: Consumer Discretionary is -$0.96 over 12 trades",
-     "XLV, AAPL, LQD: no clean setup with real volume; XLV's 1.85% ATR is too wide for the stop"
+     "MSFT and AMZN: Consumer Discretionary is -$0.96 over 12 trades"
     ],
-    "brainstorm": "Stop slippage (-0.31% to -0.54% vs a 0.3% setting) is the main drag. Test whether a 0.4% stop with the same 0.4% target and half-size slices gives a better expectancy, but only after about 40 closed trades, as the notes advise.",
+    "brainstorm": "If IWM setups keep failing the stop, test whether the 0.3% stop is too tight for the market's current volatility (SPY realized vol 27.4% vs IV 19.7%). Don't retune until there are about 40 trades; for now, log the stop slippage and the rel-volume bucket of each entry.",
     "revisions": [
      {
       "at": "2026-12-15T16:40-05:00",
@@ -3655,9 +3648,22 @@
         "setup": "VWAP reclaim after a shallow pullback (Industrials proxy)"
        }
       ]
+     },
+     {
+      "at": "2026-12-16T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "revise",
+      "why": "The plan's core logic still holds: the edge is roughly zero across about 115 trades (total P&L about +$1.02, or under $0.01 per trade), and the crash radar has moved to warning (66) with SPY 7.9% below its 50-day average. I'm cutting the IWM size in half to reflect that stress and keeping the setup as the only candidate.",
+      "watch": [
+       {
+        "symbol": "IWM",
+        "instrument": "stock",
+        "setup": "VWAP reclaim after a shallow pullback (Industrials proxy), entries only with rel"
+       }
+      ]
      }
     ],
-    "settled_cash_at_plan": 749.69,
+    "settled_cash_at_plan": 1001.02,
     "budgets_clamped": 0
    },
    "focus": {
@@ -3670,8 +3676,8 @@
      "Consumer Discretionary"
     ],
     "why": "Industrials is the only sector with a meaningful positive sample (+$1.90 over 10 trades, 50% win rate). Consumer Staples is +$0.57 over 9 trades with a 56% win rate and is defensive while the crash radar is at warning. Technology (-$2.56 over 65 trades) and Consumer Discretionary (-$0.96 over 12) ar",
-    "set_at": "2026-12-15T20:10-05:00",
-    "expires": "2026-12-29"
+    "set_at": "2026-12-16T07:40-05:00",
+    "expires": "2026-12-30"
    },
    "scorecard": [
     {
