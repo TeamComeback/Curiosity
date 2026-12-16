@@ -29127,5 +29127,50 @@
   ],
   "aggression": "stand_down",
   "why": "It is 3:35 PM with about 15 minutes before the 3:50 flat, so a 25-minute hold cannot finish inside the window. SPY is down, 5.2% below its 200-day SMA, and crash radar is at 65, so I'm staying flat and will reassess tomorrow's open."
+ },
+ {
+  "time": "2026-12-16T16:40:23-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-17",
+  "decision": "keep",
+  "why": "SPY is still 5.3% below its 200-day with the crash radar at 65 (warning), so the no-new-risk gate holds and TRV's and SPGI's triggers cannot fire. The fresh scan leaves TRV's setup intact (RSI(2) 0.7, close 372.02, under the 373 trigger), but SPGI is missing from today's scan, so its numbers are stale.",
+  "summary": "Stay flat. No new entries while SPY is below its 200-day. If SPY closes back above it, consider only the TRV starter (max $100, enter only if it opens at or below 373 with RSI(2) under 10). Treat SPGI as a lower-conviction starter that needs fresh data and the same gate.",
+  "watchlist": [
+   {
+    "symbol": "TRV",
+    "setup": "Financials RSI(2) washout, about 7.3% above its 200-day. Scan close 372.02, SMA5 377.98, ATR 7.37. Stop about 1.25 ATR below entry (~9.2), target SMA5.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373.",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "SPGI",
+    "setup": "Financials RSI(2) washout from the prior plan. Not in today's fresh scan, so levels are unverified.",
+    "trigger": "Only after SPY closes above its 200-day and a fresh scan confirms RSI(2) under 10. Enter only if SPGI opens at or below 438. Skip above 438.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-16T16:40:32-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-17",
+  "decision": "keep",
+  "why": "Nothing in today's session changes the case. The account had no trades, the IWM trigger never fired (+0.73% on the day), and the scorecard shows a 46% hit rate with a -0.22% average pick move. The fresh scan still shows high-ATR Technology names that a 0.3% stop can't handle, and the crash radar is at warning (65), which favors staying selective.",
+  "summary": "Stand aside by default. Watch only IWM for a VWAP reclaim after a shallow pullback on at least 1.5x relative volume, with SPY holding its early-session low. Use the 0.4% target, 0.3% stop, 45-minute hold, and a $50 cap. Avoid Technology and the other names on the avoid list.",
+  "watchlist": [
+   {
+    "symbol": "IWM",
+    "setup": "VWAP reclaim after a shallow pullback (Industrials proxy); entries only with relative volume of at least 1.5x, with 1.9x or more preferred",
+    "trigger": "Price reclaims VWAP from a shallow pullback with at least 1.5x relative volume, and SPY holds above its early-session low",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]
