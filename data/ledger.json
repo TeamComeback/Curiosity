@@ -28789,5 +28789,57 @@
     "conviction": 1
    }
   ]
+ },
+ {
+  "time": "2026-12-15T20:10:17-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-16",
+  "decision": "keep",
+  "why": "SPY is still 6.4% below its 200-day with crash radar at 66, so the no-new-risk gate holds and nothing should be entered today. Today's IWD entry broke that gate, and it cost $2.08 before the rules were reapplied. The watchlist stays conditional, with SPGI's trigger tightened to keep reward-to-risk above 1.3:1.",
+  "summary": "Stay flat. No new entries until SPY closes back above its 200-day. If it does, consider $100 Financials starters only at the trigger prices below: TRV at or below 373, SPGI at or below 438, and SCHD only after re-verifying its RSI(2) and stop.",
+  "watchlist": [
+   {
+    "symbol": "TRV",
+    "setup": "Financials RSI(2) washout, 7.6% above its 200-day. Fresh close 372.7, SMA5 384.81, ATR 7.45. Stop about 9.3 below entry (~363.4), target SMA5 (~384.8), roughly 1.3:1 at 372.7.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373, where reward-to-risk falls under 1.3:1.",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "SPGI",
+    "setup": "Financials RSI(2) washout, 2.2% above its 200-day. Fresh close 439.34, SMA5 456.32, ATR 10.75. Stop about 13.4 below entry, target SMA5 (~456.3). At 439.34 reward-to-risk is only about 1.27:1, so it needs a lower entry.",
+    "trigger": "Only after SPY closes above its 200-day. Enter only if SPGI opens at or below 438 with RSI(2) under 10, where stop is about 424.6 and reward-to-risk is about 1.37:1. Skip above 438.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "SCHD",
+    "setup": "Financials RSI(2) 1.1 washout, 1.7% above its 200-day, ATR 0.53, close 33.62 from pre-market notes. Not in today's fresh scan, so the data is stale.",
+    "trigger": "Only after SPY closes above its 200-day and SCHD holds above its 200-day. Re-verify RSI(2), close, and stop level at the open. Skip if the stop level is breached or the data no longer checks out.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-15T20:10:25-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-16",
+  "decision": "keep",
+  "why": "Nothing in the new data changes the thesis: the sector evidence still favors Industrials and Staples over Technology, and the crash radar at 66 argues for staying small. Today's only trade (ANT) was a small win, and IWM's -1.66% drop only reinforces the stand-aside default.",
+  "summary": "Stand aside by default. Trade IWM only on a VWAP reclaim after a shallow pullback with at least 1.5x relative volume while SPY holds its early-session low, using the 0.4% target, 0.3% stop and 45-minute hold. Skip Technology and Consumer Discretionary.",
+  "watchlist": [
+   {
+    "symbol": "IWM",
+    "setup": "VWAP reclaim after a shallow pullback (Industrials proxy)",
+    "trigger": "Price reclaims VWAP with at least 1.5x relative volume, and SPY does not break its early-session low",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]
