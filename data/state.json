@@ -11,14 +11,42 @@
  "entries": {
   "date": "2026-12-16",
   "counts": {
-   "monkey": 1
+   "monkey": 2,
+   "trend": 1
   }
  },
  "agents": {
   "trend": {
-   "cash": 596.91,
+   "cash": 546.91,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-56a596504c": {
+     "kind": "option",
+     "symbol": "STLA270115P00003000",
+     "underlying": "STLA",
+     "opt_type": "put",
+     "qty": 1,
+     "entry": 0.45,
+     "mark": 0.45,
+     "expiry": "2027-01-15",
+     "strike": 3.0,
+     "delta": -0.59,
+     "cost": 50.0,
+     "direction": "short",
+     "stop": 3.06,
+     "atr": 0.163,
+     "opened": "2026-12-16T10:35:37-05:00",
+     "thesis": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 4.3,
+      "roc20_pct": -18.8,
+      "pct_vs_sma50": -31.4,
+      "pct_vs_sma200": -52.8
+     },
+     "sector": "Broad market / other"
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -27,10 +55,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-10",
-     "note": "Pass on ADBE: a 30-60 DTE ~0.5-delta put on a ~$200 stock likely costs well over the $405 available, so I won't resubmit. Hold ARGX, NTSK, and BAH on default stops and wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
-    },
     {
      "date": "2026-12-10",
      "note": "Broad market/other has been a costly bucket (2 wins in 11 trades), so keep put budgets small and skip any setup whose premium doesn't fit settled cash."
@@ -186,6 +210,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed CSTE (sub-$1 penny stock, puts unlikely to be liquid or fit), TFC and IEFA (ATM 30-60 DTE puts likely exceed a normal budget). Only take breakdowns that fit normal risk size."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Skip CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE put likely costs over $300, too much of equity in a warning-band radar). Keep per-trade premium near normal risk size, and retry a blocked order only with a different budget or instrument."
     }
    ],
    "last_exits": {
@@ -1226,10 +1254,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "Stayed flat: SCHD was stopped out this morning and re-entering the same thesis is churn. CPAY's stop-to-target ratio is about 0.74:1 and it is 19.9% extended. SPY is below its 200-day in a warning-tier radar (54), so new risk waits for a reclaim of the 200-day. Holding XLF, IWD and UPS to their stop"
-    },
-    {
-     "date": "2026-12-11",
      "note": "SPY is 3.5% below its 200-day with crash radar at 54 (warning). SCHD was just stopped out and CPAY is 19.7% extended with a sub-0.8:1 ratio, so no new entries. Hold XLF, IWD and UPS to their stops and targets; new risk waits for SPY to reclaim its 200-day."
     },
     {
@@ -1383,6 +1407,10 @@
     {
      "date": "2026-12-16",
      "note": "SPY is 6.3% below its 200-day with crash radar at 67, so the no-new-risk gate holds. Stay flat; TRV (only at or below 373 with RSI(2) under 10) and SPGI (only at or below 438) wait for SPY to close back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "SPY is 6.1% below its 200-day with crash radar at 66, so the no-new-risk gate holds. Stay flat; re-check TRV and SPGI only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2856,7 +2884,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 689.26
+     "last": 690.26
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2872,7 +2900,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 689.26
+     "last": 690.26
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2888,7 +2916,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 689.26
+     "last": 690.26
     }
    },
    "status": "active",
@@ -2903,7 +2931,7 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 591.97,
+   "cash": 364.4,
    "reserved": 0.0,
    "positions": {
     "pos-90b608e192": {
@@ -2921,7 +2949,24 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.46
+     "last": 40.28
+    },
+    "pos-6e6d3c9195": {
+     "kind": "stock",
+     "symbol": "OKTA",
+     "qty": 1.0879,
+     "entry": 209.18,
+     "cost": 227.57,
+     "hold_days": 2,
+     "direction": "long",
+     "stop": 173.98,
+     "atr": 17.344,
+     "opened": "2026-12-16T10:35:42-05:00",
+     "thesis": "Dart landed on OKTA",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Technology",
+     "last": 208.67
     }
    },
    "status": "active",
@@ -3579,16 +3624,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T10:06-05:00",
+    "made_at": "2026-12-16T10:35-05:00",
     "watch": [
-     "MU",
-     "SNDK",
      "XLV",
-     "IWM",
-     "SOXL"
+     "XLF",
+     "BAC"
     ],
-    "aggression": "defensive",
-    "why": "SPY is still in a downtrend with crash radar at 67, so I'm keeping size at half and limiting trades to VWAP bounces. MU, SNDK and XLV are the only names trending up with volume, and SNDK is already extended above VWAP, so the extension cap should keep the code from chasing it.",
+    "aggression": "stand_down",
+    "why": "SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
@@ -3600,7 +3643,8 @@
     "low_volume_skips": [
      "XLV",
      "MU",
-     "SOXL"
+     "SOXL",
+     "IWM"
     ]
    },
    "plan": {

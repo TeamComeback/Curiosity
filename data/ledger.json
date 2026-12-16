@@ -28930,5 +28930,58 @@
   ],
   "aggression": "defensive",
   "why": "SPY is still in a downtrend with crash radar at 67, so I'm keeping size at half and limiting trades to VWAP bounces. MU, SNDK and XLV are the only names trending up with volume, and SNDK is already extended above VWAP, so the extension cap should keep the code from chasing it."
+ },
+ {
+  "time": "2026-12-16T10:35:37-05:00",
+  "type": "trade_opened",
+  "agent": "trend",
+  "position_id": "pos-56a596504c",
+  "symbol": "STLA270115P00003000",
+  "underlying": "STLA",
+  "sector": "Broad market / other",
+  "instrument": "put",
+  "qty": 1,
+  "price": 0.45,
+  "cost": 50.0,
+  "stop": 3.06,
+  "why": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
+  "confidence": 3,
+  "signals": {
+   "rel_volume": 4.3,
+   "roc20_pct": -18.8,
+   "pct_vs_sma50": -31.4,
+   "pct_vs_sma200": -52.8
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-16T10:35:42-05:00",
+  "type": "trade_opened",
+  "agent": "monkey",
+  "position_id": "pos-6e6d3c9195",
+  "symbol": "OKTA",
+  "underlying": "OKTA",
+  "sector": "Technology",
+  "instrument": "stock",
+  "qty": 1.0879,
+  "price": 209.18,
+  "cost": 227.57,
+  "stop": 173.98,
+  "why": "Dart landed on OKTA",
+  "confidence": 0,
+  "signals": {},
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-16T10:35:45-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "XLV",
+   "XLF",
+   "BAC"
+  ],
+  "aggression": "stand_down",
+  "why": "SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes."
  }
 ]

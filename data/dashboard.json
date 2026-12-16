@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:06-05:00",
+ "updated": "2026-12-16T10:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -6.3,
+  "spy_vs_sma200_pct": -6.1,
   "spy_roc20_pct": -7.0,
-  "crash_radar": 67
+  "crash_radar": 66
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,15 +39,15 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 596.91,
-   "cash": 596.91,
-   "available": 596.91,
+   "equity": 591.91,
+   "cash": 546.91,
+   "available": 546.91,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.6,
-   "progress_pct": 5.97,
-   "open": 0,
+   "multiple": 0.59,
+   "progress_pct": 5.92,
+   "open": 1,
    "closed": 32,
    "win_rate": 15.6,
    "max_dd_pct": 58.8,
@@ -68,15 +68,15 @@
    "notes": [
     {
      "date": "2026-12-16",
+     "note": "Skip CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE put likely costs over $300, too much of equity in a warning-band radar). Keep per-trade premium near normal risk size, and retry a blocked order only with a different budget or instrument."
+    },
+    {
+     "date": "2026-12-16",
      "note": "Passed CSTE (sub-$1 penny stock, puts unlikely to be liquid or fit), TFC and IEFA (ATM 30-60 DTE puts likely exceed a normal budget). Only take breakdowns that fit normal risk size."
     },
     {
      "date": "2026-12-15",
      "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely costs $700+ per contract, more than the $488 available, and raising the budget would break the normal-risk rule. Crash radar is 64 with SPY in a downtrend, so keep settled cash for a cleaner breakdown that fits."
     }
    ],
    "thesis_review": null
@@ -117,15 +117,15 @@
    "notes": [
     {
      "date": "2026-12-16",
+     "note": "SPY is 6.1% below its 200-day with crash radar at 66, so the no-new-risk gate holds. Stay flat; re-check TRV and SPGI only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
      "note": "SPY is 6.3% below its 200-day with crash radar at 67, so the no-new-risk gate holds. Stay flat; TRV (only at or below 373 with RSI(2) under 10) and SPGI (only at or below 438) wait for SPY to close back above its 200-day."
     },
     {
      "date": "2026-12-16",
      "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "SPY is still 5.9% below its 200-day with crash radar at 65, so the no-new-risk gate holds. No positions are open (IWD and UPS already closed). Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 891.89,
+   "equity": 893.18,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.89,
-   "progress_pct": 8.92,
+   "progress_pct": 8.93,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.9,
    "win_loss": null,
-   "risk_adj": -0.99,
+   "risk_adj": -0.98,
    "notes": [],
    "thesis_review": null
   },
@@ -210,15 +210,15 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 822.76,
-   "cash": 591.97,
-   "available": 591.97,
+   "equity": 821.17,
+   "cash": 364.4,
+   "available": 364.4,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.82,
-   "progress_pct": 8.23,
-   "open": 1,
+   "progress_pct": 8.21,
+   "open": 2,
    "closed": 16,
    "win_rate": 50.0,
    "max_dd_pct": 19.3,
@@ -235,7 +235,7 @@
     },
     "ratio": 0.21
    },
-   "risk_adj": -0.92,
+   "risk_adj": -0.93,
    "notes": [],
    "thesis_review": null
   },
@@ -958,11 +958,11 @@
   {
    "date": "2026-12-16",
    "agents": {
-    "trend": 596.91,
+    "trend": 591.91,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 891.89,
-    "monkey": 822.76,
+    "baseline": 893.18,
+    "monkey": 821.17,
     "blackswan": -411.26,
     "scalper": 1001.02,
     "hyper": 999.71
@@ -970,6 +970,28 @@
   }
  ],
  "positions": [
+  {
+   "agent": "trend",
+   "position_id": "pos-56a596504c",
+   "kind": "option",
+   "symbol": "STLA270115P00003000",
+   "underlying": "STLA",
+   "structure": null,
+   "opt_type": "put",
+   "qty": 1,
+   "entry": 0.45,
+   "last": null,
+   "mark": 0.45,
+   "stop": 3.06,
+   "expiry": "2027-01-15",
+   "opened": "2026-12-16T10:35:37-05:00",
+   "thesis": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
+   "confidence": 3,
+   "cost": 50.0,
+   "realized": null,
+   "play": null,
+   "width": null
+  },
   {
    "agent": "baseline",
    "position_id": "pos-fe0738abd6",
@@ -980,7 +1002,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 689.26,
+   "last": 690.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1002,7 +1024,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 689.26,
+   "last": 690.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1024,7 +1046,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 689.26,
+   "last": 690.26,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1046,7 +1068,7 @@
    "opt_type": null,
    "qty": 5.7041,
    "entry": 40.64,
-   "last": 40.46,
+   "last": 40.28,
    "mark": null,
    "stop": 34.49,
    "expiry": null,
@@ -1054,6 +1076,28 @@
    "thesis": "Dart landed on DRAM",
    "confidence": 0,
    "cost": 231.81,
+   "realized": null,
+   "play": null,
+   "width": null
+  },
+  {
+   "agent": "monkey",
+   "position_id": "pos-6e6d3c9195",
+   "kind": "stock",
+   "symbol": "OKTA",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 1.0879,
+   "entry": 209.18,
+   "last": 208.67,
+   "mark": null,
+   "stop": 173.98,
+   "expiry": null,
+   "opened": "2026-12-16T10:35:42-05:00",
+   "thesis": "Dart landed on OKTA",
+   "confidence": 0,
+   "cost": 227.57,
    "realized": null,
    "play": null,
    "width": null
@@ -1082,6 +1126,81 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-16T10:35:45-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "XLV, XLF, BAC",
+   "note": "stand_down: SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes."
+  },
+  {
+   "time": "2026-12-16T10:35:42-05:00",
+   "type": "open",
+   "agent": "monkey",
+   "symbol": "OKTA",
+   "instrument": "stock",
+   "qty": 1.0879,
+   "price": 209.18,
+   "cost": 227.57,
+   "stop": 173.98,
+   "thesis": "Dart landed on OKTA",
+   "confidence": 0
+  },
+  {
+   "time": "2026-12-16T10:35:37-05:00",
+   "type": "open",
+   "agent": "trend",
+   "symbol": "STLA270115P00003000",
+   "instrument": "put",
+   "qty": 1,
+   "price": 0.45,
+   "cost": 50.0,
+   "stop": 3.06,
+   "thesis": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
+   "confidence": 3
+  },
+  {
+   "time": "2026-12-16T10:35:35-05:00",
+   "type": "sizing",
+   "agent": "trend",
+   "symbol": "STLA",
+   "note": "$120.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+  },
+  {
+   "time": "2026-12-16T10:35:27-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.74)"
+  },
+  {
+   "time": "2026-12-16T10:28:14-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "IWM",
+   "note": "VWAP pullback bounce skipped: 0.7x volume < 1.5x"
+  },
+  {
+   "time": "2026-12-16T10:18:09-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "SOXL",
+   "note": "VWAP pullback bounce skipped: 0.48x volume < 1.5x"
+  },
+  {
+   "time": "2026-12-16T10:18:09-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "MU",
+   "note": "VWAP pullback bounce skipped: 0.23x volume < 1.5x"
+  },
+  {
+   "time": "2026-12-16T10:16:07-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "XLV",
+   "note": "VWAP pullback bounce skipped: 1.46x volume < 1.5x"
+  },
   {
    "time": "2026-12-16T10:06:02-05:00",
    "type": "playbook",
@@ -1465,81 +1584,6 @@
    "opened": "2026-12-10T13:05:44-05:00",
    "confidence": 2,
    "thesis": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF."
-  },
-  {
-   "time": "2026-12-15T09:35:10-05:00",
-   "type": "close",
-   "agent": "trend",
-   "symbol": "BAH",
-   "qty": 0.5088,
-   "entry": 111.822,
-   "exit": 105.156,
-   "pnl": -3.4,
-   "note": "trailing stop on underlying",
-   "opened": "2026-12-08T10:36:35-05:00",
-   "confidence": 3,
-   "thesis": "BAH broke above its 40-day level of 107.31 on 3.2x relative volume with ROC20 +24% and 46% above its 200-day SMA; the 105.58 stop is about 5.6% below entry, so the risk is roughly $10 at this size, and I'm keeping about $280 settled for the ARGX and NTSK follow-through."
-  },
-  {
-   "time": "2026-12-15T09:35:09-05:00",
-   "type": "close",
-   "agent": "trend",
-   "symbol": "ARGX",
-   "qty": 0.0492,
-   "entry": 1156.982,
-   "exit": 1124.342,
-   "pnl": -1.6,
-   "note": "trailing stop on underlying",
-   "opened": "2026-12-02T10:07:57-05:00",
-   "confidence": 3,
-   "thesis": "ARGX cleared its 40-day breakout level of 1003.53 on 6.9x relative volume with ROC20 +13%, and the 1099.12 stop (2 ATR, about 4.9% below the price) caps the loss at roughly $12 on this size. The entry is extended about 15% above the breakout level, so I'm sizing small and keeping about $319 settled for a Communication Services trigger."
-  },
-  {
-   "time": "2026-12-15T07:40:37-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "Pre-market call: revise. Overnight news and today's scan show a broad risk-off tape (SPY -1.1%, crash radar 62, breadth 33% above the 50-day), with most liquid names far too volatile for a 0.3% stop. The only fresh Industrials name in the scan is IWM at a calm -0.87%, so I'm adding it as a conditional watch rather than keeping an empty list.",
-   "symbol": "IWM"
-  },
-  {
-   "time": "2026-12-15T07:40:28-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Pre-market call: revise. The fresh scan adds a much stronger Financials washout in TRV (RSI(2) 1.0, about 1.8:1 to SMA5), and IWD is now through its stop. SPY is still below its 200-day with radar at 62, so the no-new-risk gate still holds and I'm not entering today.",
-   "symbol": "TRV, SPGI, SCHD"
-  },
-  {
-   "time": "2026-12-14T20:10:25-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "Evening check-in: keep. Today's only trade, XLP, closed on the time limit at +0.05%, and the fresh scan has no Consumer Staples or Industrials names, so the plan's entry condition isn't met. Crash radar is at 62 (warning), SPY is below its 50- and 200-day averages, and stop slippage keeps eating the thin edge, so standing aside still makes sense.",
-   "symbol": ""
-  },
-  {
-   "time": "2026-12-14T20:10:16-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Evening check-in: revise. IWD closed at 246.35, below its 246.61 stop, so the planned exit at the open still applies. The scan's new washouts are mostly in names I'm avoiding or can't add to, and SPY is still 5.2% below its 200-day with radar at 62, so the gate stays closed.",
-   "symbol": "SPGI, SCHD"
-  },
-  {
-   "time": "2026-12-14T16:40:45-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "After-close review: revise. Today's only trade (XLP, +0.05% on a time limit) adds little evidence, but Consumer Staples now has a positive record (+$0.57 over 9 trades, 56% win rate). Consumer Staples is also the one defensive sector in a crash-radar warning (62), so I'm adding it to the lean-in list. Technology is still the largest loser and its ATRs are far too high for a 0.4% target and 0.3% stop.",
-   "symbol": ""
-  },
-  {
-   "time": "2026-12-14T16:40:45-05:00",
-   "type": "focus",
-   "agent": "scalper",
-   "note": "Leaning into Industrials, Consumer Staples; avoiding Technology, Consumer Discretionary. Industrials is the best sector with a real sample (+$1.90 over 10 trades, 50% win rate). Consumer Staples has a 56% win rate and +$0.57 over 9 trades, and is the defensive sector during a crash-radar warning. Technology (-$2.56 over 65) and Consumer Discretionary (-$0.96 over 12) are the main losers"
-  },
-  {
-   "time": "2026-12-14T16:40:36-05:00",
-   "type": "scorecard",
-   "agent": "scalper",
-   "note": "Plan graded: 0 of 0 picks moved the planned way"
   }
  ],
  "reviews": [
@@ -3682,26 +3726,26 @@
  ],
  "radar": {
   "now": {
-   "score": 67,
+   "score": 66,
    "tier": "warning",
    "market_score": 84,
    "economy_score": 14,
    "parts": {
     "trend": 75,
-    "drawdown": 79,
+    "drawdown": 78,
     "volatility": 65,
-    "breadth": 100,
+    "breadth": 98,
     "credit": 99,
     "safety": 86,
     "economy": 14
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.6,
-    "spy_vs_sma200_pct": -6.3,
-    "spy_off_high_pct": 11.8,
+    "spy_vs_sma50_pct": -7.4,
+    "spy_vs_sma200_pct": -6.1,
+    "spy_off_high_pct": 11.7,
     "spy_iv_pct": 19.9,
     "spy_realized_vol_pct": 27.0,
-    "pct_above_50d": 24.5,
+    "pct_above_50d": 25.8,
     "breadth_sample": 511,
     "junk_vs_treasuries_20d_pct": -2.97,
     "havens_vs_spy_20d_pct": 6.9
@@ -3715,7 +3759,7 @@
     "junk_bond_spread_pct": 3.85,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-16T10:05-05:00"
+   "at": "2026-12-16T10:35-05:00"
   },
   "history": [
    {
@@ -3945,7 +3989,7 @@
    },
    {
     "date": "2026-12-16",
-    "score": 67,
+    "score": 66,
     "tier": "warning"
    }
   ],
@@ -3960,23 +4004,21 @@
   }
  },
  "compliance_today": {
-  "approved": 3,
+  "approved": 5,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
    "date": "2026-12-16",
-   "made_at": "2026-12-16T10:06-05:00",
+   "made_at": "2026-12-16T10:35-05:00",
    "watch": [
-    "MU",
-    "SNDK",
     "XLV",
-    "IWM",
-    "SOXL"
+    "XLF",
+    "BAC"
    ],
-   "aggression": "defensive",
-   "why": "SPY is still in a downtrend with crash radar at 67, so I'm keeping size at half and limiting trades to VWAP bounces. MU, SNDK and XLV are the only names trending up with volume, and SNDK is already extended above VWAP, so the extension cap should keep the code from chasing it.",
+   "aggression": "stand_down",
+   "why": "SPY is in a downtrend (6.1% below its 200-day average, crash radar at 66) and most candidates are falling below VWAP. Only XLV, XLF and BAC are trending up above their opening ranges, so I'm standing down and will re-check those three if SPY stabilizes.",
    "slices": 3,
    "target_pct": 0.4,
    "stop_pct": 0.3,
