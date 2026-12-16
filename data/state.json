@@ -45,7 +45,7 @@
       "pct_vs_sma200": -52.8
      },
      "sector": "Broad market / other",
-     "low_water": 2.74,
+     "low_water": 2.725,
      "exit_half_spread": 0.025
     }
    },
@@ -57,10 +57,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-10",
-     "note": "Passed on ADBE put again: a 30-60 DTE ~0.5-delta put on a ~$200 stock costs far more than the $405 settled cash, and SPY is in a downtrend with crash radar at 47. Holding ARGX, NTSK, and BAH on default stops; only take breakdowns whose premium fits settled cash."
-    },
     {
      "date": "2026-12-11",
      "note": "No candidates today and SPY is in a downtrend (crash radar 56). Holding ARGX, NTSK, and BAH on their default stops and keeping settled cash for a clean 3x-volume breakout."
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed CSTE again: at $0.15 the 0.37 breakdown level is already about 60% above price, so the setup is stale and the 0.42 stop is far from entry. Keep the STLA put on its 3.06 underlying stop and wait for a fresh breakdown that fits a normal premium budget."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "CSTE is a stale sub-$0.16 breakdown with the 0.37 level far above price and likely illiquid puts, so I'm passing. Keep the STLA put on its 3.06 underlying stop and wait for a fresh breakdown that fits a normal premium budget."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "SPY is below its 200-day in a warning-tier radar (55). SBUX (about 0.9:1, Consumer Discretionary) and CPAY (19% extended) don't clear the filters, and SCHD was just stopped out. Hold XLF, IWD and UPS to their stops and targets, and wait for SPY to reclaim its 200-day before new risk."
-    },
-    {
-     "date": "2026-12-11",
      "note": "SPY is below its 200-day with crash radar at 55 (warning). Hold XLF, IWD and UPS to their stops and targets. No new risk: SCHD was just stopped out, SBUX and CPAY fail the sector and extension filters, and Financials is already at three open names. Wait for SPY to reclaim its 200-day."
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "Gate holds: SPY is 5.8% below its 200-day with crash radar at 66, so I stay flat. Every candidate fails my rules: MMM is 0.77:1, under the 0.8:1 floor; HLT is 0.94:1 but sits in Consumer Discretionary, not my Financials lean-in, and only about 6% above its 200-day. TRV and SPGI still wait for SPY to"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate holds: SPY is 5.8% below its 200-day with radar at 66, so no new risk. Financials candidates fail the 0.8:1 floor (GWW ~0.65, ICE ~0.64, AAPL ~0.77), and the passing names (MAR ~1.33, DIS ~1.18) are outside the lean-in sector. Stay flat and re-check TRV/SPGI only after SPY closes back above its"
     }
    ],
    "last_exits": {
@@ -2886,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 692.395
+     "last": 692.9
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.395
+     "last": 692.9
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2918,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.395
+     "last": 692.9
     }
    },
    "status": "active",
@@ -2951,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.24
+     "last": 40.28
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2968,7 +2968,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 204.545
+     "last": 205.43
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2985,7 +2985,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 26.7
+     "last": 26.715
     }
    },
    "status": "active",
@@ -3643,16 +3643,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T12:35-05:00",
+    "made_at": "2026-12-16T13:05-05:00",
     "watch": [
+     "GOOGL",
      "XLV",
      "XLF",
      "BAC",
-     "IWM",
      "NFLX"
     ],
     "aggression": "defensive",
-    "why": "Only a few names are above their opening ranges on 1-minute uptrends (XLV, XLF, BAC, NFLX), and SPY's 1-minute trend has turned down in a weak daily regime with crash radar at 66. Keeping half size for VWAP bounces in the leading sectors, with the tight target, stop, and 30-minute limit, is the disc",
+    "why": "SPY is in a weak regime (down trend, -5.8% vs SMA200, crash radar 66), so only half-size VWAP bounces are allowed. GOOGL is the only name above its opening range on a 1-minute uptrend, and XLV, XLF, BAC, and NFLX are above their opening ranges but turning down, so they need a fresh VWAP reclaim befo",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
