@@ -59,10 +59,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "ADBE put is unaffordable: a 30-60 DTE ~0.5-delta put on a ~$199 stock likely costs $800+ per contract, above the $405 settled cash. Hold ARGX, NTSK, and BAH on default stops and only take breakdowns whose premium fits settled cash."
-    },
-    {
-     "date": "2026-12-10",
      "note": "Passed on ADBE: a 30-60 DTE ~0.5-delta put on a ~$200 stock costs more than the $405 settled cash, and a bear put spread isn't an allowed instrument here. Holding ARGX, NTSK, and BAH on default stops; in SPY downtrend with crash radar 47, only take breakdowns whose premium fits settled cash."
     },
     {
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed CSTE again: at $0.16 with a 0.37 breakdown level already far above price, the setup is stale and any put would be illiquid. Keep settled cash for a fresh breakdown that fits a normal premium budget."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "CSTE is a stale sub-$0.16 breakdown (level 0.37 far above price) with likely illiquid puts, so passing again. Hold the STLA put to its 3.06 underlying stop and keep settled cash for a fresh breakdown that fits a normal premium budget."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "Stay flat on new risk: SPY is below its 200-day in a warning-tier radar (54). SCHD was just stopped out, so re-entry is churn, and XLF/IWD are already held. CPAY is 19.5% extended and outside the lean-in sector. Hold XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
-    },
-    {
-     "date": "2026-12-11",
      "note": "SPY is 3.5% below its 200-day with crash radar at 54 (warning). Stay flat on new risk and hold XLF, IWD and UPS to their stops and targets. SCHD was just stopped out, so re-entry would be churn. SBUX (0.85:1, Consumer Discretionary, down tape) and CPAY (19% extended, sub-0.8:1) fail the filters. Wai"
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "Gate holds: SPY is 5.7% below its 200-day with radar at 66. Stay flat. Today's candidates fail the 0.8:1 floor (MMM 0.77, ICE 0.59, GWW ~0.47) or sit outside Financials (AAPL, MAR, GD). Re-check TRV and SPGI only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66, so I stay flat. MMM (0.77:1), ICE (0.59:1), and GWW (0.47:1) miss the 0.8:1 floor. AAPL, MAR, and GD sit outside Financials. TRV and SPGI wait for SPY to close back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2886,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 693.48
+     "last": 693.28
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 693.48
+     "last": 693.28
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2918,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 693.48
+     "last": 693.28
     }
    },
    "status": "active",
@@ -2951,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.34
+     "last": 40.28
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -3643,16 +3643,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T12:05-05:00",
+    "made_at": "2026-12-16T12:06-05:00",
     "watch": [
-     "BAC",
-     "XLF",
-     "XLV",
+     "SPY",
      "IWM",
-     "SPY"
+     "XLV",
+     "XLF",
+     "BAC"
     ],
     "aggression": "defensive",
-    "why": "SPY is above its opening range and VWAP on a 1-minute uptrend, but the daily regime is weak (5.7% below the 200-day SMA, crash radar 66), so I'm keeping the book small. BAC, XLF, XLV and IWM are holding above their opening ranges, so only half-size VWAP bounces are allowed with the tight target, sto",
+    "why": "SPY and the leading sector ETFs are holding above their opening ranges on 1-minute uptrends, but the daily regime is weak (SPY 5.7% below its 200-day SMA, crash radar 66), so I'm keeping size at half for VWAP bounces only. Tight target and stop with a 30-minute limit suit the small range, and I'm no",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
