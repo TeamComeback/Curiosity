@@ -59,10 +59,6 @@
    "notes": [
     {
      "date": "2026-12-10",
-     "note": "Broad market/other is my weakest bucket, so I'm sizing this put to the premium rather than the full stop distance, and I'm passing on ADBE because a ~$200 stock's 30-60 DTE put can't fit the cash."
-    },
-    {
-     "date": "2026-12-10",
      "note": "Passed on NVDL and ADBE puts: NVDL's breakdown is marginal (price 9.52 vs 9.55 level, 3.19x volume vs a 3.0x floor) in my weakest bucket, and ADBE's 30-60 DTE put doesn't fit the $405 settled cash. Holding ARGX, NTSK, and BAH on default stops."
     },
     {
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Skipped CSTE (sub-$1 penny, illiquid puts) and the second STLA put (duplicate exposure to the open STLA put); in a warning-band radar, take only breakdowns that fit a normal budget."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Passed CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE ATM put likely costs about $280-300, over half of equity in a warning-band radar of 66). Keep settled cash for a breakdown that fits normal risk size."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "SPY is below its 200-day in a warning-tier radar (54). The only Financials candidates are already held or just stopped out, and CPAY is about 19% extended with a sub-0.8:1 ratio. Stay flat on new risk and hold XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
-    },
-    {
-     "date": "2026-12-11",
      "note": "SPY is below its 200-day with crash radar at 54 (warning). SCHD was stopped out this morning, so re-entering it is churn, and XLF and IWD are already held. CPAY is about 19% extended with a sub-0.8:1 ratio. Hold XLF, IWD and UPS to their stops and targets, and wait for SPY to reclaim its 200-day bef"
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66. Stay flat; TRV and SPGI wait for SPY to close back above its 200-day and their own triggers."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate holds: SPY is 6.3% below its 200-day and crash radar is 66, so I stay flat. Today's candidates fail my 0.8:1 floor or sit outside Financials, and TRV and SPGI still wait for SPY to close back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2886,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 688.865
+     "last": 689.23
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 688.865
+     "last": 689.23
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2918,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 688.865
+     "last": 689.23
     }
    },
    "status": "active",
@@ -2951,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 39.905
+     "last": 39.92
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2968,7 +2968,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 203.51
+     "last": 203.75
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2985,7 +2985,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 26.645
+     "last": 26.665
     }
    },
    "status": "active",
@@ -3061,7 +3061,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.645,
+     "exit_half_spread": 1.59,
      "peak_mark": 1.09
     }
    },
@@ -3643,14 +3643,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T11:05-05:00",
+    "made_at": "2026-12-16T11:35-05:00",
     "watch": [
-     "XLV",
+     "BAC",
      "XLF",
-     "BAC"
+     "XLV"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a downtrend below VWAP with crash radar at 66, but XLV, XLF and BAC are the only names trending up above their opening ranges or VWAP, so I'm allowing VWAP bounces at half size on those three only. Everything else stays off-limits.",
+    "why": "SPY is still below VWAP and the crash radar is at 66, so I'm keeping the book small. BAC, XLF and XLV are the only names holding above their opening ranges or VWAP, so VWAP bounces at half size are the only setups allowed, with the existing tight target, stop and hold.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
