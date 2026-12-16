@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:35-05:00",
+ "updated": "2026-12-16T09:36-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -5.9,
-  "spy_roc20_pct": -7.5,
-  "crash_radar": 65
+  "spy_vs_sma200_pct": -6.0,
+  "spy_roc20_pct": -7.0,
+  "crash_radar": 67
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -41,8 +41,8 @@
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
    "equity": 596.91,
    "cash": 596.91,
-   "available": 488.09,
-   "settling": 108.82,
+   "available": 596.91,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.6,
@@ -90,8 +90,8 @@
    "paused_reason": null,
    "equity": 981.28,
    "cash": 981.28,
-   "available": 783.63,
-   "settling": 197.65,
+   "available": 981.28,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.98,
@@ -116,16 +116,16 @@
    "risk_adj": -0.3,
    "notes": [
     {
+     "date": "2026-12-16",
+     "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
+    },
+    {
      "date": "2026-12-15",
      "note": "SPY is still 5.9% below its 200-day with crash radar at 65, so the no-new-risk gate holds. No positions are open (IWD and UPS already closed). Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     },
     {
      "date": "2026-12-15",
      "note": "SPY is still 5.7% below its 200-day with radar at 65, so the no-new-risk gate holds. Stay flat; SCHD (about 1.3:1) and TRV wait for a SPY close back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.7%) with radar at 65, so the no-new-risk gate holds. Stay flat. The only clean candidate, SCHD (about 1.3:1), waits for SPY to close back above its 200-day, and TRV is the first Financials entry on the watchlist."
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 895.85,
+   "equity": 894.71,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.9,
-   "progress_pct": 8.96,
+   "multiple": 0.89,
+   "progress_pct": 8.95,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 10.8,
    "win_loss": null,
-   "risk_adj": -0.96,
+   "risk_adj": -0.97,
    "notes": [],
    "thesis_review": null
   },
@@ -297,8 +297,8 @@
    "paused_reason": null,
    "equity": 1001.02,
    "cash": 1001.02,
-   "available": 749.69,
-   "settling": 251.33,
+   "available": 1001.02,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
@@ -954,6 +954,19 @@
     "scalper": 1001.02,
     "hyper": 999.71
    }
+  },
+  {
+   "date": "2026-12-16",
+   "agents": {
+    "trend": 596.91,
+    "meanrev": 981.28,
+    "volsell": 866.0,
+    "baseline": 894.71,
+    "monkey": 823.78,
+    "blackswan": -411.26,
+    "scalper": 1001.02,
+    "hyper": 999.71
+   }
   }
  ],
  "positions": [
@@ -967,7 +980,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 692.34,
+   "last": 691.45,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -989,7 +1002,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 692.34,
+   "last": 691.45,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1011,7 +1024,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 692.34,
+   "last": 691.45,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1047,6 +1060,26 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-16T09:36:00-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "IWM, ORCL, NVDA",
+   "note": "defensive: SPY is in a downtrend, 6% below its 200-day average, with a crash radar warning at 67, so I'm limiting longs to half-size VWAP bounces in IWM and two strong uptrending leaders. Tight target, stop and hold time, and no breakout chasing until the tape confirms."
+  },
+  {
+   "time": "2026-12-16T09:35:56-05:00",
+   "type": "unfilled",
+   "agent": "monkey",
+   "symbol": "DRAM"
+  },
+  {
+   "time": "2026-12-16T09:35:29-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.74)"
+  },
   {
    "time": "2026-12-16T07:40:24-05:00",
    "type": "plan",
@@ -1477,27 +1510,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-99%) (tried 0.01; mark 0.05, natural -0.23)"
-  },
-  {
-   "time": "2026-12-14T14:35:44-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "ANT",
-   "note": "stand_down: SPY is 4.5% below its 200-day with crash radar at 61 and most names are below VWAP, so the tape is hostile. ANT is already 2.9% above VWAP after a 10% run, which makes a fresh entry chase-prone with only about 85 minutes left, so I'm standing down and keeping ANT on watch for a clean pullback."
-  },
-  {
-   "time": "2026-12-14T14:35:30-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.43)"
-  },
-  {
-   "time": "2026-12-14T14:05:29-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.47)"
   }
  ],
  "reviews": [
@@ -3640,40 +3652,40 @@
  ],
  "radar": {
   "now": {
-   "score": 65,
+   "score": 67,
    "tier": "warning",
-   "market_score": 81,
-   "economy_score": 15,
+   "market_score": 84,
+   "economy_score": 14,
    "parts": {
     "trend": 75,
-    "drawdown": 76,
-    "volatility": 67,
-    "breadth": 87,
-    "credit": 100,
-    "safety": 83,
-    "economy": 15
+    "drawdown": 77,
+    "volatility": 65,
+    "breadth": 100,
+    "credit": 99,
+    "safety": 86,
+    "economy": 14
    },
    "facts": {
-    "spy_vs_sma50_pct": -7.4,
-    "spy_vs_sma200_pct": -5.9,
-    "spy_off_high_pct": 11.4,
-    "spy_iv_pct": 19.2,
-    "spy_realized_vol_pct": 27.4,
-    "pct_above_50d": 30.0,
-    "breadth_sample": 506,
-    "junk_vs_treasuries_20d_pct": -3.25,
-    "havens_vs_spy_20d_pct": 6.6
+    "spy_vs_sma50_pct": -7.3,
+    "spy_vs_sma200_pct": -6.0,
+    "spy_off_high_pct": 11.5,
+    "spy_iv_pct": 19.7,
+    "spy_realized_vol_pct": 27.0,
+    "pct_above_50d": 24.7,
+    "breadth_sample": 511,
+    "junk_vs_treasuries_20d_pct": -2.97,
+    "havens_vs_spy_20d_pct": 6.9
    },
    "economy": {
     "status": "on",
-    "as_of": "2026-12-15",
-    "yield_curve_10y_2y": 0.14,
+    "as_of": "2026-12-16",
+    "yield_curve_10y_2y": 0.17,
     "jobless_claims_4wk": 191750,
     "claims_vs_1yr_low_pct": 0.0,
-    "junk_bond_spread_pct": 3.8,
+    "junk_bond_spread_pct": 3.85,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-15T15:35-05:00"
+   "at": "2026-12-16T09:35-05:00"
   },
   "history": [
    {
@@ -3898,7 +3910,12 @@
    },
    {
     "date": "2026-12-15",
-    "score": 65,
+    "score": 66,
+    "tier": "warning"
+   },
+   {
+    "date": "2026-12-16",
+    "score": 67,
     "tier": "warning"
    }
   ],
@@ -3919,19 +3936,19 @@
  },
  "playbooks": {
   "scalper": {
-   "date": "2026-12-15",
-   "made_at": "2026-12-15T15:35-05:00",
+   "date": "2026-12-16",
+   "made_at": "2026-12-16T09:36-05:00",
    "watch": [
-    "NET",
+    "IWM",
     "ORCL",
-    "AMD"
+    "NVDA"
    ],
-   "aggression": "stand_down",
-   "why": "Only about 15 minutes remain before the 3:50 flatten, which is not enough room for a new scalp to play out. SPY is in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm standing down and keeping NET, ORCL, and AMD on watch for the open.",
-   "slices": 2,
-   "target_pct": 0.5,
+   "aggression": "defensive",
+   "why": "SPY is in a downtrend, 6% below its 200-day average, with a crash radar warning at 67, so I'm limiting longs to half-size VWAP bounces in IWM and two strong uptrending leaders. Tight target, stop and hold time, and no breakout chasing until the tape confirms.",
+   "slices": 3,
+   "target_pct": 0.4,
    "stop_pct": 0.3,
-   "max_hold_min": 20
+   "max_hold_min": 30
   },
   "hyper": {
    "date": "2026-10-29",
@@ -4360,7 +4377,5 @@
   "built": "2026-12-15T07:40-05:00",
   "pool_size": 7426,
   "core_size": 500
- },
- "recap_updated": "2026-12-15T16:40-05:00",
- "plans_updated": "2026-12-16T07:40-05:00"
+ }
 }

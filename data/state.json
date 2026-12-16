@@ -9,10 +9,8 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-15",
-  "counts": {
-   "scalper": 1
-  }
+  "date": "2026-12-16",
+  "counts": {}
  },
  "agents": {
   "trend": {
@@ -305,18 +303,7 @@
     "settled_cash_at_plan": 626.52,
     "budgets_clamped": 0
    },
-   "unsettled": [
-    {
-     "amount": 55.32,
-     "settles": "2026-12-16",
-     "note": "sold ARGX"
-    },
-    {
-     "amount": 53.5,
-     "settles": "2026-12-16",
-     "note": "sold BAH"
-    }
-   ],
+   "unsettled": [],
    "focus": {
     "lean_in": [
      "Communication Services"
@@ -1237,10 +1224,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "SPY is 3.9% below its 200-day with crash radar at 55 (warning). The only Financials candidates are already held or just stopped out, and CPAY is 19.7% extended and outside the lean-in sector. Stay flat on new risk and hold XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
-    },
-    {
-     "date": "2026-12-11",
      "note": "Stay flat on new risk while SPY is below its 200-day in a warning-tier radar (55). AAPL is tagged Financials but is Technology (avoid sector, 10% extended), SCHD was just stopped out so re-entry is churn, and CPAY is 19.7% extended. Hold XLF, IWD and UPS to their stops and targets."
     },
     {
@@ -1394,6 +1377,10 @@
     {
      "date": "2026-12-15",
      "note": "SPY is still 5.9% below its 200-day with crash radar at 65, so the no-new-risk gate holds. No positions are open (IWD and UPS already closed). Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2867,7 +2854,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 692.34
+     "last": 691.45
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2883,7 +2870,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.34
+     "last": 691.45
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2899,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 692.34
+     "last": 691.45
     }
    },
    "status": "active",
@@ -2990,7 +2977,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.5,
+     "exit_half_spread": 1.645,
      "peak_mark": 1.09
     }
    },
@@ -3571,19 +3558,19 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-15",
-    "made_at": "2026-12-15T15:35-05:00",
+    "date": "2026-12-16",
+    "made_at": "2026-12-16T09:36-05:00",
     "watch": [
-     "NET",
+     "IWM",
      "ORCL",
-     "AMD"
+     "NVDA"
     ],
-    "aggression": "stand_down",
-    "why": "Only about 15 minutes remain before the 3:50 flatten, which is not enough room for a new scalp to play out. SPY is in a downtrend, 5.9% below its 200-day average, with crash radar at 65, so I'm standing down and keeping NET, ORCL, and AMD on watch for the open.",
-    "slices": 2,
-    "target_pct": 0.5,
+    "aggression": "defensive",
+    "why": "SPY is in a downtrend, 6% below its 200-day average, with a crash radar warning at 67, so I'm limiting longs to half-size VWAP bounces in IWM and two strong uptrending leaders. Tight target, stop and hold time, and no breakout chasing until the tape confirms.",
+    "slices": 3,
+    "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 20
+    "max_hold_min": 30
    },
    "scalp_day": {
     "date": "2026-12-15",
