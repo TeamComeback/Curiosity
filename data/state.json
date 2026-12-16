@@ -59,10 +59,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "In a SPY downtrend with crash radar at 55, take only high-volume breakdowns sized to the premium; skip KRE (correlated with HBAN) and HAL (Energy is 0 for 4)."
-    },
-    {
-     "date": "2026-12-11",
      "note": "In a SPY downtrend with crash radar at 55, take only high-volume breakdowns sized to premium, and skip correlated names like KRE."
     },
     {
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed the only candidate, CSTE: at $0.15 it is a stale sub-$0.16 breakdown with the 0.37 level far above price and likely illiquid puts. Holding the STLA put to its 3.06 underlying stop and keeping settled cash for a fresh breakdown that fits a normal premium budget."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Passed the only candidate, CSTE, again: a $0.15 stock with the 0.37 breakdown level far above price is stale and its puts are likely illiquid. Holding the STLA put to its 3.06 underlying stop and keeping settled cash for a fresh breakdown or breakout that fits a normal premium budget."
     }
    ],
    "last_exits": {
@@ -1255,10 +1255,6 @@
    "max_dd": 0.0633,
    "notes": [
     {
-     "date": "2026-12-11",
-     "note": "SPY is below its 200-day with crash radar at 55 (warning). SBUX (RSI2 0.3, about 1.1:1) is the only new setup that clears the ratio, but it is Consumer Discretionary, outside the lean-in sector, in a down tape, so I'm passing. Hold XLF, IWD and UPS to their stops and targets, and wait for SPY to rec"
-    },
-    {
      "date": "2026-12-14",
      "note": "SPY is still below its 200-day with crash radar at 60 (warning). SCHD is a re-entry after a 12/11 stop and correlates with XLF and IWD, LIN is about 0.75:1, and DRI is about 0.3:1, so I'm staying flat on new risk and holding XLF, IWD and UPS to their stops and targets until SPY reclaims its 200-day."
     },
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-16",
      "note": "Stay flat while SPY is below its 200-day and radar is in warning. ICE passes the 0.8:1 floor (~0.82:1) but is 11.6% extended, so it fails the clean-washout bar. Re-check TRV and SPGI only after SPY closes back above its 200-day and their triggers hit."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Gate still holds: SPY is 5.2% below its 200-day with radar at 65, so no new risk. ICE (~0.88:1) is 11.3% extended, and MAR and DIS pass on ratio but sit outside Financials. Re-check TRV and SPGI only after SPY closes back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2886,7 +2886,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 696.68
+     "last": 697.22
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2902,7 +2902,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 696.68
+     "last": 697.22
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2918,7 +2918,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 696.68
+     "last": 697.22
     }
    },
    "status": "active",
@@ -2951,7 +2951,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.035
+     "last": 41.18
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2968,7 +2968,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 205.03
+     "last": 205.4
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2985,7 +2985,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 26.8
+     "last": 26.87
     }
    },
    "status": "active",
@@ -3643,23 +3643,22 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T14:05-05:00",
+    "made_at": "2026-12-16T14:35-05:00",
     "watch": [
      "SPY",
-     "QQQ",
      "IWM",
-     "MSFT",
-     "AMZN",
+     "MU",
+     "AAPL",
      "GOOGL",
-     "XLV",
-     "MU"
+     "META",
+     "SNDK"
     ],
     "aggression": "defensive",
-    "why": "The crash radar is at a warning level of 65 and SPY is 5.3% below its 200-day SMA, so I'm keeping half-size VWAP bounces only. I'm widening the watch to the liquid, clean 1-minute uptrends that are above VWAP, since the setups are still developing and a 0.4/0.3 bracket suits a scalp this size.",
+    "why": "The crash radar is at 65 and SPY is 5.2% below its 200-day SMA, so I'm keeping defensive, half-size VWAP bounces only. These names are in 1-minute uptrends and above both VWAP and their opening range, and the 25-minute hold fits the roughly 75 minutes left before the 3:50 flat.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 25
    },
    "scalp_day": {
     "date": "2026-12-16",
