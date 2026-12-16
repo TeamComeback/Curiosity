@@ -10,7 +10,9 @@
  },
  "entries": {
   "date": "2026-12-16",
-  "counts": {}
+  "counts": {
+   "monkey": 1
+  }
  },
  "agents": {
   "trend": {
@@ -25,10 +27,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-10",
-     "note": "Passed on ADBE put: a 30-60 DTE ~0.5-delta put on a ~$201 stock likely costs roughly $900+, above the $405 available. Hold ARGX, NTSK, and BAH on default stops; wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
-    },
     {
      "date": "2026-12-10",
      "note": "Pass on ADBE: a 30-60 DTE ~0.5-delta put on a ~$200 stock likely costs well over the $405 available, so I won't resubmit. Hold ARGX, NTSK, and BAH on default stops and wait for a 3x-volume breakout or breakdown whose option premium fits settled cash."
@@ -184,6 +182,10 @@
     {
      "date": "2026-12-15",
      "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Passed CSTE (sub-$1 penny stock, puts unlikely to be liquid or fit), TFC and IEFA (ATM 30-60 DTE puts likely exceed a normal budget). Only take breakdowns that fit normal risk size."
     }
    ],
    "last_exits": {
@@ -1224,10 +1226,6 @@
    "notes": [
     {
      "date": "2026-12-11",
-     "note": "Stay flat on new risk while SPY is below its 200-day in a warning-tier radar (55). AAPL is tagged Financials but is Technology (avoid sector, 10% extended), SCHD was just stopped out so re-entry is churn, and CPAY is 19.7% extended. Hold XLF, IWD and UPS to their stops and targets."
-    },
-    {
-     "date": "2026-12-11",
      "note": "Stayed flat: SCHD was stopped out this morning and re-entering the same thesis is churn. CPAY's stop-to-target ratio is about 0.74:1 and it is 19.9% extended. SPY is below its 200-day in a warning-tier radar (54), so new risk waits for a reclaim of the 200-day. Holding XLF, IWD and UPS to their stop"
     },
     {
@@ -1381,6 +1379,10 @@
     {
      "date": "2026-12-16",
      "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
+    },
+    {
+     "date": "2026-12-16",
+     "note": "SPY is 6.3% below its 200-day with crash radar at 67, so the no-new-risk gate holds. Stay flat; TRV (only at or below 373 with RSI(2) under 10) and SPGI (only at or below 438) wait for SPY to close back above its 200-day."
     }
    ],
    "last_exits": {
@@ -2854,7 +2856,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 691.45
+     "last": 689.26
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2870,7 +2872,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 691.45
+     "last": 689.26
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2886,7 +2888,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 691.45
+     "last": 689.26
     }
    },
    "status": "active",
@@ -2895,15 +2897,33 @@
    "closed": 0,
    "wins": 0,
    "peak": 1001.41,
-   "max_dd": 0.1084,
+   "max_dd": 0.1094,
    "notes": [],
    "last_exits": {},
    "unsettled": []
   },
   "monkey": {
-   "cash": 823.78,
+   "cash": 591.97,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-90b608e192": {
+     "kind": "stock",
+     "symbol": "DRAM",
+     "qty": 5.7041,
+     "entry": 40.64,
+     "cost": 231.81,
+     "hold_days": 6,
+     "direction": "long",
+     "stop": 34.49,
+     "atr": 2.986,
+     "opened": "2026-12-16T10:05:58-05:00",
+     "thesis": "Dart landed on DRAM",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Technology",
+     "last": 40.46
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3559,14 +3579,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-16",
-    "made_at": "2026-12-16T09:36-05:00",
+    "made_at": "2026-12-16T10:06-05:00",
     "watch": [
+     "MU",
+     "SNDK",
+     "XLV",
      "IWM",
-     "ORCL",
-     "NVDA"
+     "SOXL"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a downtrend, 6% below its 200-day average, with a crash radar warning at 67, so I'm limiting longs to half-size VWAP bounces in IWM and two strong uptrending leaders. Tight target, stop and hold time, and no breakout chasing until the tape confirms.",
+    "why": "SPY is still in a downtrend with crash radar at 67, so I'm keeping size at half and limiting trades to VWAP bounces. MU, SNDK and XLV are the only names trending up with volume, and SNDK is already extended above VWAP, so the extension cap should keep the code from chasing it.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,

@@ -1,45 +1,5 @@
 [
  {
-  "time": "2026-11-24T11:36:29-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-70%) (tried 0.95, 0.63, 0.32, 0.01; mark 1.00, natural -1.38)"
- },
- {
-  "time": "2026-11-24T11:36:50-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.01, natural -3.82)"
- },
- {
-  "time": "2026-11-24T11:36:57-05:00",
-  "type": "sizing",
-  "agent": "trend",
-  "symbol": "VALE",
-  "note": "$125.00 -> $62.50: half size while win rate 4/27 is under 30%"
- },
- {
-  "time": "2026-11-24T11:37:18-05:00",
-  "type": "unfilled",
-  "agent": "trend",
-  "symbol": "VALE261224P00009500"
- },
- {
-  "time": "2026-11-24T11:37:51-05:00",
-  "type": "open",
-  "agent": "volsell",
-  "symbol": "TLT",
-  "instrument": "spread",
-  "qty": 1,
-  "price": 0.2,
-  "cost": -19.0,
-  "stop": 0,
-  "thesis": "TLT IV is 1.37x realized (15.3% vs 11.1%), so selling the 80/79 bull put for about 0.21 credit with 30 DTE and one contract risking $79 is a defined-risk bet on rich vol; crash radar is 48 with SPY in a downtrend, so I'm keeping size to one contract and taking the 0.15 credit floor.",
-  "confidence": 2
- },
- {
   "time": "2026-11-24T11:37:54-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -5997,5 +5957,45 @@
   "agent": "scalper",
   "symbol": "IWM, ORCL, NVDA",
   "note": "defensive: SPY is in a downtrend, 6% below its 200-day average, with a crash radar warning at 67, so I'm limiting longs to half-size VWAP bounces in IWM and two strong uptrending leaders. Tight target, stop and hold time, and no breakout chasing until the tape confirms."
+ },
+ {
+  "time": "2026-12-16T10:05:26-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.74)"
+ },
+ {
+  "time": "2026-12-16T10:05:32-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "STLA",
+  "note": "$100.00 -> $50.00: half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-16T10:05:52-05:00",
+  "type": "unfilled",
+  "agent": "trend",
+  "symbol": "STLA270129P00003000"
+ },
+ {
+  "time": "2026-12-16T10:05:58-05:00",
+  "type": "open",
+  "agent": "monkey",
+  "symbol": "DRAM",
+  "instrument": "stock",
+  "qty": 5.7041,
+  "price": 40.64,
+  "cost": 231.81,
+  "stop": 34.49,
+  "thesis": "Dart landed on DRAM",
+  "confidence": 0
+ },
+ {
+  "time": "2026-12-16T10:06:02-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "MU, SNDK, XLV, IWM, SOXL",
+  "note": "defensive: SPY is still in a downtrend with crash radar at 67, so I'm keeping size at half and limiting trades to VWAP bounces. MU, SNDK and XLV are the only names trending up with volume, and SNDK is already extended above VWAP, so the extension cap should keep the code from chasing it."
  }
 ]
