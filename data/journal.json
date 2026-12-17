@@ -1,33 +1,5 @@
 [
  {
-  "time": "2026-11-25T11:05:26-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "VALE261224P00009500",
-  "note": "option target (+117%)"
- },
- {
-  "time": "2026-11-25T11:06:50-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-65%) (tried 1.12, 0.74, 0.38, 0.01; mark 1.17, natural -0.91)"
- },
- {
-  "time": "2026-11-25T11:07:54-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-98%) (tried 0.03, 0.02, 0.01; mark 0.08, natural -3.94)"
- },
- {
-  "time": "2026-11-25T11:35:25-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "VALE261224P00009500",
-  "note": "option target (+120%)"
- },
- {
   "time": "2026-11-25T11:36:50-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -5995,5 +5967,33 @@
   "agent": "scalper",
   "symbol": "IWM",
   "note": "defensive: SPY is 3.9% below its 200-day SMA with crash radar in warning, so I'm limiting trades to half-size VWAP reclaims in IWM, the one candidate with a clean uptrend and an overnight setup plan. Tight 0.4% target and 0.3% stop with a 45-minute hold keep risk small if the broader market keeps weakening."
+ },
+ {
+  "time": "2026-12-17T10:05:28-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.53)"
+ },
+ {
+  "time": "2026-12-17T10:05:37-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "LEN",
+  "note": "$250.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-17T10:05:37-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "LEN",
+  "note": "no put affordable within $59.69"
+ },
+ {
+  "time": "2026-12-17T10:05:47-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "IWM, SPY, XLV",
+  "note": "defensive: SPY is up intraday and above its opening range, but the 20-day trend is down, SPY is 3.3% below its 200-day SMA, and crash radar is at warning (56). I'm keeping half-size VWAP bounces only, limited to the most liquid names, with tight risk and a short hold."
  }
 ]

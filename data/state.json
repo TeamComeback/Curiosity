@@ -26,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.35,
+     "mark": 0.41,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -56,10 +56,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-11",
-     "note": "HBAN put is already open and candidate 0 duplicates it, so I'm not resubmitting. Holding ARGX, NTSK, BAH, and HBAN on default stops with about $361 settled for a clean 3x-volume breakout while SPY is in a downtrend."
-    },
     {
      "date": "2026-12-11",
      "note": "Candidate 0 (HBAN put) duplicates the open position, so don't resubmit. Hold ARGX, NTSK, BAH, and HBAN on default stops and wait for a fresh 3x-volume breakout that fits settled cash."
@@ -215,6 +211,10 @@
     {
      "date": "2026-12-17",
      "note": "No candidates today and SPY is in a downtrend (crash radar 57). Hold the STLA put to its 3.06 underlying stop and keep settled cash for a fresh 40-day breakout or breakdown with 3x+ volume."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Crash radar is in the warning zone and SPY is in a downtrend, so keep new put positions to a single high-volume breakdown at a time and hold the rest of the cash for trend breakouts or breakdowns with 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1255,10 +1255,6 @@
    "notes": [
     {
      "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI is the only candidate near the floor (about 0.97:1 from the live 453.15), but it would be a third Financials name next to XLF and IWD, and the plan gates new risk on SPY reclaiming its 200-day. Stay flat on new risk, hold XLF, IWD and U"
-    },
-    {
-     "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI at about 0.95:1 is the only candidate near the floor, but it would be a third correlated Financials name beside XLF and IWD. Stay flat on new risk until SPY reclaims its 200-day; hold XLF, IWD and UPS to their stops and targets."
     },
     {
@@ -1412,6 +1408,10 @@
     {
      "date": "2026-12-17",
      "note": "Stay flat: SPY is still below its 200-day (radar 57). No candidate clears the 0.8:1 floor inside Financials (CB is 0.40:1, LMT 0.94:1 but outside lean-in). Watch TRV only after SPY closes back above its 200-day and TRV opens at or below 373 with RSI(2) under 10."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Stay flat: SPY is still 3.3% below its 200-day with radar at 56, so the gate holds. TRV fails on live numbers (about 0.22:1 to the 374.29 target), and COR is 9.5% extended, so I wait for SPY to reclaim its 200-day and a clean washout."
     }
    ],
    "last_exits": {
@@ -2854,7 +2854,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 706.48
+     "last": 711.05
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2870,7 +2870,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.48
+     "last": 711.05
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2886,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 706.48
+     "last": 711.05
     }
    },
    "status": "active",
@@ -2919,7 +2919,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 42.345
+     "last": 42.74
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2936,7 +2936,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 214.24
+     "last": 211.44
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2953,7 +2953,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.03
+     "last": 27.19
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2970,7 +2970,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 178.81
+     "last": 179.17
     }
    },
    "status": "active",
@@ -3628,12 +3628,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-17",
-    "made_at": "2026-12-17T09:35-05:00",
+    "made_at": "2026-12-17T10:05-05:00",
     "watch": [
-     "IWM"
+     "IWM",
+     "SPY",
+     "XLV"
     ],
     "aggression": "defensive",
-    "why": "SPY is 3.9% below its 200-day SMA with crash radar in warning, so I'm limiting trades to half-size VWAP reclaims in IWM, the one candidate with a clean uptrend and an overnight setup plan. Tight 0.4% target and 0.3% stop with a 45-minute hold keep risk small if the broader market keeps weakening.",
+    "why": "SPY is up intraday and above its opening range, but the 20-day trend is down, SPY is 3.3% below its 200-day SMA, and crash radar is at warning (56). I'm keeping half-size VWAP bounces only, limited to the most liquid names, with tight risk and a short hold.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
