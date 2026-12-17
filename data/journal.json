@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-25T09:37:15-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.02, natural -3.78)"
- },
- {
-  "time": "2026-11-25T09:37:27-05:00",
-  "type": "rule_block",
-  "agent": "monkey",
-  "symbol": "ORCL",
-  "note": "already holding ORCL"
- },
- {
   "time": "2026-11-25T09:37:29-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -5997,6 +5983,20 @@
   "type": "plan",
   "agent": "scalper",
   "note": "After-close review: keep. Nothing in today's session changes the case. The account had no trades, the IWM trigger never fired (+0.73% on the day), and the scorecard shows a 46% hit rate with a -0.22% average pick move. The fresh scan still shows high-ATR Technology names that a 0.3% stop can't handle, and the crash radar is at warning (65), which favors staying selective.",
+  "symbol": "IWM"
+ },
+ {
+  "time": "2026-12-16T20:10:13-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "Evening check-in: revise. SPY is still 5.3% below its 200-day with the crash radar at 65, so the no-new-risk gate still holds. SPGI is not in today's fresh scan, so its levels are unverified and I'm dropping it. TRV is still the only setup I'd consider, and only after the gate opens.",
+  "symbol": "TRV"
+ },
+ {
+  "time": "2026-12-16T20:10:19-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "Evening check-in: keep. Nothing in tonight's scan or news overturns the plan. Technology names are still moving 8-12% a day, far too wide for a 0.3% stop, and the crash radar is at 65 (warning) with SPY below its 50- and 200-day averages. Stop slippage also persists, so I'm not loosening risk.",
   "symbol": "IWM"
  }
 ]
