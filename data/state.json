@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.34,
+     "mark": 0.27,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -57,10 +57,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "Crash radar is 59 (warning), so I'm not adding size to the existing longs. CSCO stays passed under the Technology avoid rule. If this put is still unaffordable at $260, skip it rather than keep raising the budget."
-    },
     {
      "date": "2026-12-14",
      "note": "Passing on any BA put that is unaffordable at $260 rather than raising the budget again. Crash radar is at 60, so no size is added to the longs."
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-17",
      "note": "Crash radar is at 55 with SPY in a downtrend, so keep new breakdown puts to one at a time and size each premium budget to the contract's real price rather than resubmitting blocked budgets unchanged."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Size puts to the contract's real premium (about $340 for a 30-60 DTE near-ATM put), keep one new breakdown put at a time while crash radar is 40-70, and don't resubmit blocked budgets unchanged."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (radar 63), so my no-new-risk gate holds. Passing on SCHD (~0.97:1), SPGI, and MAR. Re-check TRV and SPGI at the open only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so my no-new-risk gate holds. No open positions. Re-check TRV and SPGI only after SPY closes back above its 200-day."
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-17",
      "note": "Stay flat with SPY below its 200-day (radar 55). No candidate clears the 0.8:1 floor on live prices: MCK (~0.91) is the only one that does, but it is Health Care, an avoid sector. Watch for the TRV trigger."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "SPY still below 200-day (radar 55). No candidate clears 0.8:1 on live prices except MCK, which is Health Care and extended. Stay flat; wait for TRV trigger (SPY above 200-day) or a clean Financials washout at 0.8:1+."
     }
    ],
    "last_exits": {
@@ -2855,7 +2855,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 718.385
+     "last": 717.91
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2871,7 +2871,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 718.385
+     "last": 717.91
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2887,7 +2887,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 718.385
+     "last": 717.91
     }
    },
    "status": "active",
@@ -2920,7 +2920,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 43.885
+     "last": 43.805
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2937,7 +2937,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 213.62
+     "last": 214.82
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2954,7 +2954,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.365
+     "last": 27.31
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2971,7 +2971,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 180.62
+     "last": 180.905
     }
    },
    "status": "active",
@@ -3047,7 +3047,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.26,
+     "exit_half_spread": 1.295,
      "peak_mark": 1.09
     }
    },
@@ -3640,18 +3640,17 @@
    ],
    "playbook": {
     "date": "2026-12-17",
-    "made_at": "2026-12-17T15:05-05:00",
+    "made_at": "2026-12-17T15:35-05:00",
     "watch": [
-     "SPY",
      "IWM",
      "XLV"
     ],
     "aggression": "stand_down",
-    "why": "Only about 45 minutes remain before the 3:50 flat cutoff, and the regime is risk-off: SPY is 2.3% below its 200-day SMA with crash radar in warning. Today's intraday strength in SPY and tech doesn't outweigh that with so little time left, so I'm standing down and keeping IWM, XLV, and SPY on watch f",
-    "slices": 4,
+    "why": "Only about 15 minutes remain before the 3:50 flat cutoff, which is too little time for a clean scalp, and the regime is risk-off with SPY 2.4% below its 200-day SMA and crash radar in warning. Stand down and keep IWM and XLV on watch for the next session.",
+    "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 10
    },
    "scalp_day": {
     "date": "2026-12-17",
