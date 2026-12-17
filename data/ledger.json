@@ -29419,5 +29419,59 @@
   ],
   "aggression": "stand_down",
   "why": "Only about 15 minutes remain before the 3:50 flat cutoff, which is too little time for a clean scalp, and the regime is risk-off with SPY 2.4% below its 200-day SMA and crash radar in warning. Stand down and keep IWM and XLV on watch for the next session."
+ },
+ {
+  "time": "2026-12-17T16:40:36-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-18",
+  "decision": "revise",
+  "why": "TRV is missing from today's fresh scan and SPY is still below its 200-day, so the TRV trigger can't fire; no candidate clears the 0.8:1 reward-to-risk floor.",
+  "summary": "Stay flat. Re-check at the next session: no new entries unless SPY closes above its 200-day and a verified Financials washout clears 0.8:1 reward-to-risk.",
+  "watchlist": []
+ },
+ {
+  "time": "2026-12-17T16:40:44-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-18",
+  "decision": "revise",
+  "why": "Today's only trades were two small XLV time-limit wins (+$0.41 total), and Health Care is now 3 for 3 (+$0.46), so it has earned a place in the focus. The crash radar is in warning (54), which favors defensive sectors, so Health Care and Consumer Staples fit better than another Industrials-only lean.",
+  "summary": "Stand aside by default. Look for one confirmed VWAP reclaim from a shallow pullback in XLV (Health Care) or IWM (Industrials), on at least 1.5x relative volume with SPY holding its early-session low. Keep the 0.4% target, 0.3% stop, 45-minute hold, $50 cap and 4 slices. Stay out of Technology and the other avoided sectors.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.78% ATR, 3-for-3 in this sector and defensive under warning)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low and there is no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR, best-evidenced sector at +$1.90)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-17T16:40:44-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "lean_in": [
+   "Health Care",
+   "Industrials",
+   "Consumer Staples"
+  ],
+  "avoid": [
+   "Technology",
+   "Consumer Discretionary",
+   "Communication Services"
+  ],
+  "why": "Health Care is 3 for 3 (+$0.46) and XLV worked again today. Industrials is +$1.90 over 10 trades, and Consumer Staples is +$0.57 over 9. Crash radar at 54 favors defensive sectors. Technology is -$2.56 over 65 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services is only +$0.5",
+  "expires": "2026-12-31"
  }
 ]
