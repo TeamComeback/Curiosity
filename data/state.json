@@ -1460,16 +1460,16 @@
    },
    "plan": {
     "for_day": "2026-12-17",
-    "made_at": "2026-12-16T20:10-05:00",
-    "session": "Evening check-in",
-    "decision": "revise",
-    "why": "SPY is still 5.3% below its 200-day with the crash radar at 65, so the no-new-risk gate still holds. SPGI is not in today's fresh scan, so its levels are unverified and I'm dropping it. TRV is still the only setup I'd consider, and only after the gate opens.",
+    "made_at": "2026-12-17T07:40-05:00",
+    "session": "Pre-market call",
+    "decision": "keep",
+    "why": "Nothing has changed the gate: SPY is still about 5.3% below its 200-day with crash radar at 65 (warning), and the only fresh candidate that is a real Financials name, TRV, is already on the watchlist. The scan's sector tags are unreliable, so I am not adding the mis-tagged names.",
     "summary": "Stay flat. No new entries while SPY is below its 200-day. If SPY closes back above it, TRV is the only candidate: buy a starter only if it opens at or below 373 with RSI(2) under 10 and the scan still shows the washout.",
     "watchlist": [
      {
       "symbol": "TRV",
-      "setup": "Financials RSI(2) washout, 7.3% above its 200-day. Scan close 372.02, SMA5 377.98, ATR 7.37, RSI(2) 0.7. Stop about 1.25 ATR below entry (~9.2), target SMA5.",
-      "trigger": "Only after SPY closes above its 200-day. Then enter only if TRV opens at or below 373 with RSI(2) under 10. Skip above 373.",
+      "setup": "Financials (insurance) RSI(2) washout, 7.3% above its 200-day. Scan close 372.02, SMA5 377.98, ATR 7.37, RSI(2) 0.7. Stop about 1.25 ATR below entry (~9.2), target SMA5.",
+      "trigger": "Only after SPY closes above its 200-day. Then enter only if TRV opens at or below 373 with RSI(2) under 10 and the washout still shows. Skip if it opens above 373.",
       "instrument": "stock",
       "max_dollars": 100,
       "conviction": 3
@@ -1482,13 +1482,14 @@
      }
     ],
     "avoid": [
-     "All new risk while SPY is below its 200-day (-5.3%, radar 65, warning).",
-     "SPGI: not in today's fresh scan, so the setup can't be verified. Dropped until it reappears in a scan.",
-     "HLT, GWW, AAPL, MA, ICE, COR: the scan's Financials tags are unreliable (HLT, GWW, AAPL are not Financials names), and most of these are extended or only partly oversold.",
-     "MAR, DIS, RCL, U, FOXA, GD, RTX, CMG, LYV, TDG, FAST, SHW, MMM: outside the lean-in sector or only mildly oversold.",
+     "All new risk while SPY is below its 200-day (about -5.3%, radar 65, warning).",
+     "HLT, GWW, AAPL: scan tags them Financials but they are not Financials names, so the setup evidence does not apply.",
+     "MA, ICE, COR, MMM: Financials-tagged but extended (MA, ICE, COR) or only mildly oversold (MMM, RSI(2) 17.5 with no washout).",
+     "SPGI: not in today's fresh scan, so the setup can't be verified. Dropped until it reappears.",
+     "MAR, DIS, RCL, U, FOXA, GD, RTX, CMG, LYV, TDG, FAST, SHW: outside the lean-in sector or only mildly oversold.",
      "Technology, Health Care, Consumer Staples, Energy, Utilities, Broad market / other: negative or weak records in my results."
     ],
-    "brainstorm": "Before trusting the Financials edge, re-check each candidate's sector against its actual business, since the scan tags are wrong for several names. Only count setups that pass that check.",
+    "brainstorm": "Test whether requiring the crash radar to drop below 60 (not just SPY above its 200-day) improves the win rate on Financials washouts; log it as a gate variant before using it.",
     "revisions": [
      {
       "at": "2026-12-16T16:40-05:00",
@@ -1520,6 +1521,19 @@
         "setup": "Financials RSI(2) washout, 7.3% above its 200-day. Scan close 372.02, SMA5 377.9"
        }
       ]
+     },
+     {
+      "at": "2026-12-17T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "keep",
+      "why": "Nothing has changed the gate: SPY is still about 5.3% below its 200-day with crash radar at 65 (warning), and the only fresh candidate that is a real Financials name, TRV, is already on the watchlist. The scan's sector tags are unreliable, so I am not adding the mis-tagged names.",
+      "watch": [
+       {
+        "symbol": "TRV",
+        "instrument": "stock",
+        "setup": "Financials (insurance) RSI(2) washout, 7.3% above its 200-day. Scan close 372.02"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 981.28,
@@ -1533,14 +1547,11 @@
     "avoid": [
      "Technology",
      "Health Care",
-     "Consumer Staples",
-     "Energy",
-     "Utilities",
      "Broad market / other"
     ],
-    "why": "Financials is still my only proven edge: 7 wins in 11 trades, +8.20 total, 64% win rate. I'm keeping the focus through 12/30, but the scan's sector tags are unreliable, so the edge should be re-verified on correctly tagged names. Technology (-14.20 on 3 trades), Health Care (-4.63) and Broad market ",
-    "set_at": "2026-12-16T20:10-05:00",
-    "expires": "2026-12-30"
+    "why": "Financials is still my only proven edge (7 wins in 11 trades, +8.20, 64% win rate). Technology (-14.20 on 3 trades), Health Care (-4.63) and Broad market / other (-13.44 on 9 trades) are negative. The scan's sector tags are unreliable, so I'll re-verify the Financials edge on correctly tagged names ",
+    "set_at": "2026-12-17T07:40-05:00",
+    "expires": "2026-12-31"
    },
    "scorecard": [
     {
@@ -3628,16 +3639,24 @@
    },
    "plan": {
     "for_day": "2026-12-17",
-    "made_at": "2026-12-16T20:10-05:00",
-    "session": "Evening check-in",
-    "decision": "keep",
-    "why": "Nothing in tonight's scan or news overturns the plan. Technology names are still moving 8-12% a day, far too wide for a 0.3% stop, and the crash radar is at 65 (warning) with SPY below its 50- and 200-day averages. Stop slippage also persists, so I'm not loosening risk.",
-    "summary": "Stand aside by default. Watch IWM only for a VWAP reclaim after a shallow pullback on at least 1.5x relative volume, with SPY holding its early-session low. Keep the 0.4% target, 0.3% stop, 45-minute hold, and $50 cap. Stay out of Technology, Consumer Discretionary, and the other avoid-list names.",
+    "made_at": "2026-12-17T07:40-05:00",
+    "session": "Pre-market call",
+    "decision": "revise",
+    "why": "The market is still in warning (crash radar 65) with SPY 6.7% below its 50-day average and only 28% of stocks above it, so I'm not adding risk. The fresh scan adds fuel to the Technology avoid list: SNDK, AMD, MU, and NVDA carry 8-11% ATR against a 0.3% stop, and the SpaceX/Broadcom and NVIDIA headlines are event-driven. I'm adding XLV as a small, defensive second watch because Health Care is the ",
+    "summary": "Stand aside by default. Look for one tightly confirmed setup in IWM (Industrials) or XLV (Health Care): a shallow pullback, a VWAP reclaim on at least 1.5x relative volume, and SPY holding its early-session low. Keep 0.4% target, 0.3% stop, 45-minute hold, $50 cap, and 4 slices. No Technology, Consumer Discretionary, or Communication Services trades.",
     "watchlist": [
      {
       "symbol": "IWM",
-      "setup": "VWAP reclaim after a shallow pullback (Industrials proxy); requires relative volume of at least 1.5x, 1.9x or more preferred",
-      "trigger": "Price reclaims VWAP from a shallow pullback with at least 1.5x relative volume, and SPY holds above its early-session low",
+      "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.05% ATR)",
+      "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.5x relative volume (1.9x+ preferred) while SPY holds above its early-session low",
+      "instrument": "stock",
+      "max_dollars": 50,
+      "conviction": 2
+     },
+     {
+      "symbol": "XLV",
+      "setup": "Shallow pullback then VWAP reclaim (Health Care proxy, 1.87% ATR, defensive while crash radar is in warning)",
+      "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.5x relative volume, with SPY holding its early-session low and no broad risk-off selloff in the first 30 minutes",
       "instrument": "stock",
       "max_dollars": 50,
       "conviction": 1
@@ -3645,14 +3664,14 @@
     ],
     "position_plans": [],
     "avoid": [
-     "Technology (SNDK, NVDA, AMD, MU, INTC, TSM, TSLA, AVGO, SPCX, QQQ, SPY): ATR of 2-11% against a 0.3% stop; the sector is -$2.56 over 65 trades",
-     "META: four-state lawsuit, AI-related regulatory actions, and a -4.1% move make it unstable for a tight-stop scalp",
+     "Technology (SNDK, NVDA, AMD, MU, INTC, TSM, TSLA, AVGO, SPCX, QQQ, SPY): ATR of 2-11% against a 0.3% stop; sector is -$2.56 over 65 trades",
+     "SNDK, AMD, MU: large one-day moves (+9% to +12%) with ATR of 8-11%; chasing these is a reversal trap",
+     "SPCX and AVGO: SpaceX/Broadcom chip reports were denied, so expect whipsaw and wide spreads",
      "NVDA: New York probe into CEO dealings and ATR of about 9%",
-     "MU: insider share-sale proposal raises reversal risk after a large run",
-     "GOOGL and GOOG: Communication Services win rate is 42% over 12 trades; fresh $1B fine and multistate suit",
-     "MSFT and AMZN: Consumer Discretionary is -$0.96 over 12 trades"
+     "TSLA: senior VP share sale ($12M) and ATR of 5.6%",
+     "META: four-state lawsuit and AI-related regulatory actions make it unstable for a tight stop"
     ],
-    "brainstorm": "Once the sample reaches about 40 trades, test whether rel volume of 1.9x or more (3 wins in 4 so far) is the real filter. Keep the stop unchanged until then.",
+    "brainstorm": "Test a 'no-trade on warning-tier days' rule: when crash radar is 40-70 and SPY is below its 50-day, cut slices from 4 to 2 and require rel volume of 1.9x or more. This would reduce the frequency of marginal entries that look like the 0.5-0.99x fills I've been logging, but it should be judged on at l",
     "revisions": [
      {
       "at": "2026-12-16T16:40-05:00",
@@ -3679,6 +3698,24 @@
         "setup": "VWAP reclaim after a shallow pullback (Industrials proxy); requires relative vol"
        }
       ]
+     },
+     {
+      "at": "2026-12-17T07:40-05:00",
+      "session": "Pre-market call",
+      "decision": "revise",
+      "why": "The market is still in warning (crash radar 65) with SPY 6.7% below its 50-day average and only 28% of stocks above it, so I'm not adding risk. The fresh scan adds fuel to the Technology avoid list: SNDK, AMD, MU, and NVDA carry 8-11% ATR against a 0.3% stop, and the SpaceX/Broadcom and NVIDIA headlines are event-driven. I'm adding XLV as a small, defensive second watch because Health Care is the ",
+      "watch": [
+       {
+        "symbol": "IWM",
+        "instrument": "stock",
+        "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.05% ATR)"
+       },
+       {
+        "symbol": "XLV",
+        "instrument": "stock",
+        "setup": "Shallow pullback then VWAP reclaim (Health Care proxy, 1.87% ATR, defensive whil"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 1001.02,
@@ -3691,11 +3728,12 @@
     ],
     "avoid": [
      "Technology",
-     "Consumer Discretionary"
+     "Consumer Discretionary",
+     "Communication Services"
     ],
-    "why": "Industrials is the only sector with a meaningful positive sample (+$1.90 over 10 trades, 50% win rate). Consumer Staples is +$0.57 over 9 trades (56% win rate) and is defensive while the crash radar is in warning. Technology is -$2.56 over 65 trades and Consumer Discretionary is -$0.96 over 12. Samp",
-    "set_at": "2026-12-16T20:10-05:00",
-    "expires": "2026-12-30"
+    "why": "Industrials is the only sector with a meaningful positive sample (+$1.90 over 10 trades, 50% win rate). Consumer Staples is +$0.57 over 9 trades (56% win rate) and is defensive while the crash radar is in warning. Technology is -$2.56 over 65 trades. Consumer Discretionary (-$0.96 over 12) and Commu",
+    "set_at": "2026-12-17T07:40-05:00",
+    "expires": "2026-12-31"
    },
    "scorecard": [
     {
