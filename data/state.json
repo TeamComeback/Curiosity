@@ -12,7 +12,7 @@
   "date": "2026-12-17",
   "counts": {
    "monkey": 1,
-   "scalper": 1
+   "scalper": 2
   }
  },
  "agents": {
@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.35,
+     "mark": 0.28,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -57,10 +57,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-11",
-     "note": "Candidate 0 duplicates the HBAN put already open, so I'm not resubmitting. Holding ARGX, NTSK, BAH, and HBAN on default stops and waiting for a fresh 3x+ volume breakout that fits settled cash, with SPY in a downtrend and crash radar at 54."
-    },
     {
      "date": "2026-12-11",
      "note": "Candidate 0 duplicates the open HBAN put, so no new orders. Hold ARGX, NTSK, BAH, and HBAN on default stops and wait for a fresh 3x+ volume breakout that fits settled cash while SPY is in a downtrend."
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-17",
      "note": "Crash radar is in the warning zone, so I'm holding one new breakdown put at a time and keeping the rest of the settled cash for later setups."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Crash radar is in the warning zone, so keep to one new breakdown put at a time. Raise the premium budget rather than resubmit a blocked order unchanged."
     }
    ],
    "last_exits": {
@@ -1256,10 +1256,6 @@
    "notes": [
     {
      "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with radar at 60. SCHD (about 1.3:1) would be a third correlated Financials name after a 12/11 stop, so I'm staying flat on new risk and holding XLF, IWD and UPS to their stops and targets."
-    },
-    {
-     "date": "2026-12-14",
      "note": "SPY is still below its 200-day with crash radar at 61 (warning), so I'm staying flat on new risk. SCHD's 1.35:1 washout would be a third correlated Financials name after the 12/11 stop, so I'm passing. Holding IWD and UPS to their stops and targets; SBUX only if SPY reclaims its 200-day."
     },
     {
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-17",
      "note": "Flat gate holds: SPY below its 200-day and radar at 56. Live ratios fail 0.8:1 for ICE (0.70), COR (0.72), WMT (0.62), XLP (0.37), CL (0.41). MCK passes ratio (~1.05:1) but is Health Care, an avoid sector, and 14.6% extended. Wait for the TRV trigger."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Stay flat while SPY is below its 200-day (radar 56). Live reward-to-risk fails the 0.8:1 floor for ICE (~0.67), COR (~0.67), WMT (~0.54), CL (~0.41), KO (~0.27). MCK (~0.92) passes the ratio but is Health Care, an avoid sector, and 15% extended. Wait for SPY to reclaim its 200-day, then a clean wash"
     }
    ],
    "last_exits": {
@@ -2855,7 +2855,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 712.71
+     "last": 715.13
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2871,7 +2871,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 712.71
+     "last": 715.13
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2887,7 +2887,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 712.71
+     "last": 715.13
     }
    },
    "status": "active",
@@ -2920,7 +2920,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 43.08
+     "last": 43.3
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2937,7 +2937,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 213.38
+     "last": 213.055
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2954,7 +2954,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.26
+     "last": 27.27
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2971,7 +2971,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 179.45
+     "last": 180.27
     }
    },
    "status": "active",
@@ -3558,9 +3558,32 @@
    ]
   },
   "scalper": {
-   "cash": 1001.21,
+   "cash": 876.07,
    "reserved": 0.0,
-   "positions": {},
+   "positions": {
+    "pos-5b7fa4066d": {
+     "kind": "stock",
+     "symbol": "XLV",
+     "qty": 0.7065,
+     "entry": 177.126,
+     "cost": 125.14,
+     "play": "scalp",
+     "direction": "long",
+     "stop": 176.56,
+     "atr": 0,
+     "opened": "2026-12-17T11:29:51-05:00",
+     "thesis": "VWAP pullback bounce on XLV: 2.06x volume, +0.20% vs VWAP; target +0.4%, stop -0.3%",
+     "confidence": 3,
+     "signals": {},
+     "sector": "Health Care",
+     "setup": "VWAP pullback bounce",
+     "target_pct": 0.4,
+     "stop_pct": 0.3,
+     "max_hold_min": 45,
+     "last": 177.35,
+     "peak_gain": 0.12646364734707483
+    }
+   },
    "status": "active",
    "status_reason": "",
    "status_at": null,
@@ -3635,14 +3658,14 @@
    ],
    "playbook": {
     "date": "2026-12-17",
-    "made_at": "2026-12-17T11:05-05:00",
+    "made_at": "2026-12-17T11:35-05:00",
     "watch": [
      "XLV",
      "IWM",
      "SPY"
     ],
     "aggression": "defensive",
-    "why": "SPY is still 3.1% below its 200-day SMA with crash radar at warning (56), so I'm keeping half-size VWAP bounces only in the defensive names XLV and IWM, with SPY as the market gauge. Tech and consumer names with strong setups stay off the list, per the overnight plan's restriction, and the 0.4% targ",
+    "why": "SPY is still below its 200-day SMA with crash radar at warning (56), so I'm keeping half-size VWAP bounces only in the defensive names XLV and IWM, with SPY as the gauge. The open XLV scalp is already working and the 0.4% target and 0.3% stop still fit the current chop.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
