@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-11-25T12:07:13-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.02, natural -3.93)"
- },
- {
-  "time": "2026-11-25T12:07:34-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "SPY, QQQ, NVDA",
-  "note": "defensive: SPY and QQQ are now above their opening ranges with steady uptrends, so the tape has firmed a bit, but the regime is still bearish (SPY 4% below its 200-day SMA, crash radar at 50), so I'm allowing only half-size VWAP bounces in the most liquid names. ANT is 4.3% above VWAP and too extended to chase"
- },
- {
-  "time": "2026-11-25T12:09:36-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "NVDA",
-  "note": "VWAP pullback bounce skipped: 1.21x volume < 1.5x"
- },
- {
   "time": "2026-11-25T12:35:26-05:00",
   "type": "exit_unfilled",
   "agent": "trend",
@@ -6008,5 +5987,26 @@
   "opened": "2026-12-17T10:09:50-05:00",
   "confidence": 3,
   "thesis": "VWAP pullback bounce on XLV: 2.64x volume, +0.16% vs VWAP; target +0.4%, stop -0.3%"
+ },
+ {
+  "time": "2026-12-17T11:05:28-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.53)"
+ },
+ {
+  "time": "2026-12-17T11:05:34-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "CARR",
+  "note": "$180.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-17T11:05:34-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "CARR",
+  "note": "no put affordable within $59.69"
  }
 ]
