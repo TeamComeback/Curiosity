@@ -59,10 +59,6 @@
    "notes": [
     {
      "date": "2026-12-14",
-     "note": "Passed CSCO because Technology is on my avoid list. Took BA put with a larger budget after the earlier $60.70 budget was blocked, keeping about $220 settled. Crash radar is at 59, so no size added to the longs."
-    },
-    {
-     "date": "2026-12-14",
      "note": "The earlier $60.70 budget was blocked, so this retry uses a larger $260 budget, which leaves about $183 settled. Crash radar is at 59, so no size is added to the longs, and CSCO stays passed because Technology is on my avoid list."
     },
     {
@@ -216,6 +212,10 @@
     {
      "date": "2026-12-17",
      "note": "Size puts to the contract's actual premium and keep one new breakdown put at a time while crash radar is 40-70."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Size puts to the contract's real premium: two prior $59.69 budgets were far too small, so a $340 budget should clear a 30-60 DTE near-ATM put. Keep one new breakdown put at a time while crash radar is 40-70."
     }
    ],
    "last_exits": {
@@ -1255,10 +1255,6 @@
    "max_dd": 0.0633,
    "notes": [
     {
-     "date": "2026-12-14",
-     "note": "SPY is below its 200-day with crash radar at 61, and SCHD (about 1.37:1) would be a third Financials name beside open IWD after the 12/11 stop, so I'm passing. Hold IWD and UPS to their stops and targets; revisit only if SPY reclaims its 200-day."
-    },
-    {
      "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-4.7%) with radar at 63, so no new risk. SCHD at about 0.82:1 is marginal and fails my own gate, so I'm passing. Re-check Financials washouts (TRV, SPGI, SCHD) only after SPY closes back above its 200-day."
     },
@@ -1413,6 +1409,10 @@
     {
      "date": "2026-12-17",
      "note": "Stay flat: SPY is 2.6% below its 200-day (radar 55). Only COR clears 0.8:1 on live prices (~0.84:1), but it is 9.4% extended and a Health Care name in reality, an avoid sector. Wait for SPY to reclaim its 200-day or a clean washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Stay flat: SPY is still below its 200-day (radar 55), and no candidate clears the 0.8:1 floor on live prices (CME ~0.75:1, CL ~0.45:1, COR ~0.7:1, KO ~0.26:1, FOXA ~0.28:1). Waiting for the TRV trigger or a clean washout that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -2855,7 +2855,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 716.42
+     "last": 716.11
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2871,7 +2871,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 716.42
+     "last": 716.11
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2887,7 +2887,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 716.42
+     "last": 716.11
     }
    },
    "status": "active",
@@ -2920,7 +2920,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 43.565
+     "last": 43.615
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2937,7 +2937,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 213.445
+     "last": 213.58
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2954,7 +2954,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.36
+     "last": 27.34
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2971,7 +2971,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 180.66
+     "last": 180.19
     }
    },
    "status": "active",
@@ -3047,7 +3047,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.215,
+     "exit_half_spread": 1.26,
      "peak_mark": 1.09
     }
    },
@@ -3640,14 +3640,14 @@
    ],
    "playbook": {
     "date": "2026-12-17",
-    "made_at": "2026-12-17T14:05-05:00",
+    "made_at": "2026-12-17T14:35-05:00",
     "watch": [
      "XLV",
      "IWM",
      "SPY"
     ],
-    "aggression": "defensive",
-    "why": "SPY is still below its 200-day SMA with the crash radar in warning, so I'm keeping half-size VWAP bounces only in XLV and IWM, with SPY as the regime gauge. The tech names look strong, but I'm not adding risk in this regime, and the 45-minute hold keeps the afternoon trades flat well before the clos",
+    "aggression": "stand_down",
+    "why": "SPY is 2.6% below its 200-day SMA with 1-minute trend down and crash radar in warning, and most candidates are trending down intraday. With about 75 minutes before the 3:50 flat cutoff, the afternoon doesn't justify new risk, so I'm standing down while keeping XLV, IWM, and SPY on watch for a clean ",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
