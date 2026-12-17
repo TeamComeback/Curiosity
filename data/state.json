@@ -9,10 +9,9 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "counts": {
-   "monkey": 3,
-   "trend": 1
+   "monkey": 1
   }
  },
  "agents": {
@@ -27,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.43,
+     "mark": 0.35,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -46,7 +45,7 @@
      },
      "sector": "Broad market / other",
      "low_water": 2.725,
-     "exit_half_spread": 0.025
+     "exit_half_spread": 0.05
     }
    },
    "status": "active",
@@ -57,10 +56,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-11",
-     "note": "HBAN put is already filled, so candidate 0 is a duplicate and I'm not resubmitting it. Holding ARGX, NTSK, BAH, and HBAN on default stops with about $361 settled for a clean high-volume breakout while crash radar is at 54."
-    },
     {
      "date": "2026-12-11",
      "note": "HBAN put is already open and candidate 0 duplicates it, so I'm not resubmitting. Holding ARGX, NTSK, BAH, and HBAN on default stops with about $361 settled for a clean 3x-volume breakout while SPY is in a downtrend."
@@ -216,6 +211,10 @@
     {
      "date": "2026-12-16",
      "note": "Passed CSTE again: at $0.185 the 0.37 breakdown level is far above price, so the setup is stale and its puts are likely illiquid. Hold the STLA put to its 3.06 underlying stop and wait for a fresh 40-day breakdown or breakout with 3x+ volume that fits a normal premium budget."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "No candidates today and SPY is in a downtrend (crash radar 57). Hold the STLA put to its 3.06 underlying stop and keep settled cash for a fresh 40-day breakout or breakdown with 3x+ volume."
     }
    ],
    "last_exits": {
@@ -1256,10 +1255,6 @@
    "notes": [
     {
      "date": "2026-12-14",
-     "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI (~0.88:1, Financials) is the only candidate near the floor, but Financials already has XLF and IWD open and the plan gates new risk on SPY reclaiming its 200-day. Hold XLF, IWD and UPS to their stops and targets, and wait for the gate t"
-    },
-    {
-     "date": "2026-12-14",
      "note": "SPY is still below its 200-day with radar at 59 (warning). SPGI is the only candidate near the floor (about 0.97:1 from the live 453.15), but it would be a third Financials name next to XLF and IWD, and the plan gates new risk on SPY reclaiming its 200-day. Stay flat on new risk, hold XLF, IWD and U"
     },
     {
@@ -1413,6 +1408,10 @@
     {
      "date": "2026-12-16",
      "note": "Gate holds: SPY is 5.2% below its 200-day with radar at 65, so no new risk. TRV and SPGI wait for SPY to close back above its 200-day, then their triggers."
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Stay flat: SPY is still below its 200-day (radar 57). No candidate clears the 0.8:1 floor inside Financials (CB is 0.40:1, LMT 0.94:1 but outside lean-in). Watch TRV only after SPY closes back above its 200-day and TRV opens at or below 373 with RSI(2) under 10."
     }
    ],
    "last_exits": {
@@ -2855,7 +2854,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 697.15
+     "last": 706.48
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2871,7 +2870,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 697.15
+     "last": 706.48
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2887,7 +2886,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 697.15
+     "last": 706.48
     }
    },
    "status": "active",
@@ -2902,7 +2901,7 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 249.96,
+   "cash": 166.74,
    "reserved": 0.0,
    "positions": {
     "pos-90b608e192": {
@@ -2920,7 +2919,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.415
+     "last": 42.345
     },
     "pos-6e6d3c9195": {
      "kind": "stock",
@@ -2937,7 +2936,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 209.64
+     "last": 214.24
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2954,7 +2953,24 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 26.9
+     "last": 27.03
+    },
+    "pos-87e40b8b07": {
+     "kind": "stock",
+     "symbol": "MMM",
+     "qty": 0.4664,
+     "entry": 178.44,
+     "cost": 83.22,
+     "hold_days": 4,
+     "direction": "long",
+     "stop": 170.58,
+     "atr": 4.115,
+     "opened": "2026-12-17T09:35:40-05:00",
+     "thesis": "Dart landed on MMM",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Financials",
+     "last": 178.81
     }
    },
    "status": "active",
@@ -3030,7 +3046,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.655,
+     "exit_half_spread": 1.465,
      "peak_mark": 1.09
     }
    },
@@ -3611,19 +3627,17 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-16",
-    "made_at": "2026-12-16T15:35-05:00",
+    "date": "2026-12-17",
+    "made_at": "2026-12-17T09:35-05:00",
     "watch": [
-     "IWM",
-     "SPY",
-     "MU"
+     "IWM"
     ],
-    "aggression": "stand_down",
-    "why": "It is 3:35 PM with about 15 minutes before the 3:50 flat, so a 25-minute hold cannot finish inside the window. SPY is down, 5.2% below its 200-day SMA, and crash radar is at 65, so I'm staying flat and will reassess tomorrow's open.",
-    "slices": 1,
+    "aggression": "defensive",
+    "why": "SPY is 3.9% below its 200-day SMA with crash radar in warning, so I'm limiting trades to half-size VWAP reclaims in IWM, the one candidate with a clean uptrend and an overnight setup plan. Tight 0.4% target and 0.3% stop with a 45-minute hold keep risk small if the broader market keeps weakening.",
+    "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 25
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-16",
