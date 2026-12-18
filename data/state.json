@@ -1460,25 +1460,41 @@
    },
    "plan": {
     "for_day": "2026-12-18",
-    "made_at": "2026-12-17T16:40-05:00",
-    "session": "After-close review",
-    "decision": "revise",
-    "why": "TRV is missing from today's fresh scan and SPY is still below its 200-day, so the TRV trigger can't fire; no candidate clears the 0.8:1 reward-to-risk floor.",
-    "summary": "Stay flat. Re-check at the next session: no new entries unless SPY closes above its 200-day and a verified Financials washout clears 0.8:1 reward-to-risk.",
-    "watchlist": [],
+    "made_at": "2026-12-17T20:10-05:00",
+    "session": "Evening check-in",
+    "decision": "keep",
+    "why": "SPY is still 2.2% below its 200-day with the crash radar at 54 (warning), and the scan's sector tags are unreliable (HLT, COR, HAS, CMG and others are mis-tagged). Only ICE and CME are verified Financials, and neither has a washout that clears the 0.8:1 reward-to-risk floor. The scorecard (46% hit rate, 0.02% average move, 17% acted on) gives no reason to take risk early.",
+    "summary": "Stay flat. Enter only if SPY closes back above its 200-day and a verified Financials name (ICE or CME) is at RSI(2) under 10 with at least 0.8:1 reward-to-risk on the stop at 1.25 ATR and a target at the 5-day SMA. Re-check the scan at the next session open.",
+    "watchlist": [
+     {
+      "symbol": "ICE",
+      "setup": "Financials pullback, RSI(2) 17.5, 11.3% above SMA200, ATR 3.04; not yet a washout",
+      "trigger": "SPY closes above its 200-day AND ICE RSI(2) under 10 AND reward-to-risk at least 0.8:1 (stop 1.25 ATR below entry, target the 5-day SMA)",
+      "instrument": "stock",
+      "max_dollars": 150,
+      "conviction": 2
+     },
+     {
+      "symbol": "CME",
+      "setup": "Financials (exchange), RSI(2) 2.0, 8.6% above SMA200, ATR 5.09; washout, but reward-to-risk is about 0.7:1 at the current price",
+      "trigger": "SPY closes above its 200-day AND price confirms a bounce while reward-to-risk is at least 0.8:1 at entry",
+      "instrument": "stock",
+      "max_dollars": 150,
+      "conviction": 2
+     }
+    ],
     "position_plans": [
      {
       "symbol": "none",
-      "plan": "No open positions. No entries until the entry conditions are met."
+      "plan": "No open positions. Cash of $981.28 stays fully available. No entries until the trigger conditions are met."
      }
     ],
     "avoid": [
      "All new risk while SPY is below its 200-day (-2.2%, radar 54, warning).",
-     "HLT, GWW, AAPL, MA, ICE, COR, MMM: scan tags are unreliable or the names are extended or only mildly oversold.",
-     "SPGI, TRV: not in today's fresh scan, so the setup can't be verified.",
-     "MCK, CL, KO, CME, FOXA, LYV: Health Care or Consumer Staples, or below the 0.8:1 reward-to-risk floor."
+     "HLT, COR, HAS, CMG, SPOT, KO, CL, UL, CMCSA, DIS, LYV, FOXA, TKO, RTX, GD, VRSK, ACN: sector tags unreliable or the setups fail the reward-to-risk floor.",
+     "MCK and other Health Care names: Health Care is an avoid sector with a negative record (-4.63), and MCK is extended."
     ],
-    "brainstorm": "Test whether a SPY-above-200-day gate or a fixed 0.8:1 reward-to-risk floor is the binding constraint on entries.",
+    "brainstorm": "Test a version that requires a washout (RSI(2) under 5) plus a close back above the 5-day SMA before entry, to see whether the reward-to-risk floor filters out the weak bounces.",
     "revisions": [
      {
       "at": "2026-12-17T16:40-05:00",
@@ -1486,6 +1502,24 @@
       "decision": "revise",
       "why": "TRV is missing from today's fresh scan and SPY is still below its 200-day, so the TRV trigger can't fire; no candidate clears the 0.8:1 reward-to-risk floor.",
       "watch": []
+     },
+     {
+      "at": "2026-12-17T20:10-05:00",
+      "session": "Evening check-in",
+      "decision": "keep",
+      "why": "SPY is still 2.2% below its 200-day with the crash radar at 54 (warning), and the scan's sector tags are unreliable (HLT, COR, HAS, CMG and others are mis-tagged). Only ICE and CME are verified Financials, and neither has a washout that clears the 0.8:1 reward-to-risk floor. The scorecard (46% hit rate, 0.02% average move, 17% acted on) gives no reason to take risk early.",
+      "watch": [
+       {
+        "symbol": "ICE",
+        "instrument": "stock",
+        "setup": "Financials pullback, RSI(2) 17.5, 11.3% above SMA200, ATR 3.04; not yet a washou"
+       },
+       {
+        "symbol": "CME",
+        "instrument": "stock",
+        "setup": "Financials (exchange), RSI(2) 2.0, 8.6% above SMA200, ATR 5.09; washout, but rew"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 981.28,
@@ -1501,8 +1535,8 @@
      "Health Care",
      "Broad market / other"
     ],
-    "why": "Financials is my only positive record (7 wins in 11 trades, +8.20), but the scan's sector tags are unreliable, so I'll only trust Financials names I can verify.",
-    "set_at": "2026-12-17T16:40-05:00",
+    "why": "Financials is still my only clearly positive record (7 wins in 11 trades, +8.20), but only verified Financials names (ICE, CME) count. Technology (-14.20) and Broad market / other (-13.44) are losing, and Health Care has no wins (0 of 3).",
+    "set_at": "2026-12-17T20:10-05:00",
     "expires": "2026-12-31"
    },
    "scorecard": [
@@ -3616,15 +3650,15 @@
    },
    "plan": {
     "for_day": "2026-12-18",
-    "made_at": "2026-12-17T16:40-05:00",
-    "session": "After-close review",
-    "decision": "revise",
-    "why": "Today's only trades were two small XLV time-limit wins (+$0.41 total), and Health Care is now 3 for 3 (+$0.46), so it has earned a place in the focus. The crash radar is in warning (54), which favors defensive sectors, so Health Care and Consumer Staples fit better than another Industrials-only lean.",
-    "summary": "Stand aside by default. Look for one confirmed VWAP reclaim from a shallow pullback in XLV (Health Care) or IWM (Industrials), on at least 1.5x relative volume with SPY holding its early-session low. Keep the 0.4% target, 0.3% stop, 45-minute hold, $50 cap and 4 slices. Stay out of Technology and the other avoided sectors.",
+    "made_at": "2026-12-17T20:10-05:00",
+    "session": "Evening check-in",
+    "decision": "keep",
+    "why": "Today's two XLV VWAP-bounce trades both closed small winners (+$0.19, +$0.22), and Health Care and Industrials are still the best-evidenced sectors. Crash radar is at 54 (warning), which favors defensive sectors. Technology's -$2.56 over 65 trades and the sharp single-day moves in the fresh scan still argue against chasing high-ATR names.",
+    "summary": "Stand aside by default. Take at most one confirmed VWAP reclaim from a shallow pullback in XLV or IWM, on at least 1.9x relative volume (1.5x minimum), only if SPY holds its early-session low and there is no broad risk-off selloff in the first 30 minutes. Keep the 0.4% target, 0.3% stop, 45-minute hold, $50 cap and 4 slices.",
     "watchlist": [
      {
       "symbol": "XLV",
-      "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.78% ATR, 3-for-3 in this sector and defensive under warning)",
+      "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.78% ATR; wins on both trades today)",
       "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low and there is no broad risk-off selloff in the first 30 minutes",
       "instrument": "stock",
       "max_dollars": 50,
@@ -3632,7 +3666,7 @@
      },
      {
       "symbol": "IWM",
-      "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR, best-evidenced sector at +$1.90)",
+      "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR; best-evidenced sector at +$1.90 over 10 trades)",
       "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low",
       "instrument": "stock",
       "max_dollars": 50,
@@ -3642,13 +3676,13 @@
     "position_plans": [],
     "avoid": [
      "Technology (SNDK, NVDA, AMD, MU, INTC, TSM, TSLA, AVGO, SPCX, QQQ, SPY): ATR of 2-11% against a 0.3% stop; sector is -$2.56 over 65 trades",
-     "SNDK, AMD, MU: large one-day moves (+9% to +12%) with ATR of 8-11%; chasing these is a reversal trap",
+     "SNDK, AMD, MU, NVDA, INTC: one-day moves of +5% to +12% with ATR of 7-11%; chasing these is a reversal trap",
      "SPCX and AVGO: SpaceX/Broadcom chip reports were denied, so expect whipsaw and wide spreads",
-     "NVDA: Commerce probe timeline and congressional demands, ATR about 8%",
      "TSLA: senior VP share sale ($12M) and ATR of 5.5%",
-     "META: lawsuits and AI regulatory actions make it unstable for a tight stop"
+     "META: lawsuits and AI regulatory actions make it unstable for a tight stop",
+     "Consumer Discretionary and Communication Services: weak or flat results (-$0.96 and +$0.59 over 12 trades each, 33% and 42% win rates)"
     ],
-    "brainstorm": "Test a 1.9x+ relative-volume tier only in XLV and IWM for the next 10 sessions and log it separately. Do not change the stop or target until about 40 closed trades. Stop slippage is the bigger leak, so a limit-style exit or a slightly wider stop with a smaller slice is worth a paper test later.",
+    "brainstorm": "Test whether the 1.9x relative-volume filter is what separates winners from losers: log every VWAP reclaim with its rel-volume and only count 1.9x+ entries going forward. Do not change stop or target until there are about 40 trades.",
     "revisions": [
      {
       "at": "2026-12-17T16:40-05:00",
@@ -3667,6 +3701,24 @@
         "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR, best-evidenced"
        }
       ]
+     },
+     {
+      "at": "2026-12-17T20:10-05:00",
+      "session": "Evening check-in",
+      "decision": "keep",
+      "why": "Today's two XLV VWAP-bounce trades both closed small winners (+$0.19, +$0.22), and Health Care and Industrials are still the best-evidenced sectors. Crash radar is at 54 (warning), which favors defensive sectors. Technology's -$2.56 over 65 trades and the sharp single-day moves in the fresh scan still argue against chasing high-ATR names.",
+      "watch": [
+       {
+        "symbol": "XLV",
+        "instrument": "stock",
+        "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.78% ATR; wins on both trades "
+       },
+       {
+        "symbol": "IWM",
+        "instrument": "stock",
+        "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR; best-evidenced"
+       }
+      ]
      }
     ],
     "settled_cash_at_plan": 750.73,
@@ -3683,8 +3735,8 @@
      "Consumer Discretionary",
      "Communication Services"
     ],
-    "why": "Health Care is 3 for 3 (+$0.46) and XLV worked again today. Industrials is +$1.90 over 10 trades, and Consumer Staples is +$0.57 over 9. Crash radar at 54 favors defensive sectors. Technology is -$2.56 over 65 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services is only +$0.5",
-    "set_at": "2026-12-17T16:40-05:00",
+    "why": "Health Care is 3 for 3 (+$0.46) and XLV worked again today. Industrials is +$1.90 over 10 trades, and Consumer Staples is +$0.57 over 9. Crash radar at 54 favors defensive sectors. Technology is -$2.56 over 65 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services has a 42% win",
+    "set_at": "2026-12-17T20:10-05:00",
     "expires": "2026-12-31"
    },
    "scorecard": [
