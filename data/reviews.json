@@ -2406,5 +2406,122 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "agents": {
+   "meanrev": {
+    "summary": "Equity slipped from 984.60 to 981.28 (-6.88 realized) this week. Three of the four trades were stop-outs in correlated Financials/value ETFs (SCHD, XLF, IWD), opened while SPY was below its 200-day. Overall expectancy is about -0.26 per trade (40% wins, avg win 2.33 vs avg loss -1.98). Most of the damage came from regime and correlation rather than the parameters, so I'm making only small tweaks to raise the hit rate.",
+    "applied": [
+     {
+      "agent": "meanrev",
+      "param": "stop_atr",
+      "old": 1.25,
+      "new": 1.5,
+      "reason": "1.25 ATR is tight for a washout entry, and three stops hit in a row. A slightly wider stop should cut noise stop-outs without much extra risk per trade, and it should still clear the 0.8:1 reward-to-r"
+     },
+     {
+      "agent": "meanrev",
+      "param": "rsi_exit",
+      "old": 80,
+      "new": 70,
+      "reason": "Exiting at RSI(2) 80 asks for a near-full snap-back. Taking profit at 70 should lift the win rate toward the level this payoff ratio needs (about 46% or more) while keeping avg win near avg loss."
+     }
+    ],
+    "stats": {
+     "equity_now": 981.28,
+     "equity_week_ago": 984.6,
+     "closed_trades": 10,
+     "closed_this_week": 4,
+     "week_pnl": -6.88,
+     "win_rate": 40.0,
+     "avg_win": 2.33,
+     "avg_loss": -1.98,
+     "max_drawdown_pct": 6.3,
+     "avg_pnl_by_confidence": {
+      "2": -0.03,
+      "3": -2.29
+     },
+     "this_week_trades": [
+      {
+       "symbol": "SCHD",
+       "pnl": -2.37,
+       "note": "stop loss (underlying)",
+       "thesis": "SCHD RSI(2) 9.1 washout 5.7% above its 200-day in Financials, my lean-in sector (7 wins in 8); stop 34.28 to target 35.44 from 34.89 is about 0.90:1, clearing the 0.8:1 floor, taken as a small starter despite the down SPY tape.",
+       "confidence": 2
+      },
+      {
+       "symbol": "XLF",
+       "pnl": -2.29,
+       "note": "stop loss (underlying)",
+       "thesis": "XLF RSI(2) 2.4 washout 1.4% above its 200-day; at the live 55.035 price, the 53.89 stop to the 56.06 target is about 0.90:1 (1.025 reward vs 1.145 risk), clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8). Starter size because SPY is below its 200-day, and the morning notes' 0.75:1 figure is stale against the live price.",
+       "confidence": 3
+      },
+      {
+       "symbol": "IWD",
+       "pnl": -2.08,
+       "note": "stop loss (underlying)",
+       "thesis": "IWD RSI(2) 4.4 washout 3.1% above its 200-day, with a 246.61 stop to the 255.61 target from 250.735 at about 1.18:1 reward-to-risk, clearing the 0.8:1 floor in Financials, my lean-in sector (7 wins in 8); kept at a $100 starter because SPY is below its 200-day and I already hold SCHD and XLF.",
+       "confidence": 2
+      },
+      {
+       "symbol": "UPS",
+       "pnl": -0.14,
+       "note": "time stop",
+       "thesis": "UPS RSI(2) 1.9 washout only 4.7% above its 200-day at the live 109.47 price; stop 106.28 to target 114.60 is about 1.6:1 reward-to-risk, clearing the 0.8:1 floor. Taken as a $100 starter outside the lean-in sector because the live ratio is much better than the morning's and the extension is well below the avoid threshold.",
+       "confidence": 2
+      }
+     ]
+    }
+   },
+   "scalper": {
+    "summary": "Week P&L was +$1.93 on 4 trades, all winners, taking equity to $1001.43. Over 18 closed trades the edge is still thin (55.6% win rate, avg win 0.67 vs avg loss -0.83), and three of this week's four exits were time limits near 0.05-0.19%, so the sample is too small to justify retuning.",
+    "applied": [],
+    "stats": {
+     "equity_now": 1001.43,
+     "equity_week_ago": 999.5,
+     "closed_trades": 18,
+     "closed_this_week": 4,
+     "week_pnl": 1.93,
+     "win_rate": 55.6,
+     "avg_win": 0.67,
+     "avg_loss": -0.83,
+     "max_drawdown_pct": 1.0,
+     "avg_pnl_by_confidence": {
+      "3": 0.0
+     },
+     "this_week_trades": [
+      {
+       "symbol": "XLP",
+       "pnl": 0.07,
+       "note": "time limit, 32 min (+0.05%)",
+       "thesis": "VWAP pullback bounce on XLP: 1.61x volume, +0.23% vs VWAP; target +1.0%, stop -0.6%",
+       "confidence": 3
+      },
+      {
+       "symbol": "ANT",
+       "pnl": 1.45,
+       "note": "target hit (+0.60%)",
+       "thesis": "VWAP pullback bounce on ANT: 1.54x volume, +0.27% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "XLV",
+       "pnl": 0.19,
+       "note": "time limit, 46 min (+0.16%)",
+       "thesis": "VWAP pullback bounce on XLV: 2.64x volume, +0.16% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "XLV",
+       "pnl": 0.22,
+       "note": "time limit, 46 min (+0.19%)",
+       "thesis": "VWAP pullback bounce on XLV: 2.06x volume, +0.20% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      }
+     ]
+    }
+   }
+  }
  }
 ]
