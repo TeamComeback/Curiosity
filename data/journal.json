@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-11-27T12:35:06-05:00",
-  "type": "close",
-  "agent": "trend",
-  "symbol": "VALE261224P00009500",
-  "qty": 1,
-  "entry": 0.59,
-  "exit": 0.12,
-  "pnl": -57.5,
-  "note": "trailing stop on underlying",
-  "opened": "2026-11-24T12:06:58-05:00",
-  "confidence": 3,
-  "thesis": "VALE broke below its 40-day low at 9.46 on 3.9x relative volume, 36.9% under its 200-day SMA, so the trend-breakdown rule is met; the 10.12 underlying stop (2 ATR) caps the thesis, and the put limits the loss to premium."
- },
- {
-  "time": "2026-11-27T12:35:27-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-99%) (tried 0.01; mark 0.02, natural -1.35)"
- },
- {
   "time": "2026-11-27T12:36:50-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6026,5 +6005,19 @@
   "agent": "scalper",
   "symbol": "SPY, QQQ, NVDA, AVGO, AMD",
   "note": "defensive: SPY, QQQ, IWM and most large-cap tech are up and above their VWAPs with clean 1-minute trends, but the daily regime is still weak (SPY below its 200-day SMA, crash radar 45), so I'm keeping size small and limiting entries to half-size VWAP reclaims. I'm dropping AAPL and AMZN, which have turned down"
+ },
+ {
+  "time": "2026-12-18T12:35:27-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.53)"
+ },
+ {
+  "time": "2026-12-18T12:35:39-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "NVDA, AMD, MSFT, GOOGL, IWM",
+  "note": "defensive: Nothing has traded today and the daily regime is still weak (SPY below its 200-day, crash radar 46), so I'm keeping half-size VWAP bounces only. NVDA, AMD, MSFT and GOOGL are up, above VWAP and trending up on the 1-minute, while SPY and QQQ have rolled down on the 1-minute, so I'm narrowing the watc"
  }
 ]
