@@ -26,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.36,
+     "mark": 0.24,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -54,7 +54,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.46,
+     "mark": 0.35,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -73,7 +73,7 @@
      },
      "sector": "Real Estate",
      "low_water": 32.16,
-     "exit_half_spread": 0.125
+     "exit_half_spread": 0.04
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -94,7 +94,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 193.74,
+     "last": 192.11,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -116,7 +116,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 473.18,
+     "last": 471.83,
      "high_water": 473.18
     }
    },
@@ -126,12 +126,8 @@
    "closed": 32,
    "wins": 5,
    "peak": 1340.54,
-   "max_dd": 0.5883,
+   "max_dd": 0.592,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "No candidates and SPY is in a downtrend with crash radar at 60. Keep ARGX and BAH on their default stops, add no size, and only take breakouts that fit normal risk size."
-    },
     {
      "date": "2026-12-14",
      "note": "No candidates, SPY below its 200-day SMA, and crash radar at 61. Hold ARGX and BAH on their default stops, add no size, and skip any put that only fits by raising the budget."
@@ -287,6 +283,10 @@
     {
      "date": "2026-12-18",
      "note": "Passed on TE: sub-$1 put unlikely to fit the 30-60 DTE budget, two breakdown puts are already open, and Broad market/other is my worst sector. Holding existing stops while SPY is in a downtrend and crash radar is at 46."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Passed on TE: sub-$1 breakdown, my worst sector (Broad market/other, -$221 on 11 trades), and two breakdown puts already open. Holding stops and waiting for a clean trend breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -1327,10 +1327,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.6%) with the radar at 64, so the no-new-risk gate holds. Re-check TRV (about 1.16:1 live), SCHD, and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. Stay flat and re-check Financials washouts (TRV, SCHD, SPGI) only after SPY closes back above its 200-day."
     },
     {
@@ -1484,6 +1480,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is 1.2% below its 200-day with radar at 46 (warning). LLY is about 0.57:1 reward-to-risk, fails the 0.8:1 floor, and is Health Care, an avoid sector. SPDN is about 1.26:1 but is an inverse ETF in Broad market/other, an avoid sector. Wait for the ICE/CME triggers or a clean Financials "
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat: SPY is 1.0% below its 200-day with radar at 45 (warning). LLY fails the 0.8:1 floor (about 0.57:1) and is Health Care, an avoid sector. SPDN and DOG clear the ratio (about 1.3:1 and 1.2:1) but are inverse ETFs in Broad market/other, an avoid sector with a -13.44 record, and they bet again"
     }
    ],
    "last_exits": {
@@ -2937,7 +2937,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 726.8
+     "last": 728.065
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2953,7 +2953,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 726.8
+     "last": 728.065
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2969,7 +2969,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 726.8
+     "last": 728.065
     }
    },
    "status": "active",
@@ -3002,7 +3002,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.46
+     "last": 41.74
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3019,7 +3019,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.34
+     "last": 27.39
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -3036,7 +3036,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 187.28
+     "last": 187.55
     }
    },
    "status": "active",
@@ -3701,18 +3701,18 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T11:35-05:00",
+    "made_at": "2026-12-18T12:05-05:00",
     "watch": [
-     "AAPL",
-     "AMZN",
-     "NVDA",
      "SPY",
      "QQQ",
-     "XLV",
-     "IWM"
+     "NVDA",
+     "AVGO",
+     "AMD",
+     "IWM",
+     "XLV"
     ],
     "aggression": "defensive",
-    "why": "SPY and QQQ are above their opening ranges and VWAP, and AAPL, AMZN and NVDA are trending up with clean VWAP pullback potential, so half-size VWAP reclaims are reasonable. The daily regime is still weak (SPY below its 200-day SMA, crash radar 46), so I'm keeping size small, dropping MSFT (1-minute t",
+    "why": "SPY, QQQ, IWM and most large-cap tech are up and above their VWAPs with clean 1-minute trends, but the daily regime is still weak (SPY below its 200-day SMA, crash radar 45), so I'm keeping size small and limiting entries to half-size VWAP reclaims. I'm dropping AAPL and AMZN, which have turned down",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
