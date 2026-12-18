@@ -54,7 +54,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.48,
+     "mark": 0.47,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -73,7 +73,7 @@
      },
      "sector": "Real Estate",
      "low_water": 32.16,
-     "exit_half_spread": 0.065
+     "exit_half_spread": 0.035
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -94,7 +94,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 189.47,
+     "last": 189.32,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -116,7 +116,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 456.77,
+     "last": 455.94,
      "high_water": 473.18
     }
    },
@@ -128,10 +128,6 @@
    "peak": 1340.54,
    "max_dd": 0.5947,
    "notes": [
-    {
-     "date": "2026-12-15",
-     "note": "Passed DOV put: a 30-60 DTE ATM put on a $189 stock likely exceeds the $488 available, and raising the budget would break the normal-risk rule. Keep settled cash for a cleaner breakdown while crash radar is in the warning band."
-    },
     {
      "date": "2026-12-16",
      "note": "Passed CSTE (sub-$1 penny stock, puts unlikely to be liquid or fit), TFC and IEFA (ATM 30-60 DTE puts likely exceed a normal budget). Only take breakdowns that fit normal risk size."
@@ -287,6 +283,10 @@
     {
      "date": "2026-12-18",
      "note": "Broad market/other has been my worst sector, so keep breakdown-put size small, use the premium as the hard risk cap, and don't add to existing put exposure."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Passed on TE again. Its only put doesn't fit the $25 budget, Broad market/other is my worst sector (-$221 over 11 trades), and SPY is in a downtrend with crash radar at 46. Keep existing stops and wait for a 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -1327,10 +1327,6 @@
    "notes": [
     {
      "date": "2026-12-16",
-     "note": "SPY is still 6.0% below its 200-day with radar at 67, so the no-new-risk gate holds. TRV's live 372.37 stop/target gives about 0.61:1, below my 0.8:1 floor. Stay flat until SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
      "note": "SPY is 6.3% below its 200-day with crash radar at 67, so the no-new-risk gate holds. Stay flat; TRV (only at or below 373 with RSI(2) under 10) and SPGI (only at or below 438) wait for SPY to close back above its 200-day."
     },
     {
@@ -1484,6 +1480,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is 1.3% below its 200-day with radar at 47 (warning), so the gate is closed. LLY (~0.49:1) and RPRX (~0.29:1) fail the 0.8:1 floor and are Health Care, an avoid sector. SPDN clears the ratio (~1.26:1) but is an inverse ETF in the avoid Broad market/other sector. Wait for the ICE/CME t"
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat. FOXA's RSI(2) 9.9 washout fails the 0.8:1 floor (stop 66.10 vs target 69.00 is about 0.19:1), SPY is below its 200-day, and radar is 46. Wait for the ICE/CME triggers or a Financials setup that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -2937,7 +2937,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 725.95
+     "last": 727.14
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2953,7 +2953,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 725.95
+     "last": 727.14
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2969,7 +2969,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 725.95
+     "last": 727.14
     }
    },
    "status": "active",
@@ -3002,7 +3002,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.79
+     "last": 41.935
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3036,7 +3036,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 185.955
+     "last": 186.01
     }
    },
    "status": "active",
@@ -3701,13 +3701,13 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T14:36-05:00",
+    "made_at": "2026-12-18T15:06-05:00",
     "watch": [
      "XLV",
      "IWM"
     ],
     "aggression": "stand_down",
-    "why": "It's 2:36 PM with about 74 minutes before the 3:50 flat, SPY is in a downtrend below its 200-day, and the crash radar is in warning at 47. Most candidates are trending down or below VWAP, and neither XLV nor IWM has a setup yet, so I'm standing down and keeping them on watch for a rare confirmed VWA",
+    "why": "It's 3:06 PM, leaving about 44 minutes before the 3:50 flat, and the crash radar is in warning at 46 with SPY below its 200-day. Nothing has a live setup, and the late-day window is too short for a clean scalp, so I'm staying flat and keeping XLV and IWM on watch for a confirmed VWAP reclaim.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
