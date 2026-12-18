@@ -54,7 +54,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.32,
+     "mark": 0.4,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -94,7 +94,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 190.2,
+     "last": 190.11,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -128,10 +128,6 @@
    "peak": 1340.54,
    "max_dd": 0.5947,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "No candidates and SPY is below its 200-day SMA with crash radar at 61. Hold ARGX and BAH on their default stops, add no size, and skip any setup that only fits by raising the budget."
-    },
     {
      "date": "2026-12-14",
      "note": "No candidates and no game plan with SPY below its 200-day SMA and crash radar at 61. Hold ARGX and BAH on default stops, add no size, and pass on any setup that only fits by raising the budget."
@@ -287,6 +283,10 @@
     {
      "date": "2026-12-18",
      "note": "Passed on TE again: sub-$1 put unlikely to fit a 30-60 DTE budget, Broad market/other is my worst sector (-$221), and SPY is in a downtrend. Holding existing stops and waiting for a clean 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Passed on TE again: Broad market/other is my worst sector (-$221 over 11 trades), two breakdown puts are already open, and SPY is in a downtrend with crash radar at 46. Holding existing stops and waiting for a clean 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -1327,10 +1327,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.9%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-6.0%) with crash radar at 65, so the no-new-risk gate holds. Stay flat; re-check TRV, SPGI, and SCHD only after SPY closes back above its 200-day."
     },
     {
@@ -1484,6 +1480,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat with SPY below its 200-day (radar 46). LLY is about 0.58:1 and Health Care, SPDN and DOG clear the ratio but are inverse ETFs in the avoid sector. Wait for the ICE/CME triggers or a Financials washout at 0.8:1+."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat. SPY is below its 200-day (radar 46), so the gate is closed. LLY fails the 0.8:1 floor at about 0.57:1 and is Health Care, an avoid sector. SPDN and DOG clear the ratio but are inverse ETFs in Broad market/other, an avoid sector that doesn't fit the stocks-above-200-day washout thesis. Wai"
     }
    ],
    "last_exits": {
@@ -2937,7 +2937,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 727.48
+     "last": 727.3
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2953,7 +2953,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.48
+     "last": 727.3
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2969,7 +2969,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.48
+     "last": 727.3
     }
    },
    "status": "active",
@@ -3002,7 +3002,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.55
+     "last": 41.53
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3701,17 +3701,18 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T12:35-05:00",
+    "made_at": "2026-12-18T12:36-05:00",
     "watch": [
      "NVDA",
      "AMD",
      "MSFT",
      "GOOGL",
-     "IWM",
-     "XLV"
+     "GOOG",
+     "XLV",
+     "IWM"
     ],
     "aggression": "defensive",
-    "why": "Nothing has traded today and the daily regime is still weak (SPY below its 200-day, crash radar 46), so I'm keeping half-size VWAP bounces only. NVDA, AMD, MSFT and GOOGL are up, above VWAP and trending up on the 1-minute, while SPY and QQQ have rolled down on the 1-minute, so I'm narrowing the watc",
+    "why": "Nothing has traded yet and the regime is still weak (SPY below its 200-day, crash radar 46), so I'm keeping half-size VWAP bounces only. I'm limiting the watch to leaders that are above VWAP and trending up on the 1-minute, plus XLV and IWM for the defensive-rotation setups from the overnight plan.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
