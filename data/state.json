@@ -11,12 +11,12 @@
  "entries": {
   "date": "2026-12-18",
   "counts": {
-   "trend": 2
+   "trend": 3
   }
  },
  "agents": {
   "trend": {
-   "cash": 439.33,
+   "cash": 379.43,
    "reserved": 0.0,
    "positions": {
     "pos-56a596504c": {
@@ -54,7 +54,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.44,
+     "mark": 0.45,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -73,7 +73,7 @@
      },
      "sector": "Real Estate",
      "low_water": 32.16,
-     "exit_half_spread": 0.04
+     "exit_half_spread": 0.035
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -94,7 +94,29 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 194.555
+     "last": 196.15,
+     "high_water": 196.15
+    },
+    "pos-7032ccee16": {
+     "kind": "stock",
+     "symbol": "FFIV",
+     "qty": 0.1254,
+     "entry": 477.71,
+     "cost": 59.9,
+     "direction": "long",
+     "stop": 432.95,
+     "atr": 21.406,
+     "opened": "2026-12-18T11:05:34-05:00",
+     "thesis": "FFIV cleared its 40-day breakout at 471.88 on 3.2x relative volume, sits 25% above its 50-day and 27% above its 200-day SMA, and the 432.95 stop (about 9% risk) caps the loss at roughly $13 at this size while SPY is in a downtrend and crash radar is at 47.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 3.23,
+      "roc20_pct": 37.7,
+      "pct_vs_sma50": 25.3,
+      "pct_vs_sma200": 26.7
+     },
+     "sector": "Technology",
+     "last": 475.765
     }
    },
    "status": "active",
@@ -105,10 +127,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "Passed BA put: the $60.70 budget was blocked, and the only fix was raising it to $260, about 43% of equity on one premium-only bet with crash radar at 61. Keep the ARGX and BAH longs on default stops, add no size in the warning band, and skip setups that can't fill at normal risk size rather than ra"
-    },
     {
      "date": "2026-12-14",
      "note": "No candidates today and crash radar is at 60 (warning). Keep ARGX and BAH on their default stops, add no size, and only take breakouts that fit normal risk size."
@@ -264,6 +282,10 @@
     {
      "date": "2026-12-18",
      "note": "Skipping TE: sub-$1 puts are unlikely to fit a 30-60 DTE budget. Take trend breakouts only in stocks already in established uptrends, and keep position size small while SPY is in a downtrend."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Trend breakouts only in established uptrends at small size while SPY is in a downtrend; FTNT is already held, so I'm not adding to it."
     }
    ],
    "last_exits": {
@@ -1304,10 +1326,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. SCHD (1.26:1 live, Financials) is the closest candidate, but I'm passing and staying flat until SPY closes back above its 200-day. Re-check TRV first, then SCHD and SPGI."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.8%) with crash radar at 65, so the no-new-risk gate holds. SCHD (about 1.37:1 at 33.14) and TRV are the candidates; re-check them only after SPY closes back above its 200-day."
     },
     {
@@ -1461,6 +1479,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat: UL's live reward-to-risk is about 0.53:1 (0.73 reward vs 1.38 risk), below the 0.8:1 floor. SPY is still below its 200-day (radar 48), so the gate stays closed. Wait for the ICE/CME triggers or a washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat: SPY is 1.5% below its 200-day (radar 47). LLY fails the 0.8:1 floor (about 0.63:1) and is Health Care, an avoid sector. SPDN passes the ratio (about 1.17:1) but is a Broad market / other name, another avoid sector, and an inverse ETF that doesn't fit the washout thesis. Wait for SPY to re"
     }
    ],
    "last_exits": {
@@ -2914,7 +2936,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 720.56
+     "last": 724.55
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2930,7 +2952,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 720.56
+     "last": 724.55
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2946,7 +2968,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 720.56
+     "last": 724.55
     }
    },
    "status": "active",
@@ -2979,7 +3001,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.62
+     "last": 41.17
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2996,7 +3018,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.21
+     "last": 27.29
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -3013,7 +3035,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 185.865
+     "last": 186.9
     }
    },
    "status": "active",
@@ -3678,14 +3700,17 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T10:35-05:00",
+    "made_at": "2026-12-18T11:05-05:00",
     "watch": [
+     "MSFT",
+     "AAPL",
+     "AMZN",
      "XLV",
      "IWM",
-     "MSFT"
+     "SPY"
     ],
     "aggression": "defensive",
-    "why": "SPY is up on the day and above its opening range, but the daily regime is still down (below the 200-day SMA, crash radar at 48), so I'm keeping defensive half-size VWAP reclaims only. MSFT is added as a liquid, above-opening-range name that is trending up and sitting near VWAP, a cleaner pullback ca",
+    "why": "SPY is up and above its opening range, but the daily regime is still down (below the 200-day SMA, crash radar 47), so I'm keeping half-size VWAP reclaims only. MSFT, AAPL and AMZN are liquid, trending up and above their opening ranges, so they're the cleanest pullback candidates.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
