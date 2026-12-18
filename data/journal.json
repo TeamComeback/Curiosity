@@ -1,30 +1,5 @@
 [
  {
-  "time": "2026-11-27T16:40:30-05:00",
-  "type": "plan",
-  "agent": "scalper",
-  "note": "After-close review: keep. The fresh scan's top names are almost all Technology, the sector with a negative record (-$1.30 over 54 trades), and the news is tech-heavy with NVDA export controls and TSLA headlines. No Industrials or Consumer Staples name shows up in the scan, and crash radar is at 49 (warning), so the stand-aside plan still holds.",
-  "symbol": ""
- },
- {
-  "time": "2026-11-27T17:30:08-05:00",
-  "type": "param_change",
-  "agent": "meanrev",
-  "note": "stop_atr: 2.0 -> 1.5 (Average loss is twice the average win, and entries sit at about 0.8:1 reward-to-risk. A 1.5 ATR stop cuts loss size and lifts the reward-to-risk ratio on the same targets. The cost is some extra stop-)"
- },
- {
-  "time": "2026-11-27T17:30:08-05:00",
-  "type": "param_change",
-  "agent": "meanrev",
-  "note": "max_hold_days: 7 -> 5 (RSI(2) snap-backs usually resolve within 2-4 days. Trades that drift longer tend to be failed setups, so exiting at 5 days frees capital for fresh washouts and compounds faster.)"
- },
- {
-  "time": "2026-11-27T17:30:15-05:00",
-  "type": "param_change",
-  "agent": "scalper",
-  "note": "target_pct: 0.5 -> 0.4 (Gains are peaking around 0.3-0.35% before reversing, and several time-limit exits sit near 0%. A 0.4% target against a 0.3% stop still gives a ~1.33 reward-to-risk, which breaks even at ~43% win rate,)"
- },
- {
   "time": "2026-11-30T07:40:13-05:00",
   "type": "plan",
   "agent": "meanrev",
@@ -6023,5 +5998,33 @@
   "agent": "scalper",
   "symbol": "SPY, QQQ, AAPL, MSFT, AMZN",
   "note": "defensive: The regime is still a warning (SPY below its 200-day, crash radar 46), so I'm keeping half-size VWAP bounces only. I'm limiting the list to the liquid, uptrending, above-VWAP large caps and benchmarks, and dropping XLV and GOOGL, which are not trending up now."
+ },
+ {
+  "time": "2026-12-18T14:36:28-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-94%) (tried 0.21, 0.14, 0.08, 0.01; mark 0.26, natural -0.49)"
+ },
+ {
+  "time": "2026-12-18T14:36:35-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "TE",
+  "note": "$50.00 -> $25.00: half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-18T14:36:35-05:00",
+  "type": "rule_block",
+  "agent": "trend",
+  "symbol": "TE",
+  "note": "no put affordable within $25.00"
+ },
+ {
+  "time": "2026-12-18T14:36:42-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "XLV, IWM",
+  "note": "stand_down: It's 2:36 PM with about 74 minutes before the 3:50 flat, SPY is in a downtrend below its 200-day, and the crash radar is in warning at 47. Most candidates are trending down or below VWAP, and neither XLV nor IWM has a setup yet, so I'm standing down and keeping them on watch for a rare confirmed VWA"
  }
 ]
