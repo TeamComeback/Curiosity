@@ -10,11 +10,13 @@
  },
  "entries": {
   "date": "2026-12-18",
-  "counts": {}
+  "counts": {
+   "trend": 1
+  }
  },
  "agents": {
   "trend": {
-   "cash": 546.91,
+   "cash": 489.41,
    "reserved": 0.0,
    "positions": {
     "pos-56a596504c": {
@@ -24,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.35,
+     "mark": 0.39,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -43,7 +45,33 @@
      },
      "sector": "Broad market / other",
      "low_water": 2.725,
-     "exit_half_spread": 0.025
+     "exit_half_spread": 0.05
+    },
+    "pos-6f6a18ef95": {
+     "kind": "option",
+     "symbol": "NKE270122P00030000",
+     "underlying": "NKE",
+     "opt_type": "put",
+     "qty": 1,
+     "entry": 0.53,
+     "mark": 0.53,
+     "expiry": "2027-01-22",
+     "strike": 30.0,
+     "delta": -0.22,
+     "cost": 57.5,
+     "direction": "short",
+     "stop": 34.9,
+     "atr": 1.217,
+     "opened": "2026-12-18T10:05:36-05:00",
+     "thesis": "NKE broke below its 40-day level of 32.90 on 3.4x relative volume, and the 34.90 underlying stop caps the risk at the premium. SPY is in a downtrend and crash radar is at 49, so I'm keeping this as my only new breakdown put and sizing it to the contract's real premium.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 3.37,
+      "roc20_pct": -6.2,
+      "pct_vs_sma50": -11.0,
+      "pct_vs_sma200": -22.0
+     },
+     "sector": "Real Estate"
     }
    },
    "status": "active",
@@ -54,10 +82,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "Trend-aligned put in a SPY downtrend. Skip rather than raise the budget again if $260 doesn't buy a contract. Keep the longs on default stops and no added size while crash radar is in the warning band."
-    },
     {
      "date": "2026-12-14",
      "note": "Passed BA put: the $60.70 budget was blocked, and raising it to $260 would commit about 43% of equity to one premium-only bet in a warning-band crash radar (61). Don't keep raising the budget to force a fill; take setups that fit a normal risk size."
@@ -213,6 +237,10 @@
     {
      "date": "2026-12-18",
      "note": "No candidates this morning and SPY is in a downtrend with crash radar at 49, so I'm holding cash and keeping the STLA put under its 3.06 underlying stop. I'll only open new breakdown puts or trend breakouts that meet the 3x relative-volume rule."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Skip sub-$1 TE puts (the option chain is unlikely to fit a 30-60 DTE budget), keep one new breakdown put at a time while crash radar is 40-70, and size budgets to actual premium."
     }
    ],
    "last_exits": {
@@ -1253,10 +1281,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. Re-check TRV (1.28:1 live), SCHD, and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. TRV (about 1.27:1 live) and SCHD are the best Financials washouts; re-check them only after SPY closes back above its 200-day."
     },
     {
@@ -1410,6 +1434,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is below its 200-day, radar is 49 (warning), and both candidates fail the 0.8:1 floor on live prices (UL ~0.68:1, DIS ~0.71:1). Wait for the ICE/CME triggers or a clean washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat: SPY is below its 200-day (radar 49) and both candidates fail the 0.8:1 floor. FOXA is about 0.36:1 (2.44 risk vs 0.87 reward) and UL about 0.57:1 (1.38 risk vs 0.78 reward). Wait for the ICE/CME triggers or a washout that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -2863,7 +2891,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 716.0
+     "last": 717.96
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2879,7 +2907,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 716.0
+     "last": 717.96
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2895,7 +2923,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 716.0
+     "last": 717.96
     }
    },
    "status": "active",
@@ -2928,7 +2956,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.62
+     "last": 40.76
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2945,7 +2973,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.17
+     "last": 27.16
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2962,7 +2990,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 182.74
+     "last": 184.13
     }
    },
    "status": "active",
@@ -3627,13 +3655,13 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T09:35-05:00",
+    "made_at": "2026-12-18T10:05-05:00",
     "watch": [
      "XLV",
      "IWM"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a downtrend, 2.7% below its 200-day SMA, with crash radar at a warning level of 49, so I'm keeping size small and trading only VWAP reclaims in XLV and IWM. The overnight plan's conditions (1.5x+ relative volume, SPY holding its early low, no risk-off selloff in the first 30 minutes) still",
+    "why": "SPY is still in a downtrend with crash radar at 49, so I'm keeping the overnight plan: defensive VWAP reclaims only in XLV and IWM, both trading above VWAP with 1-minute trends up. Entries still need the 1.5x+ relative volume and SPY holding its early low, and the position stays small.",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,

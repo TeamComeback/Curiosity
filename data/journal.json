@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-11-27T10:07:25-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "XLP",
-  "note": "defensive: SPY is below its 200-day average with crash radar at 51, so risk stays small. XLP is the only consumer-staples name trending up and above its opening range, so I'm allowing one slice at half size, and the code should still require relative volume of at least 1.5 before entering."
- },
- {
-  "time": "2026-11-27T10:27:37-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "XLP",
-  "note": "VWAP pullback bounce skipped: 0.38x volume < 1.5x"
- },
- {
-  "time": "2026-11-27T10:35:27-05:00",
-  "type": "exit_unfilled",
-  "agent": "trend",
-  "symbol": "VALE261224P00009500",
-  "note": "trailing stop on underlying"
- },
- {
   "time": "2026-11-27T10:35:48-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6008,5 +5987,32 @@
   "agent": "scalper",
   "symbol": "XLV, IWM",
   "note": "defensive: SPY is in a downtrend, 2.7% below its 200-day SMA, with crash radar at a warning level of 49, so I'm keeping size small and trading only VWAP reclaims in XLV and IWM. The overnight plan's conditions (1.5x+ relative volume, SPY holding its early low, no risk-off selloff in the first 30 minutes) still"
+ },
+ {
+  "time": "2026-12-18T10:05:28-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.53)"
+ },
+ {
+  "time": "2026-12-18T10:05:34-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "NKE",
+  "note": "$340.00 -> $59.69: capped at 20% of the firm; half size while win rate 5/32 is under 30%"
+ },
+ {
+  "time": "2026-12-18T10:05:36-05:00",
+  "type": "open",
+  "agent": "trend",
+  "symbol": "NKE270122P00030000",
+  "instrument": "put",
+  "qty": 1,
+  "price": 0.53,
+  "cost": 57.5,
+  "stop": 34.9,
+  "thesis": "NKE broke below its 40-day level of 32.90 on 3.4x relative volume, and the 34.90 underlying stop caps the risk at the premium. SPY is in a downtrend and crash radar is at 49, so I'm keeping this as my only new breakdown put and sizing it to the contract's real premium.",
+  "confidence": 3
  }
 ]
