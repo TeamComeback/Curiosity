@@ -11,12 +11,12 @@
  "entries": {
   "date": "2026-12-18",
   "counts": {
-   "trend": 1
+   "trend": 2
   }
  },
  "agents": {
   "trend": {
-   "cash": 489.41,
+   "cash": 439.33,
    "reserved": 0.0,
    "positions": {
     "pos-56a596504c": {
@@ -54,7 +54,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.53,
+     "mark": 0.44,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -71,7 +71,30 @@
       "pct_vs_sma50": -11.0,
       "pct_vs_sma200": -22.0
      },
-     "sector": "Real Estate"
+     "sector": "Real Estate",
+     "low_water": 32.16,
+     "exit_half_spread": 0.04
+    },
+    "pos-66db4cf16a": {
+     "kind": "stock",
+     "symbol": "FTNT",
+     "qty": 0.2569,
+     "entry": 194.932,
+     "cost": 50.08,
+     "direction": "long",
+     "stop": 175.34,
+     "atr": 9.608,
+     "opened": "2026-12-18T10:35:33-05:00",
+     "thesis": "FTNT cleared its 40-day breakout at 186.35 on 3.3x relative volume, and it sits 25% above its 50-day and 40% above its 200-day SMA, so it is an established uptrend; the 175.34 stop (2 ATR) risks about 10% of the position, roughly $10, which is a small-risk size given SPY's downtrend and crash radar at 48.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 3.32,
+      "roc20_pct": 36.2,
+      "pct_vs_sma50": 25.3,
+      "pct_vs_sma200": 40.0
+     },
+     "sector": "Technology",
+     "last": 194.555
     }
    },
    "status": "active",
@@ -82,10 +105,6 @@
    "peak": 1340.54,
    "max_dd": 0.5883,
    "notes": [
-    {
-     "date": "2026-12-14",
-     "note": "Passed BA put: the $60.70 budget was blocked, and raising it to $260 would commit about 43% of equity to one premium-only bet in a warning-band crash radar (61). Don't keep raising the budget to force a fill; take setups that fit a normal risk size."
-    },
     {
      "date": "2026-12-14",
      "note": "Passed BA put: the $60.70 budget was blocked, and the only fix was raising it to $260, about 43% of equity on one premium-only bet with crash radar at 61. Keep the ARGX and BAH longs on default stops, add no size in the warning band, and skip setups that can't fill at normal risk size rather than ra"
@@ -241,6 +260,10 @@
     {
      "date": "2026-12-18",
      "note": "Skip sub-$1 TE puts (the option chain is unlikely to fit a 30-60 DTE budget), keep one new breakdown put at a time while crash radar is 40-70, and size budgets to actual premium."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Skipping TE: sub-$1 puts are unlikely to fit a 30-60 DTE budget. Take trend breakouts only in stocks already in established uptrends, and keep position size small while SPY is in a downtrend."
     }
    ],
    "last_exits": {
@@ -1281,10 +1304,6 @@
    "notes": [
     {
      "date": "2026-12-15",
-     "note": "SPY is still below its 200-day (-5.5%) with crash radar at 64, so the no-new-risk gate holds. TRV (about 1.27:1 live) and SCHD are the best Financials washouts; re-check them only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-15",
      "note": "SPY is still below its 200-day (-5.6%) with crash radar at 65, so the no-new-risk gate holds. SCHD (1.26:1 live, Financials) is the closest candidate, but I'm passing and staying flat until SPY closes back above its 200-day. Re-check TRV first, then SCHD and SPGI."
     },
     {
@@ -1438,6 +1457,10 @@
     {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is below its 200-day (radar 49) and both candidates fail the 0.8:1 floor. FOXA is about 0.36:1 (2.44 risk vs 0.87 reward) and UL about 0.57:1 (1.38 risk vs 0.78 reward). Wait for the ICE/CME triggers or a washout that clears 0.8:1."
+    },
+    {
+     "date": "2026-12-18",
+     "note": "Stay flat: UL's live reward-to-risk is about 0.53:1 (0.73 reward vs 1.38 risk), below the 0.8:1 floor. SPY is still below its 200-day (radar 48), so the gate stays closed. Wait for the ICE/CME triggers or a washout that clears 0.8:1."
     }
    ],
    "last_exits": {
@@ -2891,7 +2914,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 717.96
+     "last": 720.56
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2907,7 +2930,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 717.96
+     "last": 720.56
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2923,7 +2946,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 717.96
+     "last": 720.56
     }
    },
    "status": "active",
@@ -2956,7 +2979,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 40.76
+     "last": 40.62
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2973,7 +2996,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.16
+     "last": 27.21
     },
     "pos-87e40b8b07": {
      "kind": "stock",
@@ -2990,7 +3013,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Financials",
-     "last": 184.13
+     "last": 185.865
     }
    },
    "status": "active",
@@ -3655,13 +3678,14 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-18",
-    "made_at": "2026-12-18T10:05-05:00",
+    "made_at": "2026-12-18T10:35-05:00",
     "watch": [
      "XLV",
-     "IWM"
+     "IWM",
+     "MSFT"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a downtrend with crash radar at 49, so I'm keeping the overnight plan: defensive VWAP reclaims only in XLV and IWM, both trading above VWAP with 1-minute trends up. Entries still need the 1.5x+ relative volume and SPY holding its early low, and the position stays small.",
+    "why": "SPY is up on the day and above its opening range, but the daily regime is still down (below the 200-day SMA, crash radar at 48), so I'm keeping defensive half-size VWAP reclaims only. MSFT is added as a liquid, above-opening-range name that is trending up and sitting near VWAP, a cleaner pullback ca",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,

@@ -29628,5 +29628,40 @@
    "pct_vs_sma200": -22.0
   },
   "from_plan": false
+ },
+ {
+  "time": "2026-12-18T10:35:33-05:00",
+  "type": "trade_opened",
+  "agent": "trend",
+  "position_id": "pos-66db4cf16a",
+  "symbol": "FTNT",
+  "underlying": "FTNT",
+  "sector": "Technology",
+  "instrument": "stock",
+  "qty": 0.2569,
+  "price": 194.932,
+  "cost": 50.08,
+  "stop": 175.34,
+  "why": "FTNT cleared its 40-day breakout at 186.35 on 3.3x relative volume, and it sits 25% above its 50-day and 40% above its 200-day SMA, so it is an established uptrend; the 175.34 stop (2 ATR) risks about 10% of the position, roughly $10, which is a small-risk size given SPY's downtrend and crash radar at 48.",
+  "confidence": 3,
+  "signals": {
+   "rel_volume": 3.32,
+   "roc20_pct": 36.2,
+   "pct_vs_sma50": 25.3,
+   "pct_vs_sma200": 40.0
+  },
+  "from_plan": false
+ },
+ {
+  "time": "2026-12-18T10:35:41-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "XLV",
+   "IWM",
+   "MSFT"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is up on the day and above its opening range, but the daily regime is still down (below the 200-day SMA, crash radar at 48), so I'm keeping defensive half-size VWAP reclaims only. MSFT is added as a liquid, above-opening-range name that is trending up and sitting near VWAP, a cleaner pullback ca"
  }
 ]
