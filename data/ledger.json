@@ -29525,5 +29525,57 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-18T07:40:19-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-18",
+  "decision": "keep",
+  "why": "SPY is still 2.2% below its 200-day with radar at 54, so my gate is closed. The fresh scan's washouts (HLT, COR, SPOT, KO, CL and others) all fail the 0.8:1 reward-to-risk floor at current prices, and their sector tags look unreliable (CMG as Real Estate, ACN as Consumer Staples).",
+  "summary": "Stay flat. Enter only if SPY closes above its 200-day and a Financials name (ICE or CME) reaches the price levels below, which clear 0.8:1 reward-to-risk with a stop at 1.25 ATR and a target at the 5-day SMA. Re-check at the next session open.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials pullback, RSI(2) 17.5, close 173.97, ATR 3.04. Current reward-to-risk is about 0.56:1, which fails the floor.",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. At 173.07 the stop is 169.27 and the target 176.11, which gives 0.8:1.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials (exchange), RSI(2) 2.0, close 306.71, ATR 5.09. Current reward-to-risk is about 0.71:1, which fails the floor.",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. At 306.10 the stop is 299.74 and the target 311.24, which gives 0.8:1.",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-18T07:40:28-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-18",
+  "decision": "keep",
+  "why": "Yesterday's broad rally (SPY +3.3%, QQQ +4.5%) came with 8-12% single-name moves in chips, which are reversal traps for a 0.3% stop, so chasing them is still out. Crash radar is at 54 (warning), so the defensive lean and the 1.9x relative-volume filter still fit. Nothing in the fresh scan changes the XLV/IWM setup.",
+  "summary": "Stand aside by default. Take at most one confirmed VWAP reclaim from a shallow pullback in XLV or IWM, only at 1.9x+ relative volume (1.5x minimum), only if SPY holds its early-session low, and only if the first 30 minutes are not a broad risk-off selloff. Keep the 0.4% target, 0.3% stop, 45-minute hold, $50 cap and 4 slices.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.78% ATR; 3 for 3 in this sector)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 2.03% ATR; +$1.90 over 10 trades)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
