@@ -30232,5 +30232,34 @@
   "confidence": 3,
   "signals": {},
   "from_plan": true
+ },
+ {
+  "time": "2026-12-21T15:01:58-05:00",
+  "type": "trade_closed",
+  "agent": "scalper",
+  "position_id": "pos-9bfb949377",
+  "symbol": "XLV",
+  "underlying": "XLV",
+  "sector": "Health Care",
+  "instrument": "stock",
+  "entry": 177.698,
+  "exit": 177.952,
+  "pnl": 0.24,
+  "return_pct": 0.1,
+  "opened": "2026-12-21T14:15:44-05:00",
+  "why_entered": "VWAP pullback bounce on XLV: 1.7x volume, +0.17% vs VWAP; target +0.4%, stop -0.3%",
+  "why_exited": "time limit, 46 min (+0.14%)"
+ },
+ {
+  "time": "2026-12-21T15:05:40-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "XLV",
+   "IWM",
+   "XLE"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is still below its 200-day average with crash radar at 43 (warning), so I'm keeping half-size VWAP bounces only. Only about 45 minutes remain before the 3:50 flush, so I'm shortening the hold to 30 minutes; XLV and IWM have live setups, and XLE is the other name trending up above its opening ran"
  }
 ]
