@@ -14,37 +14,9 @@
  },
  "agents": {
   "trend": {
-   "cash": 379.43,
+   "cash": 389.43,
    "reserved": 0.0,
    "positions": {
-    "pos-56a596504c": {
-     "kind": "option",
-     "symbol": "STLA270115P00003000",
-     "underlying": "STLA",
-     "opt_type": "put",
-     "qty": 1,
-     "entry": 0.45,
-     "mark": 0.27,
-     "expiry": "2027-01-15",
-     "strike": 3.0,
-     "delta": -0.59,
-     "cost": 50.0,
-     "direction": "short",
-     "stop": 3.06,
-     "atr": 0.163,
-     "opened": "2026-12-16T10:35:37-05:00",
-     "thesis": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
-     "confidence": 3,
-     "signals": {
-      "rel_volume": 4.3,
-      "roc20_pct": -18.8,
-      "pct_vs_sma50": -31.4,
-      "pct_vs_sma200": -52.8
-     },
-     "sector": "Broad market / other",
-     "low_water": 2.725,
-     "exit_half_spread": 0.075
-    },
     "pos-6f6a18ef95": {
      "kind": "option",
      "symbol": "NKE270122P00030000",
@@ -52,7 +24,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.47,
+     "mark": 0.49,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -70,8 +42,8 @@
       "pct_vs_sma200": -22.0
      },
      "sector": "Real Estate",
-     "low_water": 31.82,
-     "exit_half_spread": 0.085
+     "low_water": 31.535,
+     "exit_half_spread": 0.065
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -92,7 +64,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 193.01,
+     "last": 191.93,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -114,22 +86,18 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 457.95,
+     "last": 451.54,
      "high_water": 473.18
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 32,
+   "closed": 33,
    "wins": 5,
    "peak": 1340.54,
    "max_dd": 0.5947,
    "notes": [
-    {
-     "date": "2026-12-16",
-     "note": "Skipped CSTE (sub-$1 penny, illiquid puts) and the second STLA put (duplicate exposure to the open STLA put); in a warning-band radar, take only breakdowns that fit a normal budget."
-    },
     {
      "date": "2026-12-16",
      "note": "Passed CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE ATM put likely costs about $280-300, over half of equity in a warning-band radar of 66). Keep settled cash for a breakdown that fits normal risk size."
@@ -285,6 +253,10 @@
     {
      "date": "2026-12-21",
      "note": "No candidates today and SPY is in a downtrend with crash radar at 42, so I'm holding existing stops and waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Passed on MODD: sub-$1 breakdown with the stop 50% above price (1.18 vs 0.78) and a 30-60 DTE put budget unlikely to fit. Broad market/other is my worst sector. Holding existing stops until a 3x-volume breakout appears in an established uptrend."
     }
    ],
    "last_exits": {
@@ -318,7 +290,8 @@
     "HBAN": "2026-12-11",
     "NTSK": "2026-12-14",
     "ARGX": "2026-12-15",
-    "BAH": "2026-12-15"
+    "BAH": "2026-12-15",
+    "STLA": "2026-12-21"
    },
    "plan": {
     "for_day": "2026-11-24",
@@ -404,7 +377,13 @@
     "settled_cash_at_plan": 626.52,
     "budgets_clamped": 0
    },
-   "unsettled": [],
+   "unsettled": [
+    {
+     "amount": 10.0,
+     "settles": "2026-12-22",
+     "note": "sold STLA270115P00003000"
+    }
+   ],
    "focus": {
     "lean_in": [
      "Communication Services"
@@ -1325,10 +1304,6 @@
    "notes": [
     {
      "date": "2026-12-16",
-     "note": "Gate holds: SPY is 6.3% below its 200-day and crash radar is 66, so I stay flat. Today's candidates fail my 0.8:1 floor or sit outside Financials, and TRV and SPGI still wait for SPY to close back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
      "note": "Gate holds: SPY is 5.7% below its 200-day with radar at 66. Stay flat. Today's candidates fail the 0.8:1 floor (MMM 0.77, ICE 0.59, GWW ~0.47) or sit outside Financials (AAPL, MAR, GD). Re-check TRV and SPGI only after SPY closes back above its 200-day."
     },
     {
@@ -1482,6 +1457,10 @@
     {
      "date": "2026-12-21",
      "note": "Stay flat: SPY is below its 200-day (radar 42, warning), so the gate is closed. DOG is an inverse ETF in the avoid Broad market/other sector, which doesn't fit the stock washout thesis. Wait for SPY to close above its 200-day, then act on the ICE/CME triggers or a Financials setup at 0.8:1 or better"
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Stay flat: SPY is below its 200-day (radar 43, warning), so the gate is closed. HLT's RSI(2) 4.2 washout fails the 0.8:1 floor (about 0.03:1, target 350.71 is only 0.29 above entry against a 9.97 stop distance) and it is a hotel operator in an unreliable Financials tag. Wait for SPY to close above i"
     }
    ],
    "last_exits": {
@@ -2928,7 +2907,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 732.63
+     "last": 729.45
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2944,7 +2923,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 732.63
+     "last": 729.45
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2960,7 +2939,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 732.63
+     "last": 729.45
     }
    },
    "status": "active",
@@ -2993,7 +2972,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.79
+     "last": 41.36
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3010,7 +2989,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.42
+     "last": 27.39
     }
    },
    "status": "active",
@@ -3680,15 +3659,17 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-21",
-    "made_at": "2026-12-21T09:35-05:00",
+    "made_at": "2026-12-21T10:05-05:00",
     "watch": [
-     "IWM",
      "AAPL",
      "MSFT",
-     "GOOGL"
+     "META",
+     "AMZN",
+     "XLV",
+     "XLE"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms.",
+    "why": "SPY is still in a down trend with the crash radar at warning (43), and most candidates are red below VWAP, so I'm keeping size at half and limiting trades to VWAP bounces in the few names printing higher 1-minute trends. The 0.4% target and 0.3% stop stay tight, and any setup has to clear the 1.5x r",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
@@ -3696,7 +3677,10 @@
    },
    "scalp_day": {
     "date": "2026-12-21",
-    "equity": 1001.43
+    "equity": 1001.43,
+    "low_volume_skips": [
+     "AAPL"
+    ]
    },
    "plan": {
     "for_day": "2026-12-21",

@@ -30006,5 +30006,37 @@
   ],
   "aggression": "defensive",
   "why": "SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms."
+ },
+ {
+  "time": "2026-12-21T10:05:09-05:00",
+  "type": "trade_closed",
+  "agent": "trend",
+  "position_id": "pos-56a596504c",
+  "symbol": "STLA270115P00003000",
+  "underlying": "STLA",
+  "sector": "Broad market / other",
+  "instrument": "option",
+  "entry": 0.45,
+  "exit": 0.15,
+  "pnl": -40.0,
+  "return_pct": -80.0,
+  "opened": "2026-12-16T10:35:37-05:00",
+  "why_entered": "STLA broke below its 40-day low at 3.02 on 4.3x relative volume with price 52.8% under its 200-day SMA, so the breakdown rule is met; the 3.06 underlying stop caps the loss at premium, and $120 is a normal-risk budget that leaves about $475 settled for other setups.",
+  "why_exited": "option stop (-64%)"
+ },
+ {
+  "time": "2026-12-21T10:05:42-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "AAPL",
+   "MSFT",
+   "META",
+   "AMZN",
+   "XLV",
+   "XLE"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is still in a down trend with the crash radar at warning (43), and most candidates are red below VWAP, so I'm keeping size at half and limiting trades to VWAP bounces in the few names printing higher 1-minute trends. The 0.4% target and 0.3% stop stay tight, and any setup has to clear the 1.5x r"
  }
 ]
