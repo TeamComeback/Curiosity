@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.5,
+     "mark": 0.39,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -46,7 +46,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.04
+     "exit_half_spread": 0.06
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -67,7 +67,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 195.06,
+     "last": 194.62,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -89,7 +89,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 449.84,
+     "last": 453.485,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +111,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 79.23,
+     "last": 78.85,
      "high_water": 79.23
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.6002,
    "notes": [
-    {
-     "date": "2026-12-16",
-     "note": "Passed the only candidate, CSTE: at $0.15 it is a stale sub-$0.16 breakdown with the 0.37 level far above price and likely illiquid puts. Holding the STLA put to its 3.06 underlying stop and keeping settled cash for a fresh breakdown that fits a normal premium budget."
-    },
     {
      "date": "2026-12-16",
      "note": "Passed the only candidate, CSTE, again: a $0.15 stock with the 0.37 breakdown level far above price is stale and its puts are likely illiquid. Holding the STLA put to its 3.06 underlying stop and keeping settled cash for a fresh breakdown or breakout that fits a normal premium budget."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-21",
      "note": "Passed on TE again: sub-$1 breakdown with the stop 57% above price, and Broad market/other is my worst sector (-$261). Holding FTNT, FFIV, RBLX, and the NKE put to their stops while SPY is in a downtrend and crash radar is at 43."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Passed on TE again: a sub-$1 breakdown with the stop 58% above price, in my worst sector (Broad market/other, -$261). SPY is in a downtrend and crash radar is at 43, so I'm holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptren"
     }
    ],
    "last_exits": {
@@ -1329,10 +1329,6 @@
    "notes": [
     {
      "date": "2026-12-16",
-     "note": "Gate still holds: SPY is 5.2% below its 200-day with radar at 65, so no new risk. ICE (~0.88:1) is 11.3% extended, and MAR and DIS pass on ratio but sit outside Financials. Re-check TRV and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
      "note": "SPY is 5.1% below its 200-day with radar at 65, so the no-new-risk gate holds. TRV's trigger requires SPY to close back above its 200-day first. Stay flat and re-check TRV at or below 373 only after that."
     },
     {
@@ -1486,6 +1482,10 @@
     {
      "date": "2026-12-21",
      "note": "SPY is still below its 200-day (radar 43), so the gate is closed. SPDN and DOG are inverse ETFs outside my stock washout thesis. Stay flat and re-check the ICE/CME triggers once SPY closes above its 200-day."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "SPY is still below its 200-day (-0.7%, radar 43), so the gate is closed. SPDN and DOG are inverse ETFs in the avoid Broad market/other sector and fail the stock washout thesis. Stay flat with $981 cash and re-check the ICE/CME triggers once SPY closes above its 200-day."
     }
    ],
    "last_exits": {
@@ -2932,7 +2932,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 729.935
+     "last": 730.55
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2948,7 +2948,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.935
+     "last": 730.55
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2964,7 +2964,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.935
+     "last": 730.55
     }
    },
    "status": "active",
@@ -2997,7 +2997,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.6
+     "last": 41.64
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3014,7 +3014,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.43
+     "last": 27.44
     }
    },
    "status": "active",
@@ -3690,15 +3690,15 @@
    ],
    "playbook": {
     "date": "2026-12-21",
-    "made_at": "2026-12-21T12:37-05:00",
+    "made_at": "2026-12-21T13:05-05:00",
     "watch": [
-     "XLV",
      "BAC",
+     "XLF",
      "XLE",
-     "EFA"
+     "XLV"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a downtrend with crash radar at warning (43), so I'm keeping half size and VWAP bounces only. BAC and XLE hold above their opening ranges, XLV is up on the 1-minute, and EFA has a live VWAP pullback, though its volume is thin.",
+    "why": "SPY is still in a downtrend below its 200-day average with crash radar at warning (43), so I'm keeping half size and VWAP bounces only. BAC, XLF and XLE are holding above their opening ranges with steady 1-minute uptrends, and XLV is the cleanest defensive name with a VWAP reclaim setup.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
