@@ -10,11 +10,13 @@
  },
  "entries": {
   "date": "2026-12-21",
-  "counts": {}
+  "counts": {
+   "trend": 1
+  }
  },
  "agents": {
   "trend": {
-   "cash": 389.43,
+   "cash": 333.56,
    "reserved": 0.0,
    "positions": {
     "pos-6f6a18ef95": {
@@ -24,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.49,
+     "mark": 0.52,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -43,7 +45,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.065
+     "exit_half_spread": 0.04
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -64,7 +66,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 191.93,
+     "last": 191.86,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -86,8 +88,29 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 451.54,
+     "last": 450.51,
      "high_water": 473.18
+    },
+    "pos-8202b91f08": {
+     "kind": "stock",
+     "symbol": "RBLX",
+     "qty": 0.7209,
+     "entry": 77.498,
+     "cost": 55.87,
+     "direction": "long",
+     "stop": 69.89,
+     "atr": 3.679,
+     "opened": "2026-12-21T10:35:36-05:00",
+     "thesis": "RBLX broke above its 40-day level of 74.21 on 3.4x relative volume while sitting 41% above its 50-day and 54% above its 200-day SMA, so it is an established uptrend; the 69.89 stop (about 9.5% risk) limits the loss to roughly $11, sized small because SPY is in a downtrend and crash radar is at 43.",
+     "confidence": 3,
+     "signals": {
+      "rel_volume": 3.38,
+      "roc20_pct": 55.0,
+      "pct_vs_sma50": 40.8,
+      "pct_vs_sma200": 54.0
+     },
+     "sector": "Communication Services",
+     "last": 77.25
     }
    },
    "status": "active",
@@ -98,10 +121,6 @@
    "peak": 1340.54,
    "max_dd": 0.5947,
    "notes": [
-    {
-     "date": "2026-12-16",
-     "note": "Passed CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE ATM put likely costs about $280-300, over half of equity in a warning-band radar of 66). Keep settled cash for a breakdown that fits normal risk size."
-    },
     {
      "date": "2026-12-16",
      "note": "Passed CSTE again: at $0.16 with a 0.37 breakdown level already far above price, the setup is stale and any put would be illiquid. Keep settled cash for a fresh breakdown that fits a normal premium budget."
@@ -257,6 +276,10 @@
     {
      "date": "2026-12-21",
      "note": "Passed on MODD: sub-$1 breakdown with the stop 50% above price (1.18 vs 0.78) and a 30-60 DTE put budget unlikely to fit. Broad market/other is my worst sector. Holding existing stops until a 3x-volume breakout appears in an established uptrend."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Passed on TE again (sub-$1 put, stop 56% above price, Broad market/other is my worst sector). Took RBLX only because it met the 3x-volume breakout in an established uptrend, with small size in a warning-tier crash radar."
     }
    ],
    "last_exits": {
@@ -1304,10 +1327,6 @@
    "notes": [
     {
      "date": "2026-12-16",
-     "note": "Gate holds: SPY is 5.7% below its 200-day with radar at 66. Stay flat. Today's candidates fail the 0.8:1 floor (MMM 0.77, ICE 0.59, GWW ~0.47) or sit outside Financials (AAPL, MAR, GD). Re-check TRV and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
      "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66, so I stay flat. MMM (0.77:1), ICE (0.59:1), and GWW (0.47:1) miss the 0.8:1 floor. AAPL, MAR, and GD sit outside Financials. TRV and SPGI wait for SPY to close back above its 200-day."
     },
     {
@@ -1461,6 +1480,10 @@
     {
      "date": "2026-12-21",
      "note": "Stay flat: SPY is below its 200-day (radar 43, warning), so the gate is closed. HLT's RSI(2) 4.2 washout fails the 0.8:1 floor (about 0.03:1, target 350.71 is only 0.29 above entry against a 9.97 stop distance) and it is a hotel operator in an unreliable Financials tag. Wait for SPY to close above i"
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Stay flat while SPY is below its 200-day (radar 43). SPDN and DOG are inverse ETFs in the avoid Broad market/other sector, so they don't fit the stock washout thesis even though their ratios clear 0.8:1. Re-check ICE/CME triggers once SPY closes above its 200-day."
     }
    ],
    "last_exits": {
@@ -2907,7 +2930,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 729.45
+     "last": 731.1
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2923,7 +2946,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.45
+     "last": 731.1
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2939,7 +2962,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 729.45
+     "last": 731.1
     }
    },
    "status": "active",
@@ -2972,7 +2995,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.36
+     "last": 41.505
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -2989,7 +3012,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.39
+     "last": 27.46
     }
    },
    "status": "active",
@@ -3659,21 +3682,17 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-21",
-    "made_at": "2026-12-21T10:05-05:00",
+    "made_at": "2026-12-21T10:35-05:00",
     "watch": [
-     "AAPL",
-     "MSFT",
-     "META",
-     "AMZN",
      "XLV",
-     "XLE"
+     "IWM"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a down trend with the crash radar at warning (43), and most candidates are red below VWAP, so I'm keeping size at half and limiting trades to VWAP bounces in the few names printing higher 1-minute trends. The 0.4% target and 0.3% stop stay tight, and any setup has to clear the 1.5x r",
+    "why": "SPY is still in a down trend with crash radar at warning (43), and most candidates are below VWAP, so I'm keeping size at half and limiting the watch list to XLV and IWM, the only names in the overnight plan that are above VWAP with usable trend structure. Tech and consumer names stay off the list p",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-21",

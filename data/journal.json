@@ -1,33 +1,5 @@
 [
  {
-  "time": "2026-11-30T12:06:26-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.77)"
- },
- {
-  "time": "2026-11-30T12:07:48-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-80%) (tried 0.78, 0.52, 0.26, 0.01; mark 0.83, natural -2.08)"
- },
- {
-  "time": "2026-11-30T12:36:26-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-67%) (tried 1.04, 0.69, 0.35, 0.01; mark 1.09, natural -0.77)"
- },
- {
-  "time": "2026-11-30T12:37:48-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-80%) (tried 0.76, 0.51, 0.26, 0.01; mark 0.81, natural -2.12)"
- },
- {
   "time": "2026-11-30T12:37:56-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6008,5 +5980,39 @@
   "agent": "scalper",
   "symbol": "META",
   "note": "VWAP pullback bounce skipped: 0.46x volume < 1.5x"
+ },
+ {
+  "time": "2026-12-21T10:35:30-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.67)"
+ },
+ {
+  "time": "2026-12-21T10:35:35-05:00",
+  "type": "sizing",
+  "agent": "trend",
+  "symbol": "RBLX",
+  "note": "$120.00 -> $55.69: capped at 20% of the firm; half size while win rate 5/33 is under 30%"
+ },
+ {
+  "time": "2026-12-21T10:35:36-05:00",
+  "type": "open",
+  "agent": "trend",
+  "symbol": "RBLX",
+  "instrument": "stock",
+  "qty": 0.7209,
+  "price": 77.498,
+  "cost": 55.87,
+  "stop": 69.89,
+  "thesis": "RBLX broke above its 40-day level of 74.21 on 3.4x relative volume while sitting 41% above its 50-day and 54% above its 200-day SMA, so it is an established uptrend; the 69.89 stop (about 9.5% risk) limits the loss to roughly $11, sized small because SPY is in a downtrend and crash radar is at 43.",
+  "confidence": 3
+ },
+ {
+  "time": "2026-12-21T10:35:46-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "XLV, IWM",
+  "note": "defensive: SPY is still in a down trend with crash radar at warning (43), and most candidates are below VWAP, so I'm keeping size at half and limiting the watch list to XLV and IWM, the only names in the overnight plan that are above VWAP with usable trend structure. Tech and consumer names stay off the list p"
  }
 ]
