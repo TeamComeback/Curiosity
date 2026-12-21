@@ -29976,5 +29976,35 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-21T09:35:12-05:00",
+  "type": "trade_closed",
+  "agent": "monkey",
+  "position_id": "pos-87e40b8b07",
+  "symbol": "MMM",
+  "underlying": "MMM",
+  "sector": "Financials",
+  "instrument": "stock",
+  "entry": 178.44,
+  "exit": 185.09,
+  "pnl": 3.11,
+  "return_pct": 3.7,
+  "opened": "2026-12-17T09:35:40-05:00",
+  "why_entered": "Dart landed on MMM",
+  "why_exited": "random holding period over (4 days)"
+ },
+ {
+  "time": "2026-12-21T09:35:46-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "watch": [
+   "IWM",
+   "AAPL",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aggression": "defensive",
+  "why": "SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms."
  }
 ]

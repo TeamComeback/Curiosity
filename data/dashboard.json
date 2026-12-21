@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:36-05:00",
+ "updated": "2026-12-21T09:35-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -10,9 +10,9 @@
  },
  "regime": {
   "spy_trend": "down",
-  "spy_vs_sma200_pct": -1.2,
-  "spy_roc20_pct": -1.5,
-  "crash_radar": 46
+  "spy_vs_sma200_pct": -0.4,
+  "spy_roc20_pct": 1.6,
+  "crash_radar": 42
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -39,14 +39,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 547.05,
+   "equity": 560.44,
    "cash": 379.43,
    "available": 379.43,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.55,
-   "progress_pct": 5.47,
+   "multiple": 0.56,
+   "progress_pct": 5.6,
    "open": 4,
    "closed": 32,
    "win_rate": 15.6,
@@ -64,8 +64,12 @@
     },
     "ratio": 2.1
    },
-   "risk_adj": -0.76,
+   "risk_adj": -0.74,
    "notes": [
+    {
+     "date": "2026-12-21",
+     "note": "No candidates today and SPY is in a downtrend with crash radar at 42, so I'm holding existing stops and waiting for a 3x-volume breakout in an established uptrend."
+    },
     {
      "date": "2026-12-18",
      "note": "Passed on TE again: its only put doesn't fit the 30-60 DTE budget, Broad market/other is my worst sector (-$221), and SPY is in a downtrend with crash radar at 46. Holding existing stops and waiting for a 3x-volume breakout in an established uptrend."
@@ -73,10 +77,6 @@
     {
      "date": "2026-12-18",
      "note": "Passed on TE again. Its only put doesn't fit the $25 budget, Broad market/other is my worst sector (-$221 over 11 trades), and SPY is in a downtrend with crash radar at 46. Keep existing stops and wait for a 3x-volume breakout in an established uptrend."
-    },
-    {
-     "date": "2026-12-18",
-     "note": "Broad market/other has been my worst sector, so keep breakdown-put size small, use the premium as the hard risk cap, and don't add to existing put exposure."
     }
    ],
    "thesis_review": null
@@ -116,16 +116,16 @@
    "risk_adj": -0.3,
    "notes": [
     {
+     "date": "2026-12-21",
+     "note": "Stay flat: SPY is below its 200-day (radar 42, warning), so the gate is closed. DOG is an inverse ETF in the avoid Broad market/other sector, which doesn't fit the stock washout thesis. Wait for SPY to close above its 200-day, then act on the ICE/CME triggers or a Financials setup at 0.8:1 or better"
+    },
+    {
+     "date": "2026-12-18",
+     "note": "[weekly] Don't stack correlated starters (SCHD, XLF and IWD all failed together) while SPY is below its 200-day. Allow at most one open mean-reversion position in that regime, and don't over-tune on 4 trades."
+    },
+    {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is below its 200-day (radar 46, warning), LLY fails the 0.8:1 floor (about 0.46:1) and is Health Care, and SPDN is an inverse ETF in the avoid sector. Wait for the ICE/CME triggers."
-    },
-    {
-     "date": "2026-12-18",
-     "note": "Stay flat. FOXA's RSI(2) 9.9 washout fails the 0.8:1 floor (stop 66.10 vs target 69.00 is about 0.19:1), SPY is below its 200-day, and radar is 46. Wait for the ICE/CME triggers or a Financials setup that clears 0.8:1."
-    },
-    {
-     "date": "2026-12-18",
-     "note": "Stay flat: SPY is 1.3% below its 200-day with radar at 47 (warning), so the gate is closed. LLY (~0.49:1) and RPRX (~0.29:1) fail the 0.8:1 floor and are Health Care, an avoid sector. SPDN clears the ratio (~1.26:1) but is an inverse ETF in the avoid Broad market/other sector. Wait for the ICE/CME t"
     }
    ],
    "thesis_review": null
@@ -186,20 +186,20 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 940.28,
+   "equity": 947.7,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.94,
-   "progress_pct": 9.4,
+   "multiple": 0.95,
+   "progress_pct": 9.48,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 11.0,
    "win_loss": null,
-   "risk_adj": -0.54,
+   "risk_adj": -0.48,
    "notes": [],
    "thesis_review": null
   },
@@ -210,30 +210,30 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 855.68,
-   "cash": 412.63,
-   "available": 166.74,
-   "settling": 245.89,
+   "equity": 855.12,
+   "cash": 498.96,
+   "available": 412.63,
+   "settling": 86.33,
    "status": "active",
    "status_reason": "",
    "multiple": 0.86,
-   "progress_pct": 8.56,
-   "open": 3,
-   "closed": 17,
-   "win_rate": 52.9,
+   "progress_pct": 8.55,
+   "open": 2,
+   "closed": 18,
+   "win_rate": 55.6,
    "max_dd_pct": 19.3,
    "win_loss": {
     "win": {
-     "n": 9,
-     "usd": 7.08,
-     "pct": 2.8
+     "n": 10,
+     "usd": 6.68,
+     "pct": 2.9
     },
     "loss": {
      "n": 8,
      "usd": -27.7,
      "pct": -8.7
     },
-    "ratio": 0.26
+    "ratio": 0.24
    },
    "risk_adj": -0.75,
    "notes": [],
@@ -246,14 +246,14 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": -359.26,
+   "equity": -411.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.36,
-   "progress_pct": -3.59,
+   "multiple": -0.41,
+   "progress_pct": -4.11,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -271,7 +271,7 @@
     },
     "ratio": 0.01
    },
-   "risk_adj": -0.96,
+   "risk_adj": -1.0,
    "notes": [
     {
      "date": "2026-11-09",
@@ -323,16 +323,16 @@
    "risk_adj": 0.03,
    "notes": [
     {
+     "date": "2026-12-18",
+     "note": "[weekly] [weekly] No retune at 18 closed trades (4 this week, all wins, +$1.93). The one real target hit was ANT, which had a tighter 0.5% target, and the three time-limit exits made only 0.05-0.19%, so the 0.4% target and 45 min hold look roughly balanced. Avg loss (-0.83) still exceeds avg win (0.67) becau"
+    },
+    {
      "date": "2026-12-11",
      "note": "[weekly] [weekly] No retune at 15 closed trades. Stop slippage persists (-0.31% to -0.46% vs a 0.3% setting), and the two weakest entries were near VWAP (+0.03% and +0.06%) and both lost. Rel volume of 1.9x or more showed 3 wins in 4 trades, but that is too small a sample to act on. If this holds at about 40"
     },
     {
      "date": "2026-12-04",
      "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider whether a wider stop with smaller size would help, or whether stops are"
-    },
-    {
-     "date": "2026-11-27",
-     "note": "[weekly] Only one param changed (target_pct 0.5 to 0.4) based on the giveback pattern. Stops and slices are unchanged because the sample is too small. Trade frequency is very low (1 trade this week), so check whether min_rel_volume or max_extension_pct is starving entries before loosening risk. Re-evaluate a"
     }
    ],
    "thesis_review": null
@@ -993,6 +993,19 @@
     "scalper": 1001.43,
     "hyper": 999.71
    }
+  },
+  {
+   "date": "2026-12-21",
+   "agents": {
+    "trend": 560.44,
+    "meanrev": 981.28,
+    "volsell": 866.0,
+    "baseline": 947.7,
+    "monkey": 855.12,
+    "blackswan": -411.26,
+    "scalper": 1001.43,
+    "hyper": 999.71
+   }
   }
  ],
  "positions": [
@@ -1007,7 +1020,7 @@
    "qty": 1,
    "entry": 0.45,
    "last": null,
-   "mark": 0.26,
+   "mark": 0.27,
    "stop": 3.06,
    "expiry": "2027-01-15",
    "opened": "2026-12-16T10:35:37-05:00",
@@ -1029,7 +1042,7 @@
    "qty": 1,
    "entry": 0.53,
    "last": null,
-   "mark": 0.36,
+   "mark": 0.47,
    "stop": 34.9,
    "expiry": "2027-01-22",
    "opened": "2026-12-18T10:05:36-05:00",
@@ -1050,7 +1063,7 @@
    "opt_type": null,
    "qty": 0.2569,
    "entry": 194.932,
-   "last": 189.37,
+   "last": 193.01,
    "mark": null,
    "stop": 175.34,
    "expiry": null,
@@ -1072,7 +1085,7 @@
    "opt_type": null,
    "qty": 0.1254,
    "entry": 477.71,
-   "last": 454.31,
+   "last": 457.95,
    "mark": null,
    "stop": 432.95,
    "expiry": null,
@@ -1094,7 +1107,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 726.865,
+   "last": 732.63,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1116,7 +1129,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 726.865,
+   "last": 732.63,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1138,7 +1151,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 726.865,
+   "last": 732.63,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1160,7 +1173,7 @@
    "opt_type": null,
    "qty": 5.7041,
    "entry": 40.64,
-   "last": 41.8,
+   "last": 41.79,
    "mark": null,
    "stop": 34.49,
    "expiry": null,
@@ -1182,7 +1195,7 @@
    "opt_type": null,
    "qty": 4.2957,
    "entry": 26.64,
-   "last": 27.4,
+   "last": 27.42,
    "mark": null,
    "stop": 26.01,
    "expiry": null,
@@ -1190,28 +1203,6 @@
    "thesis": "Dart landed on PFF",
    "confidence": 0,
    "cost": 114.44,
-   "realized": null,
-   "play": null,
-   "width": null
-  },
-  {
-   "agent": "monkey",
-   "position_id": "pos-87e40b8b07",
-   "kind": "stock",
-   "symbol": "MMM",
-   "underlying": null,
-   "structure": null,
-   "opt_type": null,
-   "qty": 0.4664,
-   "entry": 178.44,
-   "last": 186.365,
-   "mark": null,
-   "stop": 170.58,
-   "expiry": null,
-   "opened": "2026-12-17T09:35:40-05:00",
-   "thesis": "Dart landed on MMM",
-   "confidence": 0,
-   "cost": 83.22,
    "realized": null,
    "play": null,
    "width": null
@@ -1227,7 +1218,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.26,
+   "mark": 0,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1240,6 +1231,34 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-21T09:35:46-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "IWM, AAPL, MSFT, GOOGL",
+   "note": "defensive: SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms."
+  },
+  {
+   "time": "2026-12-21T09:35:34-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.67)"
+  },
+  {
+   "time": "2026-12-21T09:35:12-05:00",
+   "type": "close",
+   "agent": "monkey",
+   "symbol": "MMM",
+   "qty": 0.4664,
+   "entry": 178.44,
+   "exit": 185.09,
+   "pnl": 3.11,
+   "note": "random holding period over (4 days)",
+   "opened": "2026-12-17T09:35:40-05:00",
+   "confidence": 0,
+   "thesis": "Dart landed on MMM"
+  },
   {
    "time": "2026-12-21T07:40:24-05:00",
    "type": "plan",
@@ -1654,25 +1673,6 @@
    "type": "scorecard",
    "agent": "meanrev",
    "note": "Plan graded: 1 of 1 picks moved the planned way, avg +1.48%"
-  },
-  {
-   "time": "2026-12-17T16:40:13-05:00",
-   "type": "recap",
-   "note": "Only Rapid Fire was active among the racing firms, banking $0.41 on two small wins, while the SPY baseline rose 2.96% and the race leader's gain stayed tiny at +0.14% total. Radar sits at 55 (warning)."
-  },
-  {
-   "time": "2026-12-17T15:35:40-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "IWM, XLV",
-   "note": "stand_down: Only about 15 minutes remain before the 3:50 flat cutoff, which is too little time for a clean scalp, and the regime is risk-off with SPY 2.4% below its 200-day SMA and crash radar in warning. Stand down and keep IWM and XLV on watch for the next session."
-  },
-  {
-   "time": "2026-12-17T15:35:32-05:00",
-   "type": "rule_block",
-   "agent": "trend",
-   "symbol": "LEN",
-   "note": "no put affordable within $59.69"
   }
  ],
  "reviews": [
@@ -3540,40 +3540,40 @@
  ],
  "radar": {
   "now": {
-   "score": 46,
+   "score": 42,
    "tier": "warning",
-   "market_score": 57,
-   "economy_score": 14,
+   "market_score": 52,
+   "economy_score": 13,
    "parts": {
     "trend": 75,
-    "drawdown": 47,
-    "volatility": 79,
+    "drawdown": 42,
+    "volatility": 76,
     "breadth": 62,
-    "credit": 51,
-    "safety": 18,
-    "economy": 14
+    "credit": 47,
+    "safety": 0,
+    "economy": 13
    },
    "facts": {
-    "spy_vs_sma50_pct": -2.2,
-    "spy_vs_sma200_pct": -1.2,
-    "spy_off_high_pct": 7.0,
-    "spy_iv_pct": 14.6,
-    "spy_realized_vol_pct": 30.1,
-    "pct_above_50d": 40.2,
-    "breadth_sample": 503,
-    "junk_vs_treasuries_20d_pct": -1.05,
-    "havens_vs_spy_20d_pct": 1.5
+    "spy_vs_sma50_pct": -1.3,
+    "spy_vs_sma200_pct": -0.4,
+    "spy_off_high_pct": 6.3,
+    "spy_iv_pct": 14.5,
+    "spy_realized_vol_pct": 29.5,
+    "pct_above_50d": 40.1,
+    "breadth_sample": 506,
+    "junk_vs_treasuries_20d_pct": -0.87,
+    "havens_vs_spy_20d_pct": -1.8
    },
    "economy": {
     "status": "on",
-    "as_of": "2026-12-18",
-    "yield_curve_10y_2y": 0.18,
+    "as_of": "2026-12-21",
+    "yield_curve_10y_2y": 0.17,
     "jobless_claims_4wk": 187000,
     "claims_vs_1yr_low_pct": 0.0,
-    "junk_bond_spread_pct": 3.89,
+    "junk_bond_spread_pct": 3.71,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-18T15:35-05:00"
+   "at": "2026-12-21T09:35-05:00"
   },
   "history": [
    {
@@ -3815,6 +3815,11 @@
     "date": "2026-12-18",
     "score": 46,
     "tier": "warning"
+   },
+   {
+    "date": "2026-12-21",
+    "score": 42,
+    "tier": "warning"
    }
   ],
   "labels": {
@@ -3828,24 +3833,26 @@
   }
  },
  "compliance_today": {
-  "approved": 3,
+  "approved": 0,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
-   "date": "2026-12-18",
-   "made_at": "2026-12-18T15:36-05:00",
+   "date": "2026-12-21",
+   "made_at": "2026-12-21T09:35-05:00",
    "watch": [
-    "XLV",
-    "IWM"
+    "IWM",
+    "AAPL",
+    "MSFT",
+    "GOOGL"
    ],
-   "aggression": "stand_down",
-   "why": "It's 3:36 PM, so there are only about 14 minutes before the 3:50 flat, too short for a clean scalp. SPY is below its 200-day with the crash radar in warning at 46, so I'm staying flat and keeping XLV and IWM on watch in case a VWAP reclaim confirms.",
-   "slices": 4,
+   "aggression": "defensive",
+   "why": "SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms.",
+   "slices": 3,
    "target_pct": 0.4,
    "stop_pct": 0.3,
-   "max_hold_min": 45
+   "max_hold_min": 30
   },
   "hyper": {
    "date": "2026-10-29",
@@ -4094,11 +4101,11 @@
     "avg_pnl": 1.76
    },
    "Financials": {
-    "trades": 2,
-    "wins": 1,
-    "pnl": -6.28,
-    "win_rate_pct": 50,
-    "avg_pnl": -3.14
+    "trades": 3,
+    "wins": 2,
+    "pnl": -3.17,
+    "win_rate_pct": 67,
+    "avg_pnl": -1.06
    },
    "Consumer Staples": {
     "trades": 1,
@@ -4273,7 +4280,5 @@
   "built": "2026-12-15T07:40-05:00",
   "pool_size": 7426,
   "core_size": 500
- },
- "recap_updated": "2026-12-18T16:40-05:00",
- "plans_updated": "2026-12-21T07:40-05:00"
+ }
 }

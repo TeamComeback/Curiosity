@@ -9,10 +9,8 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-18",
-  "counts": {
-   "trend": 3
-  }
+  "date": "2026-12-21",
+  "counts": {}
  },
  "agents": {
   "trend": {
@@ -26,7 +24,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.45,
-     "mark": 0.26,
+     "mark": 0.27,
      "expiry": "2027-01-15",
      "strike": 3.0,
      "delta": -0.59,
@@ -45,7 +43,7 @@
      },
      "sector": "Broad market / other",
      "low_water": 2.725,
-     "exit_half_spread": 0.025
+     "exit_half_spread": 0.075
     },
     "pos-6f6a18ef95": {
      "kind": "option",
@@ -54,7 +52,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.36,
+     "mark": 0.47,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -72,8 +70,8 @@
       "pct_vs_sma200": -22.0
      },
      "sector": "Real Estate",
-     "low_water": 32.16,
-     "exit_half_spread": 0.045
+     "low_water": 31.82,
+     "exit_half_spread": 0.085
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -94,7 +92,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 189.37,
+     "last": 193.01,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -116,7 +114,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 454.31,
+     "last": 457.95,
      "high_water": 473.18
     }
    },
@@ -128,10 +126,6 @@
    "peak": 1340.54,
    "max_dd": 0.5947,
    "notes": [
-    {
-     "date": "2026-12-16",
-     "note": "Skip CSTE (sub-$1 penny, illiquid puts) and UBER (a 30-60 DTE put likely costs over $300, too much of equity in a warning-band radar). Keep per-trade premium near normal risk size, and retry a blocked order only with a different budget or instrument."
-    },
     {
      "date": "2026-12-16",
      "note": "Skipped CSTE (sub-$1 penny, illiquid puts) and the second STLA put (duplicate exposure to the open STLA put); in a warning-band radar, take only breakdowns that fit a normal budget."
@@ -287,6 +281,10 @@
     {
      "date": "2026-12-18",
      "note": "Passed on TE again: its only put doesn't fit the 30-60 DTE budget, Broad market/other is my worst sector (-$221), and SPY is in a downtrend with crash radar at 46. Holding existing stops and waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "No candidates today and SPY is in a downtrend with crash radar at 42, so I'm holding existing stops and waiting for a 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -1327,14 +1325,6 @@
    "notes": [
     {
      "date": "2026-12-16",
-     "note": "SPY is 6.1% below its 200-day with crash radar at 66, so the no-new-risk gate holds. Stay flat; re-check TRV and SPGI only after SPY closes back above its 200-day."
-    },
-    {
-     "date": "2026-12-16",
-     "note": "Gate holds: SPY is 6.3% below its 200-day with radar at 66. Stay flat; TRV and SPGI wait for SPY to close back above its 200-day and their own triggers."
-    },
-    {
-     "date": "2026-12-16",
      "note": "Gate holds: SPY is 6.3% below its 200-day and crash radar is 66, so I stay flat. Today's candidates fail my 0.8:1 floor or sit outside Financials, and TRV and SPGI still wait for SPY to close back above its 200-day."
     },
     {
@@ -1488,6 +1478,10 @@
     {
      "date": "2026-12-18",
      "note": "[weekly] Don't stack correlated starters (SCHD, XLF and IWD all failed together) while SPY is below its 200-day. Allow at most one open mean-reversion position in that regime, and don't over-tune on 4 trades."
+    },
+    {
+     "date": "2026-12-21",
+     "note": "Stay flat: SPY is below its 200-day (radar 42, warning), so the gate is closed. DOG is an inverse ETF in the avoid Broad market/other sector, which doesn't fit the stock washout thesis. Wait for SPY to close above its 200-day, then act on the ICE/CME triggers or a Financials setup at 0.8:1 or better"
     }
    ],
    "last_exits": {
@@ -2934,7 +2928,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 726.865
+     "last": 732.63
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2950,7 +2944,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 726.865
+     "last": 732.63
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2966,7 +2960,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 726.865
+     "last": 732.63
     }
    },
    "status": "active",
@@ -2981,7 +2975,7 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 412.63,
+   "cash": 498.96,
    "reserved": 0.0,
    "positions": {
     "pos-90b608e192": {
@@ -2999,7 +2993,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.8
+     "last": 41.79
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3016,31 +3010,14 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.4
-    },
-    "pos-87e40b8b07": {
-     "kind": "stock",
-     "symbol": "MMM",
-     "qty": 0.4664,
-     "entry": 178.44,
-     "cost": 83.22,
-     "hold_days": 4,
-     "direction": "long",
-     "stop": 170.58,
-     "atr": 4.115,
-     "opened": "2026-12-17T09:35:40-05:00",
-     "thesis": "Dart landed on MMM",
-     "confidence": 0,
-     "signals": {},
-     "sector": "Financials",
-     "last": 186.365
+     "last": 27.42
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 17,
-   "wins": 9,
+   "closed": 18,
+   "wins": 10,
    "peak": 1000.67,
    "max_dd": 0.1933,
    "notes": [],
@@ -3059,14 +3036,15 @@
     "FISV": "2026-11-27",
     "AMGN": "2026-11-30",
     "DLTR": "2026-11-30",
-    "OKTA": "2026-12-18"
+    "OKTA": "2026-12-18",
+    "MMM": "2026-12-21"
    },
    "joined": "2026-10-13T19:21:59-04:00",
    "unsettled": [
     {
-     "amount": 245.89,
-     "settles": "2026-12-21",
-     "note": "sold OKTA"
+     "amount": 86.33,
+     "settles": "2026-12-22",
+     "note": "sold MMM"
     }
    ]
   },
@@ -3096,7 +3074,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.26,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3116,7 +3094,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 0.75,
+     "exit_half_spread": 1.565,
      "peak_mark": 1.09
     }
    },
@@ -3701,18 +3679,20 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-18",
-    "made_at": "2026-12-18T15:36-05:00",
+    "date": "2026-12-21",
+    "made_at": "2026-12-21T09:35-05:00",
     "watch": [
-     "XLV",
-     "IWM"
+     "IWM",
+     "AAPL",
+     "MSFT",
+     "GOOGL"
     ],
-    "aggression": "stand_down",
-    "why": "It's 3:36 PM, so there are only about 14 minutes before the 3:50 flat, too short for a clean scalp. SPY is below its 200-day with the crash radar in warning at 46, so I'm staying flat and keeping XLV and IWM on watch in case a VWAP reclaim confirms.",
-    "slices": 4,
+    "aggression": "defensive",
+    "why": "SPY is in a down trend with the crash radar at warning level (42), so I'm limiting trades to half-size VWAP bounces in liquid, uptrending names. Requiring 1.9x relative volume and using a short 30-minute hold keeps exposure small until the tape confirms.",
+    "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 45
+    "max_hold_min": 30
    },
    "scalp_day": {
     "date": "2026-12-18",
