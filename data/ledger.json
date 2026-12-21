@@ -29872,5 +29872,57 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-20T21:19:20-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-21",
+  "decision": "keep",
+  "why": "Nothing in the fresh scan clears the 0.8:1 floor (HLT about 0.28:1, FOXA about 0.23:1, UL about 0.67:1, VMC about 0.2:1), and SPY is still 1.1% below its 200-day with radar at 46, so the entry gate stays closed. The ICE and CME triggers remain valid if the gate opens.",
+  "summary": "Stay flat with $981.28 cash. Enter only if SPY closes above its 200-day, then act on ICE at or below 173.07 or CME at or below 306.10 with RSI(2) under 10 and the setup still at 0.8:1 or better. Re-check at the next session open.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials pullback, RSI(2) 17.5, close 173.97, ATR 3.04. Fails the floor today (about 0.56:1).",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. At 173.07 the stop is 169.27 and the target 176.11 (0.8:1).",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials (exchange), RSI(2) 2.0, close 306.71, ATR 5.09. Fails the floor today (about 0.71:1).",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. At 306.10 the stop is 299.74 and the target 311.24 (0.8:1).",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-20T21:19:30-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-21",
+  "decision": "keep",
+  "why": "Friday's scan shows a broad risk-on day (SPY +1.15%, QQQ +1.54%) but nothing that changes the Health Care and Industrials tilt. The sector evidence is still small, the crash radar is at 46 (warning, not stress), and my notes say not to retune before about 40 trades. The news is tech-specific (chip export package, SpaceX scrub), which the plan already avoids.",
+  "summary": "Stand aside by default. Only act on XLV or IWM if a shallow pullback reclaims VWAP on at least 1.5x relative volume (1.9x preferred), with SPY holding its early-session low and no broad risk-off selloff in the first 30 minutes. Use the 0.4% target, 0.3% stop, 45-minute hold, $50 cap and 4 slices. Skip Technology, Consumer Discretionary and Communication Services.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim (Health Care, 1.75% ATR; 3 for 3 in this sector)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, 1.96% ATR; +$1.90 over 10 trades)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
