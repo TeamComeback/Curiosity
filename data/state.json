@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.36,
+     "mark": 0.37,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -46,7 +46,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.04
+     "exit_half_spread": 0.03
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -67,7 +67,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 195.325,
+     "last": 195.945,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -89,7 +89,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 444.9,
+     "last": 445.265,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +111,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 77.405,
+     "last": 76.975,
      "high_water": 79.23
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.6069,
    "notes": [
-    {
-     "date": "2026-12-17",
-     "note": "Crash radar is in the warning zone with one open put (STLA), so I'm taking only one new breakdown put and keeping the rest of settled cash for later setups."
-    },
     {
      "date": "2026-12-17",
      "note": "Two budgets were blocked at $59.69 and prior attempts were unaffordable, so this put gets a $320 premium budget rather than a resubmitted order. Keep to one new breakdown put at a time while crash radar is in the warning zone."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-22",
      "note": "Passed on NSTR: a sub-$1 breakdown with the stop 129% above price (0.63 vs 0.275) is unpriceable risk, and Broad market/other is my worst sector. Holding FTNT, FFIV, RBLX, and the NKE put to their automatic stops; waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Passed on NSTR again: a sub-$1 breakdown with a stop more than double the price is unpriceable risk. Holding FTNT, FFIV, RBLX, and the NKE put to their stops until a 3x-volume breakout in an established uptrend appears."
     }
    ],
    "last_exits": {
@@ -1323,10 +1323,6 @@
    "notes": [
     {
      "date": "2026-12-17",
-     "note": "Flat while SPY is below its 200-day (radar 55). At 12:35 every candidate fails the 0.8:1 floor on live prices: ICE ~0.67, COR ~0.65, HLT ~0.56, WMT ~0.54, CL ~0.41, KO ~0.25. Wait for SPY to reclaim its 200-day or a washout that clears 0.8:1."
-    },
-    {
-     "date": "2026-12-17",
      "note": "Stay flat: SPY is below its 200-day (radar 55) and every candidate fails the 0.8:1 floor on live prices. MCK is the only one that clears the ratio (~0.85:1), but it is Health Care, an avoid sector with a negative record, and about 15% extended. Wait for the TRV trigger or a clean washout that clears"
     },
     {
@@ -1480,6 +1476,10 @@
     {
      "date": "2026-12-22",
      "note": "SPY is still 1.1% below its 200-day, so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). Stay flat and wait for SPY to close above its 200-day, then check the ICE/CME/HAS triggers."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "SPY is still below its 200-day (-1.2%, radar 37), so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). Stay flat and wait for SPY to close above its 200-day, then check the ICE/CME/HAS triggers."
     }
    ],
    "last_exits": {
@@ -2962,7 +2962,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 728.05
+     "last": 727.28
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2978,7 +2978,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 728.05
+     "last": 727.28
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2994,7 +2994,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 728.05
+     "last": 727.28
     }
    },
    "status": "active",
@@ -3027,7 +3027,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Consumer Staples",
-     "last": 226.56
+     "last": 225.865
     }
    },
    "status": "active",
@@ -3656,7 +3656,7 @@
      "target_pct": 0.4,
      "stop_pct": 0.3,
      "max_hold_min": 45,
-     "last": 265.98,
+     "last": 265.86,
      "peak_gain": 0.01576529233355828
     }
    },
@@ -3732,16 +3732,16 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-22",
-    "made_at": "2026-12-22T10:36-05:00",
+    "made_at": "2026-12-22T11:06-05:00",
     "watch": [
-     "GOOGL",
-     "GOOG",
-     "MSFT",
      "XLV",
-     "IWM"
+     "IWM",
+     "XLE",
+     "MU",
+     "PANW"
     ],
     "aggression": "defensive",
-    "why": "GOOGL and GOOG are holding above their opening ranges in 1-minute uptrends, and MSFT is also above its range, but SPY is still in a downtrend and no setup has triggered yet, so I'm keeping defensive sizing. XLV and IWM stay as backups, and I'm dropping NVDA because it's still inside its opening rang",
+    "why": "SPY is still in a 1-minute downtrend and most candidates are below their opening ranges, so the tape is choppy. I'm keeping defensive sizing and a tight 0.4%/0.3% scalp with only the names that are above their opening ranges or holding VWAP in uptrends (XLV, XLE, MU, PANW), plus IWM so the open posi",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
