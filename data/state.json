@@ -9,10 +9,9 @@
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "counts": {
-   "trend": 1,
-   "scalper": 3
+   "monkey": 1
   }
  },
  "agents": {
@@ -27,7 +26,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.32,
+     "mark": 0.49,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -46,7 +45,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.03
+     "exit_half_spread": 0.255
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -67,7 +66,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 194.52,
+     "last": 194.33,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -89,7 +88,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 453.78,
+     "last": 454.11,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +110,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 78.39,
+     "last": 77.245,
      "high_water": 79.23
     }
    },
@@ -123,10 +122,6 @@
    "peak": 1340.54,
    "max_dd": 0.6069,
    "notes": [
-    {
-     "date": "2026-12-17",
-     "note": "LEN was blocked at a $59.69 budget, so I'm trying CARR with a larger $180 premium budget instead of resubmitting the same order; keep to one new breakdown put at a time while crash radar is in the warning zone."
-    },
     {
      "date": "2026-12-17",
      "note": "Crash radar is in the warning zone, so I'm holding one new breakdown put at a time and keeping the rest of the settled cash for later setups."
@@ -282,6 +277,10 @@
     {
      "date": "2026-12-21",
      "note": "No candidates at 15:35 with SPY in a downtrend and crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "No candidates at 09:36 with SPY in a downtrend (-1.2% vs 200-day) and crash radar calm at 37. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -402,13 +401,7 @@
     "settled_cash_at_plan": 626.52,
     "budgets_clamped": 0
    },
-   "unsettled": [
-    {
-     "amount": 10.0,
-     "settles": "2026-12-22",
-     "note": "sold STLA270115P00003000"
-    }
-   ],
+   "unsettled": [],
    "focus": {
     "lean_in": [
      "Communication Services"
@@ -1329,10 +1322,6 @@
    "notes": [
     {
      "date": "2026-12-17",
-     "note": "Flat gate holds: SPY below its 200-day and radar at 56. Live ratios fail 0.8:1 for ICE (0.70), COR (0.72), WMT (0.62), XLP (0.37), CL (0.41). MCK passes ratio (~1.05:1) but is Health Care, an avoid sector, and 14.6% extended. Wait for the TRV trigger."
-    },
-    {
-     "date": "2026-12-17",
      "note": "Stay flat while SPY is below its 200-day (radar 56). Live reward-to-risk fails the 0.8:1 floor for ICE (~0.67), COR (~0.67), WMT (~0.54), CL (~0.41), KO (~0.27). MCK (~0.92) passes the ratio but is Health Care, an avoid sector, and 15% extended. Wait for SPY to reclaim its 200-day, then a clean wash"
     },
     {
@@ -1486,6 +1475,10 @@
     {
      "date": "2026-12-21",
      "note": "SPY is still below its 200-day (radar 43), and the only candidate, HLT, is about 0.04:1 (0.43 reward vs 9.96 risk) and a hotel operator outside the Financials lean-in. Stay flat with $981 cash and wait for the SPY gate and an ICE/CME trigger."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Stay flat. SPY is still below its 200-day, so the gate is closed. INDA fails on three counts: Broad market/other is an avoid sector, the stop-to-target reward-to-risk is about 0.68:1 (0.555 reward vs 0.815 risk), and it's not in the Financials lean-in. Re-check the ICE/CME triggers once SPY closes a"
     }
    ],
    "last_exits": {
@@ -2968,7 +2961,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 730.93
+     "last": 727.18
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2984,7 +2977,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 730.93
+     "last": 727.18
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3000,7 +2993,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 730.93
+     "last": 727.18
     }
    },
    "status": "active",
@@ -3015,15 +3008,15 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 498.96,
+   "cash": 344.34,
    "reserved": 0.0,
    "positions": {
     "pos-90b608e192": {
      "kind": "stock",
      "symbol": "DRAM",
-     "qty": 5.7041,
+     "qty": 4.7041,
      "entry": 40.64,
-     "cost": 231.81,
+     "cost": 191.17,
      "hold_days": 6,
      "direction": "long",
      "stop": 34.49,
@@ -3033,7 +3026,10 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 41.72
+     "last": 39.63,
+     "orig_cost": 231.81,
+     "realized": -0.96,
+     "trimmed": true
     },
     "pos-67e6711da0": {
      "kind": "stock",
@@ -3050,7 +3046,24 @@
      "confidence": 0,
      "signals": {},
      "sector": "Technology",
-     "last": 27.515
+     "last": 27.42
+    },
+    "pos-859c201525": {
+     "kind": "stock",
+     "symbol": "PGR",
+     "qty": 0.8571,
+     "entry": 226.696,
+     "cost": 194.3,
+     "hold_days": 3,
+     "direction": "long",
+     "stop": 218.15,
+     "atr": 4.525,
+     "opened": "2026-12-22T09:36:43-05:00",
+     "thesis": "Dart landed on PGR",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Consumer Staples",
+     "last": 227.205
     }
    },
    "status": "active",
@@ -3082,9 +3095,9 @@
    "joined": "2026-10-13T19:21:59-04:00",
    "unsettled": [
     {
-     "amount": 86.33,
-     "settles": "2026-12-22",
-     "note": "sold MMM"
+     "amount": 39.68,
+     "settles": "2026-12-23",
+     "note": "sold part DRAM"
     }
    ]
   },
@@ -3114,7 +3127,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0,
+     "mark": 0.07,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3134,7 +3147,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.635,
+     "exit_half_spread": 3.525,
      "peak_mark": 1.09
     }
    },
@@ -3719,19 +3732,19 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-21",
-    "made_at": "2026-12-21T15:35-05:00",
+    "date": "2026-12-22",
+    "made_at": "2026-12-22T09:36-05:00",
     "watch": [
      "XLV",
      "IWM",
-     "XLE"
+     "NVDA"
     ],
-    "aggression": "stand_down",
-    "why": "Only about 15 minutes remain before the 3:50 flush, too little time for a clean VWAP-bounce setup to work. SPY is still below its 200-day average with crash radar at 43, and the two prior trades today both timed out flat-to-negative, so I'm standing down and keeping XLV, IWM and XLE on watch for the",
+    "aggression": "defensive",
+    "why": "SPY is in a downtrend below its 200-day average and most candidates are flat or choppy, so I'm limiting trades to half-size VWAP bounces. XLV and IWM are the overnight plan's shallow-pullback candidates, and NVDA is the only liquid name above its opening range with an uptrend and rising volume; I'm ",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 10
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-21",

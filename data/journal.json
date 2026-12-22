@@ -1,54 +1,5 @@
 [
  {
-  "time": "2026-12-01T10:06:51-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "ALNY",
-  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -3.36)"
- },
- {
-  "time": "2026-12-01T10:07:05-05:00",
-  "type": "close",
-  "agent": "volsell",
-  "symbol": "TLT",
-  "qty": 1,
-  "entry": 0.2,
-  "exit": 0.43,
-  "pnl": -28.5,
-  "note": "agent: TLT bull put mark 0.41 is through the 2x-credit stop of about 0.40. Exiting now rather than waiting on the automated exi",
-  "opened": "2026-11-24T11:37:51-05:00",
-  "confidence": 2,
-  "thesis": "TLT IV is 1.37x realized (15.3% vs 11.1%), so selling the 80/79 bull put for about 0.21 credit with 30 DTE and one contract risking $79 is a defined-risk bet on rich vol; crash radar is 48 with SPY in a downtrend, so I'm keeping size to one contract and taking the 0.15 credit floor."
- },
- {
-  "time": "2026-12-01T10:07:09-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "AMZN, GOOGL, META, AVGO, QQQ",
-  "note": "defensive: Mega-cap tech names are trending up above their opening ranges with decent dollar volume, while SPY is still flat and choppy, so I'm moving off stand-down to defensive (VWAP bounces at half size only). The overnight PG/KO/GE plan doesn't match today's candidate list or volume, so I'm dropping it."
- },
- {
-  "time": "2026-12-01T10:23:16-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AMD",
-  "note": "VWAP pullback bounce skipped: 0.9x volume < 1.5x"
- },
- {
-  "time": "2026-12-01T10:27:18-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "AVGO",
-  "note": "VWAP pullback bounce skipped: 0.77x volume < 1.5x"
- },
- {
-  "time": "2026-12-01T10:33:22-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "QQQ",
-  "note": "VWAP pullback bounce skipped: 0.99x volume < 1.5x"
- },
- {
   "time": "2026-12-01T10:36:30-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6058,5 +6009,55 @@
   "agent": "scalper",
   "note": "Pre-market call: keep. Nothing new changes the picture. The scan shows XLV and IWM as the only low-ATR, non-Technology names, and both match the current trigger. Health Care and Industrials still have the best sector records, and Technology is still losing money over a large sample.",
   "symbol": "XLV, IWM"
+ },
+ {
+  "time": "2026-12-22T09:35:08-05:00",
+  "type": "radar",
+  "agent": "blackswan",
+  "note": "Crash Radar moved from warning to CALM (37/100). Biggest signals: SPY trend 75, Breadth 66"
+ },
+ {
+  "time": "2026-12-22T09:35:31-05:00",
+  "type": "trim",
+  "agent": "monkey",
+  "symbol": "DRAM",
+  "qty": 1.0,
+  "exit": 39.68,
+  "pnl": -0.96,
+  "note": "random holding period over (6 days)"
+ },
+ {
+  "time": "2026-12-22T09:35:52-05:00",
+  "type": "exit_unfilled",
+  "agent": "monkey",
+  "symbol": "PFF",
+  "note": "random holding period over (6 days)"
+ },
+ {
+  "time": "2026-12-22T09:36:35-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-98%) (tried 0.02, 0.01; mark 0.07, natural -3.45)"
+ },
+ {
+  "time": "2026-12-22T09:36:43-05:00",
+  "type": "open",
+  "agent": "monkey",
+  "symbol": "PGR",
+  "instrument": "stock",
+  "qty": 0.8571,
+  "price": 226.696,
+  "cost": 194.3,
+  "stop": 218.15,
+  "thesis": "Dart landed on PGR",
+  "confidence": 0
+ },
+ {
+  "time": "2026-12-22T09:36:47-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "XLV, IWM, NVDA",
+  "note": "defensive: SPY is in a downtrend below its 200-day average and most candidates are flat or choppy, so I'm limiting trades to half-size VWAP bounces. XLV and IWM are the overnight plan's shallow-pullback candidates, and NVDA is the only liquid name above its opening range with an uptrend and rising volume; I'm "
  }
 ]
