@@ -67,7 +67,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 195.71,
+     "last": 194.695,
      "high_water": 196.15
     },
     "pos-7032ccee16": {
@@ -89,7 +89,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 442.55,
+     "last": 443.1,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +111,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 75.5,
+     "last": 75.32,
      "high_water": 79.23
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.6069,
    "notes": [
-    {
-     "date": "2026-12-17",
-     "note": "Blocked budgets were too small for the contract, so I'm sizing the LEN put to the premium it needs rather than resubmitting at $59.69; keep one new put at a time while crash radar is 40-70."
-    },
     {
      "date": "2026-12-17",
      "note": "Crash radar is at 55 with SPY in a downtrend, so keep to one new breakdown put at a time; size puts to the contract's actual premium rather than resubmitting blocked budgets unchanged."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-22",
      "note": "Passed on NSTR again: the 0.62 stop is more than double the 0.27 price, so the risk can't be sized. Holding FTNT, FFIV, RBLX, and the NKE put to their stops and waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Passed on JAAA: the 50.47 stop sits only 0.1% above the 50.415 price, so the risk can't be sized sensibly, and Broad market/other is my worst sector. Holding FTNT, FFIV, RBLX, and the NKE put to their stops; waiting for a 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -1323,10 +1323,6 @@
    "notes": [
     {
      "date": "2026-12-17",
-     "note": "Stay flat with SPY 2.4% below its 200-day and radar at 55. At 13:35 every candidate fails the 0.8:1 floor on live prices (HLT ~0.58, ICE ~0.66, COR ~0.70, WMT ~0.53, CL ~0.40). MCK (~0.98) clears the ratio but is Health Care, an avoid sector, and 14.9% extended. Wait for SPY to reclaim its 200-day o"
-    },
-    {
-     "date": "2026-12-17",
      "note": "Stay flat: SPY is 2.6% below its 200-day (radar 55). Only COR clears 0.8:1 on live prices (~0.84:1), but it is 9.4% extended and a Health Care name in reality, an avoid sector. Wait for SPY to reclaim its 200-day or a clean washout that clears 0.8:1."
     },
     {
@@ -1480,6 +1476,10 @@
     {
      "date": "2026-12-22",
      "note": "SPY is still below its 200-day (-1.5%, radar 38), so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). Stay flat with $981 cash and wait for SPY to close above its 200-day, then check the ICE/CME/HAS triggers."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Stay flat with $981.28 cash. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). SPY is still below its 200-day, so the gate stays closed. Re-check ICE, CME and HAS triggers once SPY closes above its 200-day."
     }
    ],
    "last_exits": {
@@ -2962,7 +2962,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 725.41
+     "last": 724.97
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2978,7 +2978,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 725.41
+     "last": 724.97
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2994,7 +2994,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 725.41
+     "last": 724.97
     }
    },
    "status": "active",
@@ -3027,7 +3027,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Consumer Staples",
-     "last": 226.1
+     "last": 225.895
     }
    },
    "status": "active",
@@ -3103,7 +3103,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.03,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3123,7 +3123,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 3.575,
+     "exit_half_spread": 3.5,
      "peak_mark": 1.09
     }
    },
@@ -3715,15 +3715,15 @@
    ],
    "playbook": {
     "date": "2026-12-22",
-    "made_at": "2026-12-22T12:05-05:00",
+    "made_at": "2026-12-22T12:35-05:00",
     "watch": [
-     "PANW",
      "META",
+     "PANW",
      "XLV"
     ],
     "aggression": "defensive",
-    "why": "SPY is still in a 1-minute downtrend and most names sit below their opening ranges, so the tape is choppy and IWM already failed at VWAP. I'm keeping defensive half-size VWAP bounces only in the two names above their opening range (PANW, META) and XLV, the one name with an up 1-minute trend, and I'm",
-    "slices": 4,
+    "why": "SPY is still in a 1-minute downtrend and most names sit below their opening ranges, so the tape is choppy and IWM already failed at VWAP. I'm keeping half-size VWAP bounces only in META and PANW, which are above their opening ranges, plus XLV, and cutting to 3 slices with a stricter 1.9x relative-vo",
+    "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
     "max_hold_min": 45
