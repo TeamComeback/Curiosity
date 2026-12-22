@@ -27,7 +27,7 @@
      "opt_type": "put",
      "qty": 1,
      "entry": 0.53,
-     "mark": 0.28,
+     "mark": 0.32,
      "expiry": "2027-01-22",
      "strike": 30.0,
      "delta": -0.22,
@@ -46,7 +46,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.02
+     "exit_half_spread": 0.07
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -67,7 +67,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 195.54,
+     "last": 195.78,
      "high_water": 196.17
     },
     "pos-7032ccee16": {
@@ -89,7 +89,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 443.34,
+     "last": 443.69,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +111,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 75.355,
+     "last": 75.53,
      "high_water": 79.23
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.6108,
    "notes": [
-    {
-     "date": "2026-12-18",
-     "note": "No candidates this morning and SPY is in a downtrend with crash radar at 49, so I'm holding cash and keeping the STLA put under its 3.06 underlying stop. I'll only open new breakdown puts or trend breakouts that meet the 3x relative-volume rule."
-    },
     {
      "date": "2026-12-18",
      "note": "Skip sub-$1 TE puts (the option chain is unlikely to fit a 30-60 DTE budget), keep one new breakdown put at a time while crash radar is 40-70, and size budgets to actual premium."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-22",
      "note": "Passed on JAAA: the 50.47 stop is 0.1% above the 50.415 price, inside normal tick noise, and Broad market/other is my worst sector (-$261). Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops; waiting for a 3x-volume breakout with a stop at least ~2 ATR away."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Passed on JAAA: the 50.47 stop is about 0.1% from the 50.415 price, inside normal tick noise, so the risk can't be sized. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops; waiting for a 3x-volume breakout with a stop at least ~2 ATR away."
     }
    ],
    "last_exits": {
@@ -1323,10 +1323,6 @@
    "notes": [
     {
      "date": "2026-12-18",
-     "note": "Stay flat: SPY is below its 200-day (radar 49) and both candidates fail the 0.8:1 floor. FOXA is about 0.36:1 (2.44 risk vs 0.87 reward) and UL about 0.57:1 (1.38 risk vs 0.78 reward). Wait for the ICE/CME triggers or a washout that clears 0.8:1."
-    },
-    {
-     "date": "2026-12-18",
      "note": "Stay flat: UL's live reward-to-risk is about 0.53:1 (0.73 reward vs 1.38 risk), below the 0.8:1 floor. SPY is still below its 200-day (radar 48), so the gate stays closed. Wait for the ICE/CME triggers or a washout that clears 0.8:1."
     },
     {
@@ -1480,6 +1476,10 @@
     {
      "date": "2026-12-22",
      "note": "Gate closed: SPY is 1.2% below its 200-day. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.56:1 at 52.265, stop 51.45, target 52.72, under the 0.8:1 floor). Stay flat with $981.28 cash until SPY closes above its 200-day, then check the ICE/CME/HAS triggers."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "SPY is still 1.2% below its 200-day, so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and on reward-to-risk (about 0.56:1, under the 0.8:1 floor). Stay flat with $981.28 cash and wait for SPY to close above its 200-day before checking the ICE/CME/HAS triggers."
     }
    ],
    "last_exits": {
@@ -2962,7 +2962,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 727.435
+     "last": 727.18
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2978,7 +2978,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.435
+     "last": 727.18
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2994,7 +2994,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.435
+     "last": 727.18
     }
    },
    "status": "active",
@@ -3027,7 +3027,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Consumer Staples",
-     "last": 226.54
+     "last": 226.73
     }
    },
    "status": "active",
@@ -3715,20 +3715,17 @@
    ],
    "playbook": {
     "date": "2026-12-22",
-    "made_at": "2026-12-22T14:36-05:00",
+    "made_at": "2026-12-22T15:06-05:00",
     "watch": [
-     "MU",
-     "TSM",
-     "AVGO",
-     "GOOGL",
-     "XLV"
+     "XLV",
+     "AVGO"
     ],
-    "aggression": "defensive",
-    "why": "SPY is still below its 200-day average with a down 1-minute trend, so I'm keeping half-size VWAP bounces only. MU, TSM, AVGO and GOOGL are above their opening ranges with a VWAP premium, and XLV is the overnight plan's reclaim candidate. Only about 75 minutes remain, so I'm shortening the hold to 40",
-    "slices": 3,
+    "aggression": "stand_down",
+    "why": "SPY is below its 200-day average with a down 1-minute trend, and most candidates are trending down with about 45 minutes left before the flatten time. Only XLV and AVGO show an up trend, so I'm standing down and keeping them on watch in case a clean reclaim appears.",
+    "slices": 1,
     "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 40
+    "max_hold_min": 20
    },
    "scalp_day": {
     "date": "2026-12-22",
