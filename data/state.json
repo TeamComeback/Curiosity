@@ -46,7 +46,7 @@
      },
      "sector": "Real Estate",
      "low_water": 31.535,
-     "exit_half_spread": 0.02
+     "exit_half_spread": 0.03
     },
     "pos-66db4cf16a": {
      "kind": "stock",
@@ -67,8 +67,8 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 195.9,
-     "high_water": 196.15
+     "last": 196.17,
+     "high_water": 196.17
     },
     "pos-7032ccee16": {
      "kind": "stock",
@@ -89,7 +89,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 445.415,
+     "last": 444.71,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -111,7 +111,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 75.15,
+     "last": 75.72,
      "high_water": 79.23
     }
    },
@@ -123,10 +123,6 @@
    "peak": 1340.54,
    "max_dd": 0.6069,
    "notes": [
-    {
-     "date": "2026-12-17",
-     "note": "Crash radar is at 55 with SPY in a downtrend, so keep new breakdown puts to one at a time and size each premium budget to the contract's real price rather than resubmitting blocked budgets unchanged."
-    },
     {
      "date": "2026-12-17",
      "note": "Size puts to the contract's real premium (about $340 for a 30-60 DTE near-ATM put), keep one new breakdown put at a time while crash radar is 40-70, and don't resubmit blocked budgets unchanged."
@@ -282,6 +278,10 @@
     {
      "date": "2026-12-22",
      "note": "Passed on JAAA again: the 50.47 stop is 0.1% above the 50.415 price, so the risk can't be sized. Holding FTNT, FFIV, RBLX, and the NKE put to their stops while SPY is in a downtrend and waiting for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Passed on JAAA: the 50.47 stop is only 0.1% above the 50.415 price, which is inside normal tick noise, and Broad market/other is my worst sector (-$261). Holding FTNT, FFIV, RBLX, and the NKE put to their stops and waiting for a 3x-volume breakout with a stop at least ~2 ATR away."
     }
    ],
    "last_exits": {
@@ -1322,10 +1322,6 @@
    "max_dd": 0.0633,
    "notes": [
     {
-     "date": "2026-12-17",
-     "note": "SPY still below 200-day (radar 55). No candidate clears 0.8:1 on live prices except MCK, which is Health Care and extended. Stay flat; wait for TRV trigger (SPY above 200-day) or a clean Financials washout at 0.8:1+."
-    },
-    {
      "date": "2026-12-18",
      "note": "Stay flat: SPY is below its 200-day, radar is 49 (warning), and both candidates fail the 0.8:1 floor on live prices (UL ~0.68:1, DIS ~0.71:1). Wait for the ICE/CME triggers or a clean washout that clears 0.8:1."
     },
@@ -1480,6 +1476,10 @@
     {
      "date": "2026-12-22",
      "note": "SPY is still below its 200-day, so the gate stays closed. INDA fails on sector (Broad market/other is avoided) and on reward-to-risk (about 0.55:1 at 52.27 with stop 51.45 and target 52.72). Stay flat with $981.28 cash and wait for the ICE/CME/HAS triggers once SPY closes above its 200-day."
+    },
+    {
+     "date": "2026-12-22",
+     "note": "Gate still closed: SPY is 1.1% below its 200-day. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.55:1 at 52.285, stop 51.47, target 52.73). Stay flat with $981.28 cash and wait for SPY to close above its 200-day before checking the ICE/CME/HAS triggers."
     }
    ],
    "last_exits": {
@@ -2962,7 +2962,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 727.15
+     "last": 727.97
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2978,7 +2978,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.15
+     "last": 727.97
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2994,7 +2994,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 727.15
+     "last": 727.97
     }
    },
    "status": "active",
@@ -3027,7 +3027,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Consumer Staples",
-     "last": 226.815
+     "last": 226.865
     }
    },
    "status": "active",
@@ -3715,14 +3715,16 @@
    ],
    "playbook": {
     "date": "2026-12-22",
-    "made_at": "2026-12-22T13:36-05:00",
+    "made_at": "2026-12-22T14:06-05:00",
     "watch": [
-     "XLV",
      "TSLA",
-     "META"
+     "META",
+     "MU",
+     "AMZN",
+     "TSM"
     ],
     "aggression": "defensive",
-    "why": "Tape is still choppy and SPY is below its 200-day average, so I'm keeping half-size VWAP bounces only. XLV has the best sector edge, and TSLA is holding above its opening range with a clean VWAP premium, so I'm watching those two plus META as a secondary name.",
+    "why": "SPY is still below its 200-day average and the tape is choppy, so I'm keeping half-size VWAP bounces only. These five are trading above their opening ranges with a clean VWAP premium, while XLV and IWM have turned down or gone flat, and the one IWM trade today lost.",
     "slices": 3,
     "target_pct": 0.4,
     "stop_pct": 0.3,
