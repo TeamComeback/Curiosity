@@ -1,25 +1,5 @@
 [
  {
-  "time": "2026-12-02T10:07:57-05:00",
-  "type": "sizing",
-  "agent": "trend",
-  "symbol": "ARGX",
-  "note": "$250.00 -> $56.90: capped at 20% of the firm; half size while win rate 4/28 is under 30%"
- },
- {
-  "time": "2026-12-02T10:07:57-05:00",
-  "type": "open",
-  "agent": "trend",
-  "symbol": "ARGX",
-  "instrument": "stock",
-  "qty": 0.0492,
-  "price": 1156.982,
-  "cost": 56.92,
-  "stop": 1099.12,
-  "thesis": "ARGX cleared its 40-day breakout level of 1003.53 on 6.9x relative volume with ROC20 +13%, and the 1099.12 stop (2 ATR, about 4.9% below the price) caps the loss at roughly $12 on this size. The entry is extended about 15% above the breakout level, so I'm sizing small and keeping about $319 settled for a Communication Services trigger.",
-  "confidence": 3
- },
- {
   "time": "2026-12-02T10:08:05-05:00",
   "type": "playbook",
   "agent": "scalper",
@@ -6071,5 +6051,19 @@
   "agent": "scalper",
   "symbol": "ANT, SPCX, AVGO, TSM, NVDA",
   "note": "defensive: ANT and SPCX are the only liquid names trading up above their opening ranges on real dollar volume, so I'm keeping them as the main watch list at half size. SPY is still flat with a down-leaning regime, so I'm limiting trades to VWAP bounces and dropping the thin XLV/IWM plan."
+ },
+ {
+  "time": "2026-12-23T11:05:27-05:00",
+  "type": "exit_unfilled",
+  "agent": "blackswan",
+  "symbol": "ALNY",
+  "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.64)"
+ },
+ {
+  "time": "2026-12-23T11:05:38-05:00",
+  "type": "playbook",
+  "agent": "scalper",
+  "symbol": "NVDA, AMD, TSM, ANT, SPCX",
+  "note": "defensive: NVDA, AMD and TSM are showing live VWAP pullback bounces in uptrends on solid dollar volume, which is the setup I want at half size. SPY is still flat to slightly down, so I'm keeping the defensive stance and skipping the thin XLV/IWM plan."
  }
 ]
