@@ -30789,5 +30789,79 @@
   ],
   "why": "Industrials (+$1.56 over 13 trades) and Health Care (4 for 4) are the most consistent sectors so far, though the samples are small. Technology is -$2.56 over 65 trades, and Consumer Discretionary is -$0.96 over 12. I'm dropping Communication Services from the avoid list and out of the lean-in list s",
   "expires": "2027-01-05"
+ },
+ {
+  "time": "2026-12-22T20:10:17-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-23",
+  "decision": "keep",
+  "why": "Nothing in the fresh scan changes the setup: SPY is still 1.0% below its 200-day, so the gate is closed, and none of the new candidates is washed out (SN RSI(2) 10.7, FERG 19.6, COLD 22.2). SN also has new FDA safety-review news, which adds risk on top of the missing RSI extreme.",
+  "summary": "Stay flat with $981.28 settled cash. No entries until SPY closes above its 200-day. Once it does, act only on the ICE, CME or HAS triggers, each requiring RSI(2) under 10 at its price level.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback. RSI(2) was 17.5 at last check, ATR 3.04. Not in the fresh scan, so re-check the RSI before acting.",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange, RSI(2) 2.0 at last check, ATR 5.09. Also not in the fresh scan, so re-check before acting.",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. Stop 299.74, target 311.24.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "HAS",
+    "setup": "Washout in Consumer Discretionary, RSI(2) 2.7, close 105.08, SMA5 113.3, ATR 3.71. The insider sale headline is minor and does not change the setup. Outside the Financials lean-in, so it stays low conviction.",
+    "trigger": "SPY closes above its 200-day AND HAS trades at or below 106 with RSI(2) under 10 AND has not rallied above 107. Stop 99.5, target 113.3.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-22T20:10:26-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-23",
+  "decision": "revise",
+  "why": "IWM failed VWAP today (-$0.35), so its Industrials setup lost its best evidence in the moment. XLV's Health Care record (4 for 4) is still the cleanest signal, though the sample is tiny. The scorecard's 52% hit rate and -0.1% average pick move say the edge is unproven, so I'm cutting IWM's conviction and size rather than dropping the sector.",
+  "summary": "Stand aside by default. Only act on an XLV shallow pullback that reclaims VWAP on at least 1.5x relative volume (ideally 1.9x) while SPY holds its early-session low. Use the 0.4% target, 0.3% stop, 45-minute hold and 4 slices. IWM is a secondary candidate at reduced size and only if it does not open below yesterday's VWAP.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.7%)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector is +$1.56 over 13 trades at 46% win rate, but IWM lost VWAP today.",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low; skip if IWM opens below yesterday's VWAP or if it already failed VWAP once this session",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-22T20:10:26-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "lean_in": [
+   "Health Care",
+   "Industrials"
+  ],
+  "avoid": [
+   "Technology",
+   "Consumer Discretionary"
+  ],
+  "why": "Health Care is 4 for 4 (+$0.70) and Industrials is +$1.56 over 13 trades, both with positive averages, though samples are small. Consumer Staples (+$0.57 over 9, 56% win) is marginal, so I'm dropping it from lean-in and not avoiding it. Technology (-$2.56 over 65) and Consumer Discretionary (-$0.96 ",
+  "expires": "2027-01-05"
  }
 ]
