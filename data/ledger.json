@@ -31180,5 +31180,80 @@
   ],
   "aggression": "stand_down",
   "why": "It's 3:35 PM with the flat-by-3:50 rule, so a new 45-minute hold can't finish, and SPY is still below its 200-day with a down trend. Stand down and keep XLV and IWM on the watch list for tomorrow's session."
+ },
+ {
+  "time": "2026-12-23T16:40:24-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-24",
+  "decision": "keep",
+  "why": "Nothing has changed enough to move the plan. SPY is still 0.3% below its 200-day, so the trend gate is closed, and today's fresh scan shows no RSI(2) under 10 (MAR 23.2, RKT 22.5).",
+  "summary": "Stay flat with $981.28 settled cash. No entries until SPY closes above its 200-day. Then act only if ICE, CME or HAS hits its price trigger with RSI(2) under 10, after a fresh RSI check on the day.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback. Not in today's fresh scan, so RSI(2) must be re-checked (17.5 at last check).",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange washout. Not in today's fresh scan, so RSI(2) must be re-checked (2.0 at last check).",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. Stop 299.74, target 311.24.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "HAS",
+    "setup": "Consumer Discretionary washout, RSI(2) 2.7 at last check. Outside the Financials lean-in, so low conviction.",
+    "trigger": "SPY closes above its 200-day AND HAS trades at or below 106 with RSI(2) under 10 AND has not rallied above 107. Stop 99.5, target 113.3.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-23T16:40:33-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-24",
+  "decision": "revise",
+  "why": "Today's only live trades were three Technology names (AMD, TSM, AVGO), and they lost net of costs: the AMD stop slipped to -0.49 against a -0.3% setting, and two time-limit exits ended flat-to-negative. This confirms the Technology avoid rule, which the trades ignored. The Health Care and Industrials evidence is still small, so I'm keeping the XLV and IWM setups but tightening the sector focus and",
+  "summary": "Stand aside by default. Only take XLV (Health Care) or IWM (Industrials) if the 0.4% target, 0.3% stop, and 45-minute hold setups trigger on at least 1.5x relative volume with SPY holding its early low. Take no Technology, Communication Services, or Consumer Discretionary trades.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.6%)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector is +$1.56 over 13 trades at 46% win rate, but IWM lost VWAP on 12/22.",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low; skip if IWM opens below yesterday's VWAP or if it already failed VWAP once this session",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-23T16:40:33-05:00",
+  "type": "focus",
+  "agent": "scalper",
+  "lean_in": [
+   "Health Care",
+   "Industrials"
+  ],
+  "avoid": [
+   "Technology",
+   "Consumer Discretionary",
+   "Communication Services"
+  ],
+  "why": "Health Care is 4 for 4 (+$0.70) and Industrials is +$1.56 over 13 trades, both with positive averages, though samples are small. Technology is -$3.16 over 68 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services is 42% over 12 with a barely positive total. Consumer Staples (+$",
+  "expires": "2027-01-06"
  }
 ]
