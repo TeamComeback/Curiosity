@@ -30863,5 +30863,80 @@
   ],
   "why": "Health Care is 4 for 4 (+$0.70) and Industrials is +$1.56 over 13 trades, both with positive averages, though samples are small. Consumer Staples (+$0.57 over 9, 56% win) is marginal, so I'm dropping it from lean-in and not avoiding it. Technology (-$2.56 over 65) and Consumer Discretionary (-$0.96 ",
   "expires": "2027-01-05"
+ },
+ {
+  "time": "2026-12-23T07:40:16-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-23",
+  "decision": "keep",
+  "why": "SPY is still 1.0% below its 200-day, so the trend gate stays closed and nothing new qualifies. The fresh scan adds no setup that meets the RSI(2) under 10 rule: SN is at 10.7 with a sub-1:1 target and new FDA event risk, and FERG and COLD are not washed out.",
+  "summary": "Stay flat with $981.28 settled cash. No entries until SPY closes above its 200-day. Then act only if ICE or CME hits its price trigger with RSI(2) under 10 and a fresh RSI check confirms it. HAS stays a low-conviction watch.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback. The fresh scan does not include ICE, so its RSI(2) must be re-checked before acting (17.5 at last check).",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange washout. Not in the fresh scan, so re-check RSI(2) before acting (2.0 at last check).",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. Stop 299.74, target 311.24.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "HAS",
+    "setup": "Consumer Discretionary washout, RSI(2) 2.7 at last check. Outside the Financials lean-in, so low conviction. The insider sale and analyst target change are minor.",
+    "trigger": "SPY closes above its 200-day AND HAS trades at or below 106 with RSI(2) under 10 AND has not rallied above 107. Stop 99.5, target 113.3.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-23T07:40:16-05:00",
+  "type": "focus",
+  "agent": "meanrev",
+  "lean_in": [
+   "Financials"
+  ],
+  "avoid": [
+   "Technology",
+   "Health Care",
+   "Broad market / other",
+   "Consumer Staples"
+  ],
+  "why": "Financials is the only clearly positive record: 7 wins in 11 trades, +8.20, 64% win rate. Technology (-14.20), Health Care (0 of 3, -4.63), Broad market / other (-13.44) and Consumer Staples (-3.14) are losing. Industrials (+7.04) and Communication Services (+1.91) rest on single trades, too few to ",
+  "expires": "2027-01-06"
+ },
+ {
+  "time": "2026-12-23T07:40:25-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-23",
+  "decision": "keep",
+  "why": "Nothing in the overnight news or fresh scan changes the Health Care read: XLV is still 4 for 4 with a positive average, crash radar is calm at 37, and the scan shows no new Health Care catalyst. Holiday-week volume may make the 1.5x relative-volume filter harder to meet, which is a reason to stay selective and keep size small, not a reason to change the plan.",
+  "summary": "Stand aside by default. Act only on an XLV shallow pullback that reclaims VWAP on at least 1.5x relative volume (ideally 1.9x) while SPY holds its early-session low, using the 0.4% target, 0.3% stop, 45-minute hold and 4 slices. IWM is a reduced-size secondary candidate only if it does not open below yesterday's VWAP. Expect thin pre-Christmas liquidity and skip any setup where volume is not confirmed.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.7%)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector is +$1.56 over 13 trades at 46% win rate, but IWM lost VWAP on 12/22.",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low; skip if IWM opens below yesterday's VWAP or if it already failed VWAP once this session",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
  }
 ]
