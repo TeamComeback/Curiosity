@@ -16,37 +16,9 @@
  },
  "agents": {
   "trend": {
-   "cash": 333.56,
+   "cash": 359.06,
    "reserved": 0.0,
    "positions": {
-    "pos-6f6a18ef95": {
-     "kind": "option",
-     "symbol": "NKE270122P00030000",
-     "underlying": "NKE",
-     "opt_type": "put",
-     "qty": 1,
-     "entry": 0.53,
-     "mark": 0.34,
-     "expiry": "2027-01-22",
-     "strike": 30.0,
-     "delta": -0.22,
-     "cost": 57.5,
-     "direction": "short",
-     "stop": 34.9,
-     "atr": 1.217,
-     "opened": "2026-12-18T10:05:36-05:00",
-     "thesis": "NKE broke below its 40-day level of 32.90 on 3.4x relative volume, and the 34.90 underlying stop caps the risk at the premium. SPY is in a downtrend and crash radar is at 49, so I'm keeping this as my only new breakdown put and sizing it to the contract's real premium.",
-     "confidence": 3,
-     "signals": {
-      "rel_volume": 3.37,
-      "roc20_pct": -6.2,
-      "pct_vs_sma50": -11.0,
-      "pct_vs_sma200": -22.0
-     },
-     "sector": "Real Estate",
-     "low_water": 31.535,
-     "exit_half_spread": 0.05
-    },
     "pos-66db4cf16a": {
      "kind": "stock",
      "symbol": "FTNT",
@@ -66,8 +38,8 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 196.91,
-     "high_water": 196.91
+     "last": 198.98,
+     "high_water": 198.98
     },
     "pos-7032ccee16": {
      "kind": "stock",
@@ -88,7 +60,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 448.64,
+     "last": 446.25,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -110,22 +82,18 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 75.93,
+     "last": 76.1,
      "high_water": 79.23
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 33,
+   "closed": 34,
    "wins": 5,
    "peak": 1340.54,
-   "max_dd": 0.6108,
+   "max_dd": 0.6114,
    "notes": [
-    {
-     "date": "2026-12-18",
-     "note": "Trend breakouts only in established uptrends at small size while SPY is in a downtrend; FTNT is already held, so I'm not adding to it."
-    },
     {
      "date": "2026-12-18",
      "note": "Passed on TE: sub-$1 put unlikely to fit the 30-60 DTE budget, two breakdown puts are already open, and Broad market/other is my worst sector. Holding existing stops while SPY is in a downtrend and crash radar is at 46."
@@ -281,6 +249,10 @@
     {
      "date": "2026-12-23",
      "note": "No candidates this morning and SPY is in a downtrend with crash radar at 35. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and keeping cash for a 3x-volume breakout in an established uptrend."
+    },
+    {
+     "date": "2026-12-23",
+     "note": "No candidates this morning and SPY is in a downtrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash for a 3x-volume breakout in an established uptrend."
     }
    ],
    "last_exits": {
@@ -315,7 +287,8 @@
     "NTSK": "2026-12-14",
     "ARGX": "2026-12-15",
     "BAH": "2026-12-15",
-    "STLA": "2026-12-21"
+    "STLA": "2026-12-21",
+    "NKE": "2026-12-23"
    },
    "plan": {
     "for_day": "2026-11-24",
@@ -401,7 +374,13 @@
     "settled_cash_at_plan": 626.52,
     "budgets_clamped": 0
    },
-   "unsettled": [],
+   "unsettled": [
+    {
+     "amount": 25.5,
+     "settles": "2026-12-24",
+     "note": "sold NKE270122P00030000"
+    }
+   ],
    "focus": {
     "lean_in": [
      "Communication Services"
@@ -1322,10 +1301,6 @@
    "notes": [
     {
      "date": "2026-12-18",
-     "note": "Stay flat: SPY is 1.2% below its 200-day with radar at 46 (warning). LLY is about 0.57:1 reward-to-risk, fails the 0.8:1 floor, and is Health Care, an avoid sector. SPDN is about 1.26:1 but is an inverse ETF in Broad market/other, an avoid sector. Wait for the ICE/CME triggers or a clean Financials "
-    },
-    {
-     "date": "2026-12-18",
      "note": "Stay flat: SPY is 1.0% below its 200-day with radar at 45 (warning). LLY fails the 0.8:1 floor (about 0.57:1) and is Health Care, an avoid sector. SPDN and DOG clear the ratio (about 1.3:1 and 1.2:1) but are inverse ETFs in Broad market/other, an avoid sector with a -13.44 record, and they bet again"
     },
     {
@@ -1479,6 +1454,10 @@
     {
      "date": "2026-12-23",
      "note": "SPY is still below its 200-day (-1.1%), so the trend gate is closed. INDA fails on sector (Broad market/other is avoided) and reward-to-risk (about 0.68:1, under the 0.8:1 floor). Stay flat with $981.28 settled cash and wait for SPY to close above its 200-day before checking the ICE/CME/HAS triggers"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "Gate still closed: SPY is 1.1% below its 200-day. INDA (RSI(2) 4.4) fails on reward-to-risk (about 0.56:1 at 52.17, stop 51.40, target 52.60, under the 0.8:1 floor) and sits in the avoided Broad market/other sector. Stay flat with $981.28 settled cash and wait for SPY to close above its 200-day befo"
     }
    ],
    "last_exits": {
@@ -2972,7 +2951,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 728.515
+     "last": 730.4
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2988,7 +2967,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 728.515
+     "last": 730.4
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -3004,7 +2983,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 728.515
+     "last": 730.4
     }
    },
    "status": "active",
@@ -3037,7 +3016,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Consumer Staples",
-     "last": 229.28
+     "last": 229.7
     },
     "pos-256f269f4e": {
      "kind": "stock",
@@ -3054,7 +3033,7 @@
      "confidence": 0,
      "signals": {},
      "sector": "Utilities",
-     "last": 66.395
+     "last": 66.68
     }
    },
    "status": "active",
@@ -3134,7 +3113,7 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 1.505,
+     "exit_half_spread": 1.555,
      "peak_mark": 1.09
     }
    },
@@ -3720,16 +3699,19 @@
    "unsettled": [],
    "playbook": {
     "date": "2026-12-23",
-    "made_at": "2026-12-23T09:35-05:00",
+    "made_at": "2026-12-23T10:05-05:00",
     "watch": [
-     "XLV",
-     "IWM",
+     "SPCX",
+     "ANT",
      "NVDA",
-     "XLE",
-     "SPY"
+     "AVGO",
+     "MU",
+     "TSM",
+     "INTC",
+     "SMH"
     ],
     "aggression": "defensive",
-    "why": "SPY is in a daily downtrend and liquidity is thin, so I'm keeping size at half and only taking VWAP bounces. XLV and IWM are the overnight plan's setups, and NVDA and XLE are the cleanest liquid names with constructive intraday trends.",
+    "why": "The strongest liquid names (SPCX, ANT, AVGO, TSM, INTC) are trending up above their opening ranges with real dollar volume, while SPY is flat and the regime is still down-leaning, so I'm keeping size at half and taking only VWAP bounces. The 0.4/0.3 bracket and 45-minute hold stay tight for thin pre",
     "slices": 4,
     "target_pct": 0.4,
     "stop_pct": 0.3,
@@ -3739,7 +3721,10 @@
     "date": "2026-12-23",
     "equity": 1001.33,
     "low_volume_skips": [
-     "XLE"
+     "XLE",
+     "NVDA",
+     "SPY",
+     "IWM"
     ]
    },
    "plan": {
