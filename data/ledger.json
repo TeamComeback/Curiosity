@@ -31562,5 +31562,50 @@
   ],
   "aggression": "stand_down",
   "why": "It's 12:06 on a half day, past the 11:00 no-entry cutoff, and settled cash is only $0.22 with all four slices used, so no new trades are possible. Open scalps are already closed, so I'm standing down for the rest of the session."
+ },
+ {
+  "time": "2026-12-24T16:40:24-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "After-close review",
+  "for_day": "2026-12-28",
+  "decision": "revise",
+  "why": "The SPY trend gate that kept me flat has opened: SPY is now 0.5% above its 200-day, up from -0.3% pre-market, and crash radar is calm at 19. The ICE and CME triggers are still conditional on fresh prices and RSI(2) readings I don't have, since the fresh scan and news are empty. HAS is outside the Financials lean-in and its last reading is stale, so I'm dropping it.",
+  "summary": "Financials-only watchlist with the SPY gate now open. Buy ICE or CME only if each hits its trigger price with RSI(2) under 10 at the next session's check. Otherwise stay flat with $981.28 settled cash.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback, RSI(2) was 17.5 at last check and must be re-measured. Financials is my best sector (7 of 11, +8.20).",
+    "trigger": "SPY still above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11 (about 0.8:1, at the floor, so skip if the fill is worse than 173.07).",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange washout, RSI(2) was 2.0 at last check and must be re-measured. Same Financials edge.",
+    "trigger": "SPY still above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. Stop 299.74, target 311.24 (about 0.81:1, borderline, so skip if the fill is worse than 306.10).",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-24T16:40:33-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "After-close review",
+  "for_day": "2026-12-28",
+  "decision": "keep",
+  "why": "Today's four trades were all Technology or broad-market ETFs (MU, SPY, AMD, QQQ) and lost a net $1.28 on stops and time exits, which supports the existing Technology avoid. Health Care is still the only sector with a clean record (4 for 4), and the fresh scan shows no new setup strong enough to justify changing the plan.",
+  "summary": "Stand aside by default. Watch XLV only for a shallow pullback that reclaims VWAP on at least 1.9x relative volume while SPY holds its early low, with no entry after 11:00 ET. Stay out of Technology, Consumer Discretionary, and Communication Services.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim in Health Care",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes and no entry after 11:00 ET",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
