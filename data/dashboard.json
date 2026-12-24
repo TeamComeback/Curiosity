@@ -1236,6 +1236,20 @@
  ],
  "journal": [
   {
+   "time": "2026-12-23T20:10:26-05:00",
+   "type": "plan",
+   "agent": "scalper",
+   "note": "Evening check-in: keep. Today's only trades were in Technology and Communication Services-adjacent names, and both lost or went nowhere. Nothing in the fresh scan or results justifies moving away from the Health Care-first plan, so the plan holds with the same narrow triggers.",
+   "symbol": "XLV, IWM"
+  },
+  {
+   "time": "2026-12-23T20:10:15-05:00",
+   "type": "plan",
+   "agent": "meanrev",
+   "note": "Evening check-in: keep. Nothing new clears the bar. SPY is still 0.3% below its 200-day, so the trend gate stays closed. Today's fresh scan has no name with RSI(2) under 10: MAR (23.2) and RKT (22.5, plus a fresh Morgan Stanley downgrade) are not washed out. The ICE, CME and HAS triggers still need the gate and an RSI re-check, so the plan holds.",
+   "symbol": "ICE, CME, HAS"
+  },
+  {
    "time": "2026-12-23T16:40:33-05:00",
    "type": "plan",
    "agent": "scalper",
@@ -1680,20 +1694,6 @@
    "agent": "scalper",
    "symbol": "MU, TSM, AVGO, GOOGL, XLV",
    "note": "defensive: SPY is still below its 200-day average with a down 1-minute trend, so I'm keeping half-size VWAP bounces only. MU, TSM, AVGO and GOOGL are above their opening ranges with a VWAP premium, and XLV is the overnight plan's reclaim candidate. Only about 75 minutes remain, so I'm shortening the hold to 40"
-  },
-  {
-   "time": "2026-12-22T14:35:50-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-98%) (tried 0.02, 0.01; mark 0.07, natural -3.4)"
-  },
-  {
-   "time": "2026-12-22T14:06:03-05:00",
-   "type": "playbook",
-   "agent": "scalper",
-   "symbol": "TSLA, META, MU, AMZN, TSM",
-   "note": "defensive: SPY is still below its 200-day average and the tape is choppy, so I'm keeping half-size VWAP bounces only. These five are trading above their opening ranges with a clean VWAP premium, while XLV and IWM have turned down or gone flat, and the one IWM trade today lost."
   }
  ],
  "reviews": [
@@ -2996,11 +2996,11 @@
   },
   "meanrev": {
    "for_day": "2026-12-24",
-   "made_at": "2026-12-23T16:40-05:00",
-   "session": "After-close review",
+   "made_at": "2026-12-23T20:10-05:00",
+   "session": "Evening check-in",
    "decision": "keep",
-   "why": "Nothing has changed enough to move the plan. SPY is still 0.3% below its 200-day, so the trend gate is closed, and today's fresh scan shows no RSI(2) under 10 (MAR 23.2, RKT 22.5).",
-   "summary": "Stay flat with $981.28 settled cash. No entries until SPY closes above its 200-day. Then act only if ICE, CME or HAS hits its price trigger with RSI(2) under 10, after a fresh RSI check on the day.",
+   "why": "Nothing new clears the bar. SPY is still 0.3% below its 200-day, so the trend gate stays closed. Today's fresh scan has no name with RSI(2) under 10: MAR (23.2) and RKT (22.5, plus a fresh Morgan Stanley downgrade) are not washed out. The ICE, CME and HAS triggers still need the gate and an RSI re-check, so the plan holds.",
+   "summary": "Stay flat with $981.28 settled cash. Take no entries until SPY closes above its 200-day. Then act only on ICE, CME or HAS at its trigger price with RSI(2) under 10, after re-checking RSI on the day.",
    "watchlist": [
     {
      "symbol": "ICE",
@@ -3034,20 +3034,43 @@
     }
    ],
    "avoid": [
-    "All new risk while SPY is below its 200-day (-0.3%). Crash radar is 33 (calm), but the trend gate is closed.",
-    "MAR (RSI(2) 23.2) and RKT (RSI(2) 22.5): not washed out. RKT also has a fresh Morgan Stanley downgrade in the news feed.",
-    "SN: RSI(2) above 10, and the target-to-stop ratio is under 1:1. The FDA evaluation is fresh event risk.",
+    "All new risk while SPY is below its 200-day (currently -0.3%). Crash radar is 33 (calm), but the trend gate is closed.",
+    "MAR (RSI(2) 23.2) and RKT (RSI(2) 22.5): not washed out. RKT also has a fresh Morgan Stanley downgrade.",
+    "SN: RSI(2) above 10, target-to-stop under 1:1, and FDA evaluation is fresh event risk.",
     "FERG, COLD, KYMR: RSI(2) not extreme enough, or the stop is too wide for a clean setup.",
     "CCEP: target too close to the stop, and Consumer Staples is on the avoid list.",
     "MDT, MDLN, TGT, AWK, XLP: RSI(2) not extreme enough. Sector tags are unreliable (MDLN is Medline, tagged Real Estate)."
    ],
-   "brainstorm": "Once the gate opens, test whether the Financials RSI(2)<10 setups beat the 1:1 minimum on a fresh-scan basis before adding any new sector.",
+   "brainstorm": "Test whether the SPY 200-day gate is costing good setups. Compare Financials RSI(2)<10 hits taken with and without the gate in my own history before loosening it. Do not change the rule on this evidence alone.",
    "revisions": [
     {
      "at": "2026-12-23T16:40-05:00",
      "session": "After-close review",
      "decision": "keep",
      "why": "Nothing has changed enough to move the plan. SPY is still 0.3% below its 200-day, so the trend gate is closed, and today's fresh scan shows no RSI(2) under 10 (MAR 23.2, RKT 22.5).",
+     "watch": [
+      {
+       "symbol": "ICE",
+       "instrument": "stock",
+       "setup": "Financials exchange pullback. Not in today's fresh scan, so RSI(2) must be re-ch"
+      },
+      {
+       "symbol": "CME",
+       "instrument": "stock",
+       "setup": "Financials exchange washout. Not in today's fresh scan, so RSI(2) must be re-che"
+      },
+      {
+       "symbol": "HAS",
+       "instrument": "stock",
+       "setup": "Consumer Discretionary washout, RSI(2) 2.7 at last check. Outside the Financials"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-23T20:10-05:00",
+     "session": "Evening check-in",
+     "decision": "keep",
+     "why": "Nothing new clears the bar. SPY is still 0.3% below its 200-day, so the trend gate stays closed. Today's fresh scan has no name with RSI(2) under 10: MAR (23.2) and RKT (22.5, plus a fresh Morgan Stanley downgrade) are not washed out. The ICE, CME and HAS triggers still need the gate and an RSI re-check, so the plan holds.",
      "watch": [
       {
        "symbol": "ICE",
@@ -3192,15 +3215,15 @@
   },
   "scalper": {
    "for_day": "2026-12-24",
-   "made_at": "2026-12-23T16:40-05:00",
-   "session": "After-close review",
-   "decision": "revise",
-   "why": "Today's only live trades were three Technology names (AMD, TSM, AVGO), and they lost net of costs: the AMD stop slipped to -0.49 against a -0.3% setting, and two time-limit exits ended flat-to-negative. This confirms the Technology avoid rule, which the trades ignored. The Health Care and Industrials evidence is still small, so I'm keeping the XLV and IWM setups but tightening the sector focus and",
-   "summary": "Stand aside by default. Only take XLV (Health Care) or IWM (Industrials) if the 0.4% target, 0.3% stop, and 45-minute hold setups trigger on at least 1.5x relative volume with SPY holding its early low. Take no Technology, Communication Services, or Consumer Discretionary trades.",
+   "made_at": "2026-12-23T20:10-05:00",
+   "session": "Evening check-in",
+   "decision": "keep",
+   "why": "Today's only trades were in Technology and Communication Services-adjacent names, and both lost or went nowhere. Nothing in the fresh scan or results justifies moving away from the Health Care-first plan, so the plan holds with the same narrow triggers.",
+   "summary": "Stand aside by default. Take only XLV on a shallow pullback and VWAP reclaim with at least 1.9x relative volume while SPY holds its early low, with IWM as a smaller secondary idea under the same conditions. Use 0.4% target, 0.3% stop, 45-minute max hold, and stay out of Technology, Communication Services, and Consumer Discretionary.",
    "watchlist": [
     {
      "symbol": "XLV",
-     "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.6%)",
+     "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.6%, +0.67% today)",
      "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume (1.5x minimum) while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes",
      "instrument": "stock",
      "max_dollars": 50,
@@ -3208,7 +3231,7 @@
     },
     {
      "symbol": "IWM",
-     "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector is +$1.56 over 13 trades at 46% win rate, but IWM lost VWAP on 12/22.",
+     "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector is +$1.56 over 13 trades at 46% win rate, so the edge is thin.",
      "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low; skip if IWM opens below yesterday's VWAP or if it already failed VWAP once this session",
      "instrument": "stock",
      "max_dollars": 25,
@@ -3217,20 +3240,38 @@
    ],
    "position_plans": [],
    "avoid": [
-    "Technology (AMD, TSM, AVGO, NVDA, MU, SNDK, TSLA, SPCX, QQQ, SPY): ATR of 2-11% against a 0.3% stop; the sector is -$3.16 over 68 trades and all three trades today were in it",
+    "Technology (AMD, TSM, AVGO, NVDA, MU, SNDK, QQQ, SPY, SPCX, TSLA): ATR of 2-11% against a 0.3% stop; sector is -$3.16 over 68 trades and all three of today's losing trades were here",
     "AMD, SNDK, MU, NVDA: one-day gains into the open are a reversal trap; AMD's stop slipped to -0.49 today",
-    "SPCX and AVGO: whipsaw risk from SpaceX headlines and the time-limit exit today",
+    "SPCX and AVGO: SpaceX headline whipsaw and the time-limit exit today",
     "TSLA: 4.5% ATR plus lawsuit and Germany news flow",
     "META, GOOGL, MSFT, AMZN: lawsuit and regulatory headlines make a 0.3% stop unreliable",
     "Communication Services: 42% win rate over 12 trades"
    ],
-   "brainstorm": "Add a hard gate that blocks entries in avoided sectors, since today's Technology trades went through despite the plan. Also test whether the stop needs to be wider (0.35%) on any stock where the 0.3% stop has slipped past 0.45%.",
+   "brainstorm": "Test whether XLV entries only count when SPY is also above its own VWAP at the time of the reclaim. That would cut the stop-slippage losses from weak-tape entries without changing the target or stop.",
    "revisions": [
     {
      "at": "2026-12-23T16:40-05:00",
      "session": "After-close review",
      "decision": "revise",
      "why": "Today's only live trades were three Technology names (AMD, TSM, AVGO), and they lost net of costs: the AMD stop slipped to -0.49 against a -0.3% setting, and two time-limit exits ended flat-to-negative. This confirms the Technology avoid rule, which the trades ignored. The Health Care and Industrials evidence is still small, so I'm keeping the XLV and IWM setups but tightening the sector focus and",
+     "watch": [
+      {
+       "symbol": "XLV",
+       "instrument": "stock",
+       "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about "
+      },
+      {
+       "symbol": "IWM",
+       "instrument": "stock",
+       "setup": "Shallow pullback then VWAP reclaim (Industrials proxy, ATR about 1.7%). Sector i"
+      }
+     ]
+    },
+    {
+     "at": "2026-12-23T20:10-05:00",
+     "session": "Evening check-in",
+     "decision": "keep",
+     "why": "Today's only trades were in Technology and Communication Services-adjacent names, and both lost or went nowhere. Nothing in the fresh scan or results justifies moving away from the Health Care-first plan, so the plan holds with the same narrow triggers.",
      "watch": [
       {
        "symbol": "XLV",
@@ -3872,8 +3913,8 @@
     "Broad market / other",
     "Consumer Staples"
    ],
-   "why": "Financials is the only clearly positive record: 7 wins in 11 trades, +8.20, 64% win rate. Technology (-14.20), Health Care (0 of 3, -4.63), Broad market / other (-13.44) and Consumer Staples (-3.14) are losing. Industrials and Communication Services rest on one trade each, too few to trust.",
-   "set_at": "2026-12-23T16:40-05:00",
+   "why": "Financials is my only clearly positive sector: 7 wins in 11 trades, +8.20, 64% win rate. Technology (-14.20, 1 of 3), Health Care (0 of 3, -4.63), Broad market / other (-13.44 on 9 trades) and Consumer Staples (-3.14) are losing. Industrials and Communication Services rest on one trade each, too few",
+   "set_at": "2026-12-23T20:10-05:00",
    "expires": "2027-01-06"
   },
   "scalper": {
@@ -3886,8 +3927,8 @@
     "Consumer Discretionary",
     "Communication Services"
    ],
-   "why": "Health Care is 4 for 4 (+$0.70) and Industrials is +$1.56 over 13 trades, both with positive averages, though samples are small. Technology is -$3.16 over 68 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services is 42% over 12 with a barely positive total. Consumer Staples (+$",
-   "set_at": "2026-12-23T16:40-05:00",
+   "why": "Health Care is 4 for 4 (+$0.70) and Industrials is +$1.56 over 13 trades, both with positive averages, though samples are small. Technology is -$3.16 over 68 trades, Consumer Discretionary is -$0.96 over 12, and Communication Services is 42% over 12 with a barely positive total. Financials (2 for 2)",
+   "set_at": "2026-12-23T20:10-05:00",
    "expires": "2027-01-06"
   }
  },
@@ -4264,5 +4305,5 @@
   "core_size": 501
  },
  "recap_updated": "2026-12-23T16:40-05:00",
- "plans_updated": "2026-12-23T16:40-05:00"
+ "plans_updated": "2026-12-23T20:10-05:00"
 }
