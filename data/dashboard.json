@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:36-05:00",
+ "updated": "2026-12-24T10:44-05:00",
  "race": {
   "status": "running",
   "goal": 10000.0,
@@ -39,7 +39,7 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 524.22,
+   "equity": 524.26,
    "cash": 359.06,
    "available": 359.06,
    "settling": 0,
@@ -186,7 +186,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 957.19,
+   "equity": 957.14,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
@@ -210,7 +210,7 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 846.27,
+   "equity": 846.11,
    "cash": 443.18,
    "available": 443.18,
    "settling": 0,
@@ -295,21 +295,21 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 999.88,
-   "cash": 749.61,
+   "equity": 999.87,
+   "cash": 999.87,
    "available": 500.49,
-   "settling": 249.12,
+   "settling": 499.38,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
    "progress_pct": 10.0,
-   "open": 1,
-   "closed": 125,
-   "win_rate": 45.6,
+   "open": 0,
+   "closed": 126,
+   "win_rate": 46.0,
    "max_dd_pct": 1.0,
    "win_loss": {
     "win": {
-     "n": 57,
+     "n": 58,
      "usd": 0.64,
      "pct": 0.4
     },
@@ -1036,13 +1036,13 @@
   {
    "date": "2026-12-24",
    "agents": {
-    "trend": 524.22,
+    "trend": 524.26,
     "meanrev": 981.28,
     "volsell": 866.0,
-    "baseline": 957.19,
-    "monkey": 846.27,
+    "baseline": 957.14,
+    "monkey": 846.11,
     "blackswan": -277.26,
-    "scalper": 999.88,
+    "scalper": 999.87,
     "hyper": 999.71
    }
   }
@@ -1058,7 +1058,7 @@
    "opt_type": null,
    "qty": 0.2569,
    "entry": 194.932,
-   "last": 203.815,
+   "last": 204.13,
    "mark": null,
    "stop": 175.34,
    "expiry": null,
@@ -1080,7 +1080,7 @@
    "opt_type": null,
    "qty": 0.1254,
    "entry": 477.71,
-   "last": 453.81,
+   "last": 452.69,
    "mark": null,
    "stop": 432.95,
    "expiry": null,
@@ -1102,7 +1102,7 @@
    "opt_type": null,
    "qty": 0.7209,
    "entry": 77.498,
-   "last": 77.53,
+   "last": 77.67,
    "mark": null,
    "stop": 69.89,
    "expiry": null,
@@ -1124,7 +1124,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 740.01,
+   "last": 739.97,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1146,7 +1146,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 740.01,
+   "last": 739.97,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1168,7 +1168,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 740.01,
+   "last": 739.97,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1212,7 +1212,7 @@
    "opt_type": null,
    "qty": 3.1011,
    "entry": 66.496449,
-   "last": 66.91,
+   "last": 66.86,
    "mark": null,
    "stop": 64.11,
    "expiry": null,
@@ -1245,31 +1245,37 @@
    "realized": null,
    "play": "weak_stock",
    "width": 5.0
-  },
-  {
-   "agent": "scalper",
-   "position_id": "pos-9f627b0757",
-   "kind": "stock",
-   "symbol": "SPY",
-   "underlying": null,
-   "structure": null,
-   "opt_type": null,
-   "qty": 0.3382,
-   "entry": 739.568,
-   "last": 740.01,
-   "mark": null,
-   "stop": 737.32,
-   "expiry": null,
-   "opened": "2026-12-24T10:12:46-05:00",
-   "thesis": "VWAP pullback bounce on SPY: 1.52x volume, +0.18% vs VWAP; target +0.5%, stop -0.3%",
-   "confidence": 3,
-   "cost": 250.12,
-   "realized": null,
-   "play": "scalp",
-   "width": null
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-24T10:44:42-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "AAPL",
+   "note": "VWAP pullback bounce skipped: 0.34x volume < 1.5x"
+  },
+  {
+   "time": "2026-12-24T10:44:42-05:00",
+   "type": "skip",
+   "agent": "scalper",
+   "symbol": "PANW",
+   "note": "VWAP pullback bounce skipped: 0.91x volume < 1.5x"
+  },
+  {
+   "time": "2026-12-24T10:44:42-05:00",
+   "type": "close",
+   "agent": "scalper",
+   "symbol": "SPY",
+   "qty": 0.3382,
+   "entry": 739.568,
+   "exit": 739.982,
+   "pnl": 0.14,
+   "note": "time limit, 32 min (+0.05%)",
+   "opened": "2026-12-24T10:12:46-05:00",
+   "confidence": 3,
+   "thesis": "VWAP pullback bounce on SPY: 1.52x volume, +0.18% vs VWAP; target +0.5%, stop -0.3%"
+  },
   {
    "time": "2026-12-24T10:36:38-05:00",
    "type": "playbook",
@@ -1734,27 +1740,6 @@
    "stop": 64.11,
    "thesis": "Dart landed on D",
    "confidence": 0
-  },
-  {
-   "time": "2026-12-23T09:35:29-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.54)"
-  },
-  {
-   "time": "2026-12-23T07:40:25-05:00",
-   "type": "plan",
-   "agent": "scalper",
-   "note": "Pre-market call: keep. Nothing in the overnight news or fresh scan changes the Health Care read: XLV is still 4 for 4 with a positive average, crash radar is calm at 37, and the scan shows no new Health Care catalyst. Holiday-week volume may make the 1.5x relative-volume filter harder to meet, which is a reason to stay selective and keep size small, not a reason to change the plan.",
-   "symbol": "XLV, IWM"
-  },
-  {
-   "time": "2026-12-23T07:40:16-05:00",
-   "type": "plan",
-   "agent": "meanrev",
-   "note": "Pre-market call: keep. SPY is still 1.0% below its 200-day, so the trend gate stays closed and nothing new qualifies. The fresh scan adds no setup that meets the RSI(2) under 10 rule: SN is at 10.7 with a sub-1:1 target and new FDA event risk, and FERG and COLD are not washed out.",
-   "symbol": "ICE, CME, HAS"
   }
  ],
  "reviews": [
@@ -4345,10 +4330,10 @@
     "avg_pnl": -0.08
    },
    "Technology": {
-    "trades": 69,
-    "wins": 30,
-    "pnl": -4.16,
-    "win_rate_pct": 43,
+    "trades": 70,
+    "wins": 31,
+    "pnl": -4.02,
+    "win_rate_pct": 44,
     "avg_pnl": -0.06
    }
   },
