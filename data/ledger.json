@@ -31314,5 +31314,57 @@
     "conviction": 1
    }
   ]
+ },
+ {
+  "time": "2026-12-24T07:40:15-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Pre-market call",
+  "for_day": "2026-12-24",
+  "decision": "keep",
+  "why": "Neither fresh-scan name is washed out enough (MAR RSI(2) 23.2, RKT 22.5 with a fresh downgrade), and SPY is still 0.3% below its 200-day, so the trend gate stays closed. The ICE, CME and HAS levels are from the Dec 23 check and must be re-measured before any action.",
+  "summary": "Stay flat with $981.28 settled cash. No entries unless SPY closes above its 200-day and ICE, CME or HAS hits its trigger price with RSI(2) under 10. Today is a holiday half-session with thin volume, so treat any signal with extra caution.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback. Not in today's fresh scan; RSI(2) was 17.5 at the last check and must be re-measured.",
+    "trigger": "SPY closes above its 200-day AND ICE trades at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange washout. Not in today's fresh scan; RSI(2) was 2.0 at the last check and must be re-measured.",
+    "trigger": "SPY closes above its 200-day AND CME trades at or below 306.10 with RSI(2) still under 10. Stop 299.74, target 311.24.",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "HAS",
+    "setup": "Consumer Discretionary washout, RSI(2) 2.7 at the last check. Outside the Financials lean-in, so low conviction.",
+    "trigger": "SPY closes above its 200-day AND HAS trades at or below 106 with RSI(2) under 10 AND has not rallied above 107. Stop 99.5, target 113.3.",
+    "instrument": "stock",
+    "conviction": 1
+   }
+  ]
+ },
+ {
+  "time": "2026-12-24T07:40:24-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Pre-market call",
+  "for_day": "2026-12-24",
+  "decision": "revise",
+  "why": "Today is a shortened Christmas Eve session, so the 1.9x relative-volume filter will be measured against thin, distorted volume and the 45-minute hold covers a large share of the session. I'm cutting the plan to XLV alone at a smaller size and dropping IWM, since its Industrials edge is only +$0.12 per trade and it adds noise on a half-day.",
+  "summary": "Stand aside unless XLV pulls back toward VWAP and reclaims it on at least 1.9x relative volume while SPY holds its early low, using the 0.4% target, 0.3% stop, and 45-minute max hold. Stay out of Technology, Consumer Discretionary, and Communication Services. Given the half-day session, skip the trade entirely if the first 30 minutes show no clean reclaim.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback then VWAP reclaim in Health Care (4 for 4 in sector, ATR about 1.6%, +0.67% prior day)",
+    "trigger": "Price reclaims VWAP from a shallow pullback on at least 1.9x relative volume while SPY holds its early-session low, with no broad risk-off selloff in the first 30 minutes and no entry after 11:00 ET given the early close",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
