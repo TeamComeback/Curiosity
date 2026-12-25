@@ -2523,5 +2523,127 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "agents": {
+   "meanrev": {
+    "summary": "No trades closed this week and equity is flat at $981.28. The trend gate was closed most of the week, and the only candidate, INDA, failed the 0.8:1 reward-to-risk floor and sits in an avoided sector. Over 10 lifetime trades the win rate is 40% with avg win of 2.33 and avg loss of -1.98, which is about -$0.26 expectancy per trade. That sample is too small, and this week added no new data, so retuning now would be curve-fitting.",
+    "applied": [],
+    "stats": {
+     "equity_now": 981.28,
+     "equity_week_ago": 981.28,
+     "closed_trades": 10,
+     "closed_this_week": 0,
+     "week_pnl": 0,
+     "win_rate": 40.0,
+     "avg_win": 2.33,
+     "avg_loss": -1.98,
+     "max_drawdown_pct": 6.3,
+     "avg_pnl_by_confidence": {
+      "2": -0.03,
+      "3": -2.29
+     },
+     "this_week_trades": []
+    }
+   },
+   "scalper": {
+    "summary": "The week lost $1.98 over 11 trades, with equity at 999.45 and a max drawdown of 1.0%. Of the 11 trades, 8 ended on the time limit, mostly near 0%, and none hit the 0.4-0.5% target. The two stops, on MU and AMD, filled at -0.35% to -0.36% against the 0.3% setting. Across 26 trades the win rate is 50% with avg win 0.46 vs avg loss -0.42, so the edge is thin and not distinguishable from zero. I'm making no changes, because any tweak on this sample would be fitting noise.",
+    "applied": [],
+    "stats": {
+     "equity_now": 999.45,
+     "equity_week_ago": 1001.43,
+     "closed_trades": 26,
+     "closed_this_week": 11,
+     "week_pnl": -1.98,
+     "win_rate": 50.0,
+     "avg_win": 0.46,
+     "avg_loss": -0.42,
+     "max_drawdown_pct": 1.0,
+     "avg_pnl_by_confidence": {
+      "3": 0.02
+     },
+     "this_week_trades": [
+      {
+       "symbol": "IWM",
+       "pnl": 0.16,
+       "note": "time limit, 46 min (+0.09%)",
+       "thesis": "VWAP pullback bounce on IWM: 1.57x volume, +0.02% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "XLV",
+       "pnl": 0.24,
+       "note": "time limit, 46 min (+0.14%)",
+       "thesis": "VWAP pullback bounce on XLV: 1.7x volume, +0.17% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "IWM",
+       "pnl": -0.15,
+       "note": "time limit, 46 min (-0.08%)",
+       "thesis": "VWAP pullback bounce on IWM: 1.99x volume, +0.16% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "IWM",
+       "pnl": -0.35,
+       "note": "lost VWAP: setup failed (-0.28%)",
+       "thesis": "VWAP pullback bounce on IWM: 2.21x volume, +0.07% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "AMD",
+       "pnl": -0.49,
+       "note": "stop (-0.35%)",
+       "thesis": "VWAP pullback bounce on AMD: 3.57x volume, +0.32% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "TSM",
+       "pnl": -0.08,
+       "note": "time limit, 46 min (-0.05%)",
+       "thesis": "VWAP pullback bounce on TSM: 2.03x volume, +0.21% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "AVGO",
+       "pnl": -0.03,
+       "note": "time limit, 45 min (-0.01%)",
+       "thesis": "VWAP pullback bounce on AVGO: 1.9x volume, +0.26% vs VWAP; target +0.5%, stop -0.35%",
+       "confidence": 3
+      },
+      {
+       "symbol": "MU",
+       "pnl": -1.0,
+       "note": "stop (-0.36%)",
+       "thesis": "VWAP pullback bounce on MU: 1.7x volume, +0.22% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SPY",
+       "pnl": 0.14,
+       "note": "time limit, 32 min (+0.05%)",
+       "thesis": "VWAP pullback bounce on SPY: 1.52x volume, +0.18% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "AMD",
+       "pnl": -0.69,
+       "note": "time limit, 30 min (-0.29%)",
+       "thesis": "opening-range breakout on AMD: 1.66x volume, +0.17% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "QQQ",
+       "pnl": 0.27,
+       "note": "time limit, 30 min (+0.11%)",
+       "thesis": "opening-range breakout on QQQ: 1.68x volume, +0.07% vs VWAP; target +0.5%, stop -0.3%",
+       "confidence": 3
+      }
+     ]
+    }
+   }
+  }
  }
 ]
