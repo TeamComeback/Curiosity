@@ -32,6 +32,8 @@ concurrency:
 
 jobs:
   agent:
+    # HQ halt (The Standard, Art. I): skip every run while the HQ_HALT variable is "true".
+    if: ${{ vars.HQ_HALT != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 358
     steps:
