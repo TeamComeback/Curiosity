@@ -60,9 +60,9 @@ canvas{display:block;width:100%;touch-action:pan-y}
 </head>
 <body>
 <div class="wrap">
-  <div class="bar"><h1>The Street</h1><span style="display:flex;gap:8px"><a href="portfolio.html">Portfolio</a><a href="index.html">Dashboard</a></span></div>
+  <div class="bar"><h1>The Street</h1><span style="display:flex;gap:8px"><a href="portfolio.html">Portfolio</a><a href="index.html">Overview</a></span></div>
   <div class="stage"><div class="pop" id="pop" role="dialog" aria-live="polite"></div>
-  <canvas id="plan" tabindex="0" role="img" aria-label="Top-down plan of five racing trading firms plus an exhibition scalper racing up the road to the $10,000 headquarters. Tap a firm or a person for details."></canvas></div>
+  <canvas id="plan" tabindex="0" role="img" aria-label="Top-down plan of the trading firms on the road past the SPY line, higher meaning further ahead of SPY. Tap a firm or a person for details."></canvas></div>
   <div class="block" id="block"></div>
   <div class="staff" id="staff"></div>
 </div>
@@ -129,10 +129,10 @@ function phaseNow(){
   return "planning";                                               // weeknights: the game-plan crew stays
 }
 let phase = null;
-let GOAL = 10000, START = 1000, data = null, theme = {}, firmsState = {}, workers = [], ticker = [], hit = [];
+let START = 1000, SPY = 1000, data = null, theme = {}, firmsState = {}, workers = [], ticker = [], hit = [];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const money = n => "$" + Number(n).toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2});
+const money = n => (n < 0 ? "-$" : "$") + Math.abs(Number(n)).toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2});
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function readTheme(){
@@ -153,10 +153,12 @@ function size(){
 addEventListener("resize", size);
 
 // ---------- scale ----------
-const yClimb = v => {
-  const f = Math.log(Math.max(v, 10) / 10) / Math.log(GOAL / 10);
-  return CLIMB.bottom - Math.max(0, Math.min(1.04, f)) * (CLIMB.bottom - CLIMB.top);
-};
+// height on the road = points ahead of or behind SPY, stretched near the SPY line so small leads show
+const TOP_PTS = 25, LOW_PTS = -60, bend = p => Math.asinh(p / 6);
+const vsSpy = v => (v - SPY) / START * 100;
+const yPts = p => CLIMB.bottom - (bend(Math.max(LOW_PTS, Math.min(TOP_PTS, p))) - bend(LOW_PTS)) / (bend(TOP_PTS) - bend(LOW_PTS)) * (CLIMB.bottom - CLIMB.top);
+const yClimb = v => yPts(vsSpy(v));
+const lead = v => { const p = vsSpy(v); return `${Math.abs(p).toFixed(1)} pts ${p >= 0 ? "ahead of" : "behind"} SPY`; };
 
 // ---------- drawing helpers ----------
 function font(px, w = 500){ ctx.font = `${w} ${px}px "IBM Plex Sans Condensed", -apple-system, sans-serif`; }
@@ -178,8 +180,8 @@ function drawHQ(t){
   const bx = 70, by = GOAL_Y - 22, bw = 260, bh = 70;
   rect(bx, by, bw, bh, theme.paper, theme.gold, 3);
   rect(bx + 6, by + 6, bw - 12, bh - 12, null, alpha(theme.gold, .5), 1);
-  text(`The $${GOAL.toLocaleString()} Club`, W / 2, by + 26, 17, theme.ink, "center", 600);
-  text(winner ? `Won by ${FIRMS[winner].name}` : "First firm through the door wins", W / 2, by + 48, 12, theme.ink2, "center");
+  text("Beat the Market HQ", W / 2, by + 26, 17, theme.ink, "center", 600);
+  text(winner ? `Won by ${FIRMS[winner].name}` : "The further up the road, the further ahead of SPY", W / 2, by + 48, 12, theme.ink2, "center");
   // door
   rect(W / 2 - 16, by + bh - 2, 32, 4, theme.gold);
   if (winner){ for (let i = 0; i < 24; i++){ const a = i * 2.39 + t * .6, r = 30 + (i % 6) * 18;
@@ -190,16 +192,15 @@ function drawClimb(){
   const left = 40, right = W - 20;
   rect(0, CLIMB.top - 20, W, CLIMB.bottom - CLIMB.top + 40, theme.ground);
   // milestones
-  [[START / 4, false], [START, true], [START * 2, false], [Math.max(START * 4, GOAL / 2), false]].filter(([v]) => v < GOAL).forEach(([v, start]) => {
-    const y = yClimb(v);
+  [[-40, false], [-15, false], [-5, false], [0, true], [5, false], [15, false]].forEach(([v, start]) => {
+    const y = yPts(v);
     ctx.setLineDash(start ? [] : [3, 4]); ctx.strokeStyle = start ? theme.ink2 : theme.rule; ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(left, y); ctx.lineTo(right, y); ctx.stroke(); ctx.setLineDash([]);
-    text(v >= 1000 ? `$${v / 1000}k` : `$${v}`, left - 6, y, 11, start ? theme.ink : theme.ink2, "right", start ? 600 : 500);
+    text(start ? "SPY" : `${v > 0 ? "+" : ""}${v}`, left - 6, y, 11, start ? theme.ink : theme.ink2, "right", start ? 600 : 500);
   });
-  text("start", left - 6, yClimb(START) + 12, 10, theme.ink2, "right");
   // elimination zone
   hatch(left, CLIMB.bottom, right - left, 12, alpha(theme.bad, .45));
-  text("$10 · out of the race", right, CLIMB.bottom + 22, 11, theme.bad, "right", 500);
+  text("60 or more behind SPY", right, CLIMB.bottom + 22, 11, theme.bad, "right", 500);
   // roads: from offices up to the HQ door
   Object.entries(LANES).forEach(([id, x]) => {
     const bench = NB(id), w = bench ? 10 : 22;
@@ -261,7 +262,7 @@ function drawExchange(t){
 }
 
 function subtitle(id, st){
-  return `${money(st.eq)} · ${id === "hyper" ? "exhibition · " : ""}${(st.eq / GOAL * 100).toFixed(1)}% of the way`;
+  return `${money(st.eq)} · ${st.out ? "out" : st.agent.paused ? "not trading" : lead(st.eq)}`;
 }
 function drawOffice(id, t){
   const o = OFFICES[id], st = firmsState[id], f = FIRMS[id]; if (!st) return;
@@ -285,7 +286,7 @@ function drawOffice(id, t){
   if (id === "blackswan"){
     rect(x, y, w, h, alpha(theme.ink, .05));                    // the dark office
     font(15, 600); const nw = ctx.measureText(f.name).width; font(11, 500);
-    const sw = ctx.measureText(`${money(st.eq)} · ${(st.eq / GOAL * 100).toFixed(1)}% of the way`).width;
+    const sw = ctx.measureText(subtitle(id, st)).width;
     const bx = Math.max(x + 22 + nw + 18, x + 22 + sw + 16), by = y + 17, c = f.color;   // the bear on the sign
     [[-7, -6], [7, -6]].forEach(([dx, dy]) => { ctx.beginPath(); ctx.arc(bx + dx, by + dy, 3.6, 0, Math.PI * 2); ctx.fillStyle = c; ctx.fill(); ctx.strokeStyle = theme.ink; ctx.lineWidth = 1; ctx.stroke(); });
     ctx.beginPath(); ctx.arc(bx, by, 9, 0, Math.PI * 2); ctx.fillStyle = c; ctx.fill(); ctx.stroke();
@@ -503,7 +504,7 @@ function posPnl(p){
   return 0;
 }
 function load(d){
-  data = d; GOAL = d.race && d.race.goal || 10000; START = d.start_balance || 100; phase = phaseNow();
+  data = d; START = d.start_balance || 100; SPY = (d.agents.find(a => a.id === "baseline") || {}).equity || START; phase = phaseNow();
   const today = (d.updated || "").slice(0, 10), curve = d.equity_curve || [];
   firmsState = {};
   d.agents.forEach(a => {
@@ -518,8 +519,8 @@ function load(d){
     for (let cx = x0 + 70; cx <= x0 + w - 90; cx += 4){ const gap = Math.min(...low.map(lx => Math.abs(lx - cx)), 999); if (gap > best){ best = gap; tx = cx; } }
     const table = {x: tx, y: o.y + o.h - 30};
     firmsState[id] = {table, eq: a.equity, status: a.status, out: ["failed", "eliminated"].includes(a.status), agent: a, desks,
-      markerY: yClimb(START),
-      history: curve.map(r => r.agents && r.agents[id]).filter(v => v != null),
+      markerY: yPts(0),
+      history: curve.filter(r => r.agents && r.agents[id] != null && r.agents.baseline != null).map(r => r.agents[id] - r.agents.baseline + SPY),
       positions: (d.positions || []).filter(p => p.agent === id).slice(0, 4).map(p => ({sym: p.underlying || p.symbol, pnl: posPnl(p), p})),
       tradedToday: (d.journal || []).some(j => j.agent === id && j.type === "open" && (j.time || "").startsWith(today)) || (d.positions || []).some(p => p.agent === id)};
   });
@@ -536,7 +537,7 @@ function renderText(){
   const comp = data.agents.filter(a => a.competing).sort((a, b) => b.equity - a.equity);
   const lead = comp[0];
   $("block").innerHTML = `<div><span>Leader</span><b>${esc(FIRMS[lead.id].name)}</b></div><div><span>Value</span><b>${money(lead.equity)}</b></div>
-    <div><span>Goal</span><b>$${GOAL.toLocaleString()}</b></div><div><span>Updated</span><b>${new Date(data.updated).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}</b></div>
+    <div><span>Goal</span><b>Beat SPY</b></div><div><span>Updated</span><b>${new Date(data.updated).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}</b></div>
     <div><span>Office hours</span><b>${{open: "Market open", planning: "After hours", review: "Friday review", weekend: "Weekend", holiday: "Market holiday"}[phase]}</b></div>
     <div><span>Who's in</span><b>${{open: "Full staff", planning: "Game-plan crew", review: "Whole firm", weekend: "Risk desk only", holiday: "Risk desk only"}[phase]}</b></div>`;
   $("staff").innerHTML = `<h2>Who works where</h2><p>Each firm only hires the roles its strategy needs. Tap a person to see what they're working on, or a firm for its books.</p>` +
@@ -549,7 +550,7 @@ function showCard(id){
   const st = firmsState[id]; if (!st) return; const a = st.agent, ret = (a.equity / START - 1) * 100;
   $("card").innerHTML = `<div class="h"><span>${esc(FIRMS[id].name)}</span><button aria-label="Close" onclick="document.getElementById('card').style.display='none'">×</button></div>
     <div class="eq">${money(a.equity)} <span class="${ret >= 0 ? "up" : "down"}" style="font-size:15px">${ret >= 0 ? "+" : ""}${ret.toFixed(1)}%</span></div>
-    <p>${a.competing ? `${(a.equity / GOAL * 100).toFixed(1)}% of the way to $${GOAL.toLocaleString()}` : a.exhibition ? `Exhibition, not racing: ${(a.equity / GOAL * 100).toFixed(1)}% of the way${a.reached_goal ? " (reached the goal!)" : ""}` : (id === "monkey" ? "Control group, not racing" : "Benchmark, not racing")}. Status: ${esc(a.status)}${a.status_reason ? `, ${esc(a.status_reason)}` : ""}.</p>
+    <p>${a.competing ? lead(a.equity) : a.exhibition ? `Not ranked, ${lead(a.equity)}` : (id === "monkey" ? "Control group, not racing" : "Benchmark, not racing")}. Status: ${esc(a.status)}${a.status_reason ? `, ${esc(a.status_reason)}` : ""}.</p>
     <p>Cash ${money(a.available)}${a.settling ? ` (+${money(a.settling)} settling tomorrow)` : ""} · ${a.open} open · ${a.closed} closed${a.win_rate != null ? ` · ${a.win_rate}% winners` : ""}</p>
     ${st.positions.map(x => `<p>${esc(x.sym)}: <span class="${x.pnl >= 0 ? "up" : "down"}">${x.pnl >= 0 ? "+" : "-"}$${Math.abs(x.pnl).toFixed(2)}</span>${x.p.thesis ? `, ${esc(x.p.thesis)}` : ""}</p>`).join("")}
     ${a.notes && a.notes.length ? `<p><i>“${esc(a.notes[0].note)}”</i></p>` : ""}`;
@@ -649,8 +650,8 @@ function roleInfo(k){
       const note = a.notes && a.notes[0] && a.notes[0].note;
       base.lines.push(note ? `Latest thinking: “${note}”` : lastOpen ? `Last call: ${lastOpen.thesis}` : "Reviewing today's ideas. No trade approved yet.");
       if (livePlan && livePlan.summary) base.lines.push(`Working from this morning's plan: ${livePlan.summary}`);
-      base.goal = {label: `Reach $${GOAL.toLocaleString()}`, value: `${money(a.equity)}`, pct: pct(a.equity, GOAL),
-                   note: `${(a.equity / START).toFixed(2)}× the starting ${money(START)}`};
+      base.goal = {label: "Against SPY", value: lead(a.equity), pct: pct(Math.max(-25, Math.min(25, vsSpy(a.equity))) + 25, 50),
+                   note: "Halfway along the bar is level with SPY."};
       break; }
     case "trader": {
       const lo = lastOpen ? `Last order: bought ${nice(lastOpen.symbol)}${({stock: " shares", debit_spread: " put spread"})[lastOpen.instrument] || ""} for ${money(Math.abs(lastOpen.cost || 0))}${lastOpen.cost < 0 ? " credit" : ""}.` : "No orders placed yet.";

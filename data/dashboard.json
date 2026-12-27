@@ -2,11 +2,13 @@
  "updated": "2026-12-24T12:38-05:00",
  "race": {
   "status": "running",
-  "goal": 10000.0,
+  "goal": null,
   "winner": null,
   "finished_at": null,
   "final_standings": null,
-  "start_balance": 1000.0
+  "start_balance": 1000.0,
+  "benchmark": "baseline",
+  "rebuilt": "2026-12-28"
  },
  "regime": {
   "spy_trend": "up",
@@ -46,7 +48,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.52,
-   "progress_pct": 5.24,
    "open": 3,
    "closed": 34,
    "win_rate": 14.7,
@@ -79,7 +80,10 @@
      "note": "No candidates and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
     }
    ],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": false,
+   "vs_spy_pts": -43.32,
+   "core": null
   },
   {
    "id": "meanrev",
@@ -95,7 +99,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.98,
-   "progress_pct": 9.81,
    "open": 0,
    "closed": 43,
    "win_rate": 53.5,
@@ -128,7 +131,10 @@
      "note": "Stay flat with $981.28 settled cash. INDA is 0.63:1 reward-to-risk (under the 0.8:1 floor) and Broad market is an avoided sector. Re-check ICE, CME and HAS at live prices only when their triggers fire with SPY above its 200-day."
     }
    ],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": false,
+   "vs_spy_pts": 2.43,
+   "core": null
   },
   {
    "id": "volsell",
@@ -136,7 +142,7 @@
    "competing": false,
    "exhibition": true,
    "reached_goal": null,
-   "paused_reason": null,
+   "paused_reason": "Paused Dec 27: 1 win in 8, and $1-wide spreads collect too little to cover trading costs.",
    "equity": 866.0,
    "cash": 866.0,
    "available": 866.0,
@@ -144,7 +150,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.87,
-   "progress_pct": 8.66,
    "open": 0,
    "closed": 8,
    "win_rate": 12.5,
@@ -177,7 +182,10 @@
      "note": "Stay at one contract per spread while the crash radar is in the warning zone, and keep the 0.15 credit floor for fills."
     }
    ],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": true,
+   "vs_spy_pts": -9.1,
+   "core": null
   },
   {
    "id": "baseline",
@@ -193,7 +201,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.96,
-   "progress_pct": 9.57,
    "open": 3,
    "closed": 0,
    "win_rate": null,
@@ -201,7 +208,10 @@
    "win_loss": null,
    "risk_adj": -0.39,
    "notes": [],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": false,
+   "vs_spy_pts": 0.0,
+   "core": null
   },
   {
    "id": "monkey",
@@ -217,7 +227,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.85,
-   "progress_pct": 8.48,
    "open": 2,
    "closed": 20,
    "win_rate": 55.0,
@@ -237,7 +246,10 @@
    },
    "risk_adj": -0.79,
    "notes": [],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": false,
+   "vs_spy_pts": -10.92,
+   "core": null
   },
   {
    "id": "blackswan",
@@ -245,7 +257,7 @@
    "competing": false,
    "exhibition": true,
    "reached_goal": null,
-   "paused_reason": null,
+   "paused_reason": "Out since Nov 9: one oversized put spread took it below zero. The sizing bug is fixed.",
    "equity": -315.26,
    "cash": -411.26,
    "available": -411.26,
@@ -253,7 +265,6 @@
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
    "multiple": -0.32,
-   "progress_pct": -3.15,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -286,7 +297,10 @@
      "note": "Passing again: the ~$28 per-trade cap is below the cost of any bear put spread or TLT share. Hold ASTS, APLD, PSQ and AGCO to their stops and expiries, and verify AGCO's zero mark against a live quote. Next time, scan for one-contract spreads that fit the cap before building a thesis around them."
     }
    ],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": true,
+   "vs_spy_pts": -127.23,
+   "core": null
   },
   {
    "id": "scalper",
@@ -302,7 +316,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
-   "progress_pct": 9.99,
    "open": 0,
    "closed": 128,
    "win_rate": 46.1,
@@ -335,7 +348,10 @@
      "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider whether a wider stop with smaller size would help, or whether stops are"
     }
    ],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": false,
+   "vs_spy_pts": 4.24,
+   "core": null
   },
   {
    "id": "hyper",
@@ -351,7 +367,6 @@
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
-   "progress_pct": 10.0,
    "open": 0,
    "closed": 90,
    "win_rate": 43.3,
@@ -371,7 +386,10 @@
    },
    "risk_adj": -0.01,
    "notes": [],
-   "thesis_review": null
+   "thesis_review": null,
+   "paused": true,
+   "vs_spy_pts": 4.27,
+   "core": null
   }
  ],
  "equity_curve": [
@@ -2647,10 +2665,10 @@
  "params": {
   "trend": {
    "breakout_lookback": 40,
-   "stop_atr": 2.0,
+   "stop_atr": 3.0,
    "trail_atr": 3.0,
-   "min_rel_volume": 3.0,
-   "opt_min_dte": 30,
+   "min_rel_volume": 1.2,
+   "opt_min_dte": 21,
    "opt_max_dte": 60,
    "opt_delta": 0.5
   },
