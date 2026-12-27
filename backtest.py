@@ -4,7 +4,7 @@ Signals use the day's close and trade at the NEXT day's open, with a cost on eve
 peeks ahead. Results are split into an earlier and a later half: a rule has to hold up in both.
 Stocks are today's large caps, so stock results are flattered by survivorship (losers that dropped out of
 the list are missing); use them to compare variants, not as a forecast. ETF results don't have that problem.
-Usage: python backtest.py [daily|final|intraday|all]   ->  prints tables, saves data/backtest.json"""
+Usage: python backtest.py [daily|final|fair|intraday|all]   ->  prints tables, saves data/backtest.json"""
 import json
 import sys
 from datetime import datetime, timedelta, timezone
@@ -25,6 +25,13 @@ STOCKS = ("AAPL MSFT NVDA AMZN META GOOGL TSLA AVGO AMD NFLX CRM ADBE ORCL INTC 
           "AXP BLK SPGI XOM CVX COP SLB LLY UNH JNJ PFE MRK ABBV ABT TMO DHR AMGN GILD COST WMT HD LOW NKE MCD SBUX TGT DIS "
           "CMCSA T VZ KO PEP PG PM MO CL BA CAT GE HON UPS UNP DE LMT RTX MMM NEE DUK SO LIN APD FCX NEM PLD AMT SPG F GM "
           "BKNG MAR ADP INTU NOW ISRG MDT SYK CVS CI").split()
+
+# The S&P 100 roughly as it stood in early 2016 (from memory; renamed or taken-over companies may lack data). It includes
+# the decade's losers, so it is a much fairer test of the stock rules than today's winners.
+OEX_2016 = ("AAPL ABBV ABT ACN AGN AIG ALL AMGN AMZN AXP BA BAC BIIB BK BLK BMY C CAT CELG CL CMCSA COF COP COST CSCO CVS CVX DD "
+            "DHR DIS DOW DUK EMR EXC F FDX FOXA GD GE GILD GM GOOGL GS HAL HD HON IBM INTC JNJ JPM KHC KMI KO LLY LMT LOW MA MCD "
+            "MDLZ MDT MET MMM MO MON MRK MS MSFT NKE ORCL OXY PEP PFE PG PM PYPL QCOM RTN SBUX SLB SO SPG T TGT TWX TXN UNH UNP "
+            "UPS USB UTX V VZ WBA WFC WMT XOM NVDA").split()
 
 
 def fetch(b, symbols, timeframe, start, end=None):
@@ -329,6 +336,42 @@ def final(b):
     return out
 
 
+def fair(b):
+    """The survivorship check: the same rules on the 2016 list and on ETFs, next to simply holding the whole list."""
+    fr, syms = {}, list(dict.fromkeys(BROAD + SECTORS + OTHER + STOCKS + OEX_2016))
+    for i in range(0, len(syms), 20):
+        fr.update(fetch(b, syms[i:i + 20], "1Day", START))
+    cal = sorted(set(fr["SPY"].index.date))
+    E = Panel({s: fr[s] for s in BROAD + SECTORS + OTHER if s in fr}, cal)
+    global simulate
+    plain, out = simulate, {}
+
+    def sim(P, spy, ent, ex, size, slots, park=False):
+        return live_book(P, spy, ent, ex, size, slots, size)
+    simulate = sim
+    for label, names in (("2016 list", OEX_2016), ("today's list", STOCKS), ("ETFs", BROAD + SECTORS + ["SMH", "GLD", "TLT"])):
+        P = Panel({s: fr[s] for s in names if s in fr}, cal)
+        print("\n--", label, len(P.c.columns), "symbols with data; missing", [s for s in names if s not in fr])
+        r = P.c.pct_change().iloc[260:].mean(axis=1)
+        eq = (1 + r).cumprod()
+        tests = [("hold the whole list, equal weight", lambda: stats(eq, E.c["SPY"]))]
+        for v in (1.0, 1.2, 1.5, 2.0):
+            tests.append((f"breakout {v}x volume", lambda v=v: breakout(P, E, relv=v, size=.166, fail_exit=False)))
+        for lk in (20, 55, 100):
+            tests.append((f"breakout {lk}-day, 1.2x", lambda lk=lk: breakout(P, E, look=lk, relv=1.2, size=.166, fail_exit=False)))
+        tests += [("breakout 1.2x, trail 5 ATR", lambda: breakout(P, E, relv=1.2, size=.166, fail_exit=False, trail=5)),
+                  ("breakout 1.2x, half size", lambda: breakout(P, E, relv=1.2, size=.083, fail_exit=False)),
+                  ("breakout 1.2x, quick-fail exit", lambda: breakout(P, E, relv=1.2, size=.166)),
+                  ("snapback 1.5 ATR", lambda: meanrev(P, E, stop=1.5, hold=5)),
+                  ("snapback 1.5 ATR, 10% size", lambda: meanrev(P, E, stop=1.5, hold=5, size=.1)),
+                  ("snapback 2.5 ATR", lambda: meanrev(P, E, stop=2.5, hold=5))]
+        for nm, f in tests:
+            out[f"{label}: {nm}"] = x = f()
+            line(f"{label}: {nm}", x)
+    simulate = plain
+    return out
+
+
 def intraday(b, days=365):
     """Rapid Fire's VWAP bounce on 1-minute bars, scored by hour. Mirrors scalper.find_setup / exit_reason."""
     syms = ["SPY", "QQQ", "IWM", "NVDA", "AMD", "TSLA", "AAPL", "MU", "META", "XLV"]
@@ -389,6 +432,8 @@ if __name__ == "__main__":
         res["daily"] = daily(b)
     if what in ("final", "all"):
         res["final"] = final(b)
+    if what in ("fair", "all"):
+        res["fair"] = fair(b)
     if what in ("intraday", "all"):
         res["intraday"] = intraday(b)
     res["made_at"] = store.now_et().isoformat(timespec="minutes")
