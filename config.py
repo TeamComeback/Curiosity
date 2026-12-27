@@ -30,9 +30,13 @@ UNIVERSE = [
 ]
 
 # ---- The race ----
+# Dec 27 2026: the goal is to beat SPY (buy and hold, same start, same dates), not to reach $10,000. There is no
+# finish line: firms are ranked by how far ahead of or behind the SPY benchmark they are.
 RACE = {
     "start_balance": 1000.0,
-    "goal": 10000.0,
+    "goal": None,               # a dollar finish line; None = no finish line, beat the benchmark
+    "benchmark": "baseline",
+    "rebuilt": "2026-12-28",    # first session under the rebuilt rules; the dashboard can measure from here
     "eliminate_below": 10.0,    # equity under this = eliminated
 }
 
@@ -45,27 +49,41 @@ AGENTS = {
                 "rejoin_win_rate": 0.30, "rejoin_min_closed": 10,
                 "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
                 "max_open_positions": 6,
-                "max_entry_pct": 0.20,                 # one entry never uses more than 20% of the firm, so cash stays for the next breakout
+                "max_entry_pct": 0.166,                # six equal slots
+                "core_reserve_pct": 0.166,             # one slot of settled cash; the rest of the idle cash sits in SPY
+                # Backtests (2016-2026): selling a breakout as soon as it dips back under its level cost 1 to 7 points
+                # a year on every list tested, and the firm's own trades agree. Stops do the selling.
+                "exits_by_rule": True,
+                "min_entry_share": 0.75,               # no token positions: at least three quarters of a slot
+                "params_locked_until_closed": 64,      # 34 closed trades when rebuilt + 30 under the new rules
                 "risk_cut": {"below_win_rate": 0.30, "min_closed": 10, "mult": 0.5},   # half size until it wins 30%+
-                "instruments": ["stock", "call", "put"],
-                "style": "Trend follower. Trades breakouts to new highs in established uptrends (or "
-                         "breakdowns via puts), lets winners run with trailing stops, cuts losers fast."},
+                "instruments": ["stock"],              # its 13 puts lost $370; stock only until something tests better
+                "style": "Trend follower. Buys shares breaking out to new highs in established uptrends and holds them "
+                         "until the trailing stop is hit. Most breakouts wobble before they work: a dip back under the "
+                         "breakout level is NOT a reason to sell. Take the scanner's setups at full size unless there is "
+                         "a concrete reason not to (earnings within two days, a halt, a takeover)."},
     "meanrev": {"name": "Snapback Partners", "competing": True,
-                "max_entry_pct": 0.20,                 # keep settled cash for the next oversold setup
+                "max_entry_pct": 0.10,                 # backtests: 10% bets beat 20% bets on every list tested
+                "core_reserve_pct": 0.20,              # two trades' worth of settled cash; the rest sits in SPY
+                "min_entry_share": 0.75,
+                "stop_cooldown_days": 10,              # after a stop-out, leave that stock alone (DT cost $32 in two tries)
+                "params_locked_until_closed": 73,      # 43 closed trades when rebuilt + 30 under fixed rules
                 "instruments": ["stock", "call"],
                 "style": "Mean-reversion trader. Buys sharp short-term washouts (RSI(2) extremes) in "
                          "stocks that are still above their 200-day average, and sells into the snap-back."},
     # Nov 17 2026 (owner-approved in HQ): moved to exhibition after going 0 for 6 on closed trades (-11.1%). It keeps
     # trading on paper but stays out of the race pool, leaderboard and SPY comparison.
     # It returns to the race once its thesis review passes: set competing True and drop exhibition.
-    "volsell": {"name": "Premium House", "competing": False, "exhibition": True,
+    "volsell": {"name": "Premium House", "competing": False, "exhibition": True, "no_new_entries": True,
+                "paused_reason": "Paused Dec 27: 1 win in 8, and $1-wide spreads collect too little to cover trading costs.",
                 "instruments": ["spread"],
                 "style": "Volatility seller. Sells defined-risk credit spreads on index ETFs when implied "
                          "volatility is rich versus realized, collecting premium as time passes."},
     # Oct 28 2026: moved to exhibition (not racing) after a ~31% drawdown dragged the racing pool below SPY.
     # Nov 6 2026: new-entry pause lifted; it trades freely again but stays out of the race.
     # To put it back in the race: set competing True and drop exhibition.
-    "blackswan": {"name": "Black Swan & Co.", "competing": False, "exhibition": True,
+    "blackswan": {"name": "Black Swan & Co.", "competing": False, "exhibition": True, "no_new_entries": True,
+                  "paused_reason": "Out since Nov 9: one oversized put spread took it below zero. The sizing bug is fixed.",
                   "instruments": ["put", "debit_spread", "stock"],
                   "style": "Crash and downside specialist: only bets on prices FALLING. Uses the Crash Radar "
                            "(0-100 market stress score) to size up. Calm market: put spreads on the weakest stocks "
@@ -76,6 +94,8 @@ AGENTS = {
                            "buys ordinary stocks. Takes profits in stages, because crash rallies reverse violently. "
                            "Its sector focus means the sectors it bets AGAINST."},
     "scalper": {"name": "Rapid Fire Trading", "competing": True, "instruments": ["stock"],
+                "core_reserve_pct": 0.50,              # half trades the morning, half sits in SPY
+                "params_locked_until_closed": 158,     # 128 closed trades when rebuilt + 30
                 "style": "Intraday scalper. Trades shares of the most liquid, most active stocks minute by minute: "
                          "opening-range breakouts, pullbacks to VWAP in a trending stock, and volume-backed momentum bursts. "
                          "Small quick targets, tight stops, a time limit on every trade, and always flat by the close. "
@@ -121,12 +141,13 @@ RULES = {
     "reentry_cooldown_days": 0,
     "malfunction_guard_trades_per_day": 30,
     "min_stock_trade": 2.00,          # smallest fractional-share order, dollars
-    "slippage_half_spread": True,     # options P&L haircut = half the bid-ask at entry and exit
+    "slippage_half_spread": True,     # options are booked no better than the natural price (buy at the ask, sell at the bid)
+    "max_option_spread_pct": 0.15,    # skip any option or spread whose bid-ask gap is over 15% of its price
 }
 
 # Strategy parameters each agent tunes for itself (weekly), within hard bounds.
 DEFAULT_PARAMS = {
-    "trend":   {"breakout_lookback": 55, "stop_atr": 2.0, "trail_atr": 3.0, "min_rel_volume": 1.2,
+    "trend":   {"breakout_lookback": 40, "stop_atr": 3.0, "trail_atr": 3.0, "min_rel_volume": 1.2,
                 "opt_min_dte": 21, "opt_max_dte": 60, "opt_delta": 0.50},
     "meanrev": {"rsi_entry": 10, "rsi_exit": 70, "stop_atr": 2.5, "max_hold_days": 7,
                 "opt_min_dte": 14, "opt_max_dte": 45, "opt_delta": 0.50},

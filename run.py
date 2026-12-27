@@ -14,7 +14,7 @@ import focus
 import universe
 from broker import AlpacaError, Broker
 from indicators import enrich
-import baseline, blackswan, hyper, meanrev, monkey, radar, scalper, trend, volsell
+import baseline, blackswan, core, hyper, meanrev, monkey, radar, scalper, trend, volsell
 
 REGISTRY = {"trend": trend, "meanrev": meanrev, "volsell": volsell, "blackswan": blackswan, "scalper": scalper, "hyper": hyper,
             "baseline": baseline, "monkey": monkey}
@@ -82,7 +82,7 @@ def sync_race_settings(state):
     store.save("equity.json", curve)
     race["start_balance"] = new
     note = (f"Every firm's starting balance raised to ${new:,.0f} (+${amount:,.0f} cash each; open positions unchanged). "
-            f"Goal is now ${config.RACE['goal']:,.0f}.")
+            + (f"Goal is now ${config.RACE['goal']:,.0f}." if config.RACE["goal"] else "The goal is to beat SPY."))
     store.journal({"type": "topup", "note": note})
     store.ledger({"type": "topup", "note": note})
 
@@ -100,7 +100,7 @@ def position_value(pos, prices):
 
 
 def agent_equity(agent, prices):
-    return round(agent["cash"] + sum(position_value(p, prices) for p in agent["positions"].values()), 2)
+    return round(agent["cash"] + core.value(agent, prices) + sum(position_value(p, prices) for p in agent["positions"].values()), 2)
 
 
 # ---------------- execution ----------------
@@ -125,9 +125,15 @@ def _available_qty(err):
     return float(m.group(1)) if m and "40310000" in str(err) else None
 
 
+def option_slip(natural_edge, n):
+    """Paper fills can be better than a real market would give. Book the part of the fill that beat the natural price
+    (buying under the ask, selling over the bid), and nothing when the fill already paid the spread."""
+    return round(max(natural_edge, 0) * 100 * n, 2) if SLIP else 0
+
+
 def fill_within_limit(fill, limit):
-    """A limit order never fills above its limit. A reported fill above it is bad data (Black Swan's ALNY spread
-    was approved for $54, reported filled at 4.15 on a ~0.3 limit, and booked $850: its cash went to -$411).
+    """A limit order never fills above its limit, so a reported fill above it is bad data. (This was first added for
+    Black Swan's ALNY spread, but that fill was real: the order's own limit had been set far above its approved budget.)
     Returns (price to book, the bad reported price or None)."""
     if fill > limit + 0.005:
         return limit, fill
@@ -148,7 +154,7 @@ def open_trade(b, state, aid, cand, order, ctx):
             order = {**order, "dollars": sized}
     default_stop = cand.get("stop") or 0
     stop = default_stop
-    agent_stop = order.get("stop")
+    agent_stop = None if config.AGENTS[aid].get("exits_by_rule") else order.get("stop")
     px = cand.get("price") or 0
     if agent_stop and px and ((cand.get("direction") == "short") == (float(agent_stop) <= px)):
         agent_stop = None              # a stop on the wrong side of the price would fire instantly: ignore it
@@ -187,7 +193,7 @@ def open_trade(b, state, aid, cand, order, ctx):
             governor.outcome(aid, cand["symbol"], "not filled")
             return store.journal({"type": "unfilled", "agent": aid, "symbol": opt["symbol"]})
         n, fill = int(float(o["filled_qty"])), float(o["filled_avg_price"])
-        slip = round(opt["spread"] / 2 * 100 * n, 2) if SLIP else 0
+        slip = option_slip(opt["ask"] - fill, n)
         cost = round(fill * 100 * n + slip, 2)
         pos = {"kind": "option", "symbol": opt["symbol"], "underlying": cand["symbol"], "opt_type": inst,
                "qty": n, "entry": fill, "mark": fill, "expiry": opt["expiry"], "strike": opt["strike"],
@@ -199,15 +205,16 @@ def open_trade(b, state, aid, cand, order, ctx):
         if not sp:
             return store.journal({"type": "rule_block", "agent": aid, "symbol": cand["symbol"],
                                   "note": f"no put spread affordable within ${budget:.2f}"})
-        n = int(budget // (sp["debit"] * 100))
-        ok, why = governor.check_order(state, aid, cand, inst, n * sp["debit"] * 100)
+        n = int(budget // (sp["natural"] * 100))
+        # Compliance approves the most this order can cost, and the limit below can never go past it.
+        ok, why = governor.check_order(state, aid, cand, inst, round(n * sp["natural"] * 100, 2))
         if not ok or n < 1:
             if ok:
                 governor.outcome(aid, cand["symbol"], "not placed: budget too small for one spread")
             return store.journal({"type": "rule_block", "agent": aid, "symbol": cand["symbol"], "note": why if not ok else "budget too small for one spread"})
         legs = [{"symbol": sp["long"]["symbol"], "ratio_qty": "1", "side": "buy", "position_intent": "buy_to_open"},
                 {"symbol": sp["short"]["symbol"], "ratio_qty": "1", "side": "sell", "position_intent": "sell_to_open"}]
-        limit = round(min(sp["debit"] + max(sp["half_spread"], 0.02), sp["width"] * 0.9), 2)   # meet the market so it fills
+        limit = sp["natural"]                                       # meet the market so it fills
         o = _fill(b, b.submit_mleg(legs, n, limit, cid(aid)), 30)
         if not o:
             governor.outcome(aid, cand["symbol"], "not filled")
@@ -219,7 +226,7 @@ def open_trade(b, state, aid, cand, order, ctx):
             store.journal({"type": "reconcile", "agent": aid, "symbol": cand["symbol"],
                            "note": f"broker reported a fill of {clamped:.2f} on a {limit:.2f} limit order; "
                                    f"a limit order cannot fill above its limit, so the spread is booked at {limit:.2f}"})
-        slip = round(min(sp["half_spread"], 0.10) * 100 * n, 2) if SLIP else 0
+        slip = option_slip(sp["natural"] - fill, n)
         pos = {"kind": "debit_spread", "symbol": cand["symbol"], "underlying": cand["symbol"], "qty": n,
                "legs": legs, "structure": "bear put spread", "expiry": sp["expiry"], "entry": fill, "mark": fill,
                "width": sp["width"], "long_strike": sp["long"]["strike"], "short_strike": sp["short"]["strike"],
@@ -261,7 +268,7 @@ def open_trade(b, state, aid, cand, order, ctx):
                                           f"(mid {mid_credit:.2f}, natural {natural:.2f}, floor {floor:.2f})"})
         n = int(float(o["filled_qty"]))
         credit = abs(float(o.get("filled_avg_price") or tried[-1]))
-        slip = round(min(cand["half_spread"], 0.10) * 100 * n, 2) if SLIP else 0
+        slip = option_slip(credit - natural, n)
         cost = round(-(credit * 100 * n) + slip, 2)       # negative cost = cash received
         agent["reserved"] = round(agent["reserved"] + cand["width"] * 100 * n, 2)
         pos = {"kind": "spread", "symbol": cand["symbol"], "underlying": cand["symbol"], "qty": n,
@@ -298,6 +305,30 @@ def open_trade(b, state, aid, cand, order, ctx):
                   "confidence": pos["confidence"], "signals": pos.get("signals", {}),
                   "from_plan": cand["symbol"] in {w["symbol"] for w in plan.get("watchlist", [])}
                                and plan.get("for_day") == store.today()})
+
+
+def _exit_unfilled(aid, pos, note):
+    """Log a stuck exit once a day, not every round (Black Swan's two stuck spreads had filled a third of the journal)."""
+    if pos.get("stuck_logged") != store.today():
+        pos["stuck_logged"] = store.today()
+        store.journal({"type": "exit_unfilled", "agent": aid, "symbol": pos["symbol"], "note": note})
+
+
+def _expired(pos):
+    return bool(pos.get("expiry")) and pos["expiry"] < store.today()
+
+
+def _settle_expired(b, state, aid, pid):
+    """A put spread nobody would buy back has expired: book what it was worth at expiry (from that day's close)."""
+    agent = state["agents"][aid]
+    pos = agent["positions"][pid]
+    try:
+        df = b.daily_bars([pos["underlying"]], days=30)[pos["underlying"]]
+        px = float(df[[str(d.date()) <= pos["expiry"] for d in df.index]]["close"].iloc[-1])
+    except Exception:  # noqa: BLE001 - try again next round
+        return None
+    worth = max(min(pos["long_strike"] - px, pos["width"]), 0)
+    _book_close(state, aid, pid, round(worth * 100 * pos["qty"], 2), round(worth, 2), "expired")
 
 
 def close_trade(b, state, aid, pid, reason, qty=None):
@@ -337,6 +368,8 @@ def close_trade(b, state, aid, pid, reason, qty=None):
     elif pos["kind"] == "debit_spread":
         legs = [{"symbol": pos["legs"][0]["symbol"], "ratio_qty": "1", "side": "sell", "position_intent": "sell_to_close"},
                 {"symbol": pos["legs"][1]["symbol"], "ratio_qty": "1", "side": "buy", "position_intent": "buy_to_close"}]
+        if _expired(pos):
+            return _settle_expired(b, state, aid, pid)
         half = pos.get("exit_half_spread", 0.03)
         mark = pos.get("mark", pos["entry"])
         first = max(round(mark - min(max(half, 0.01), 0.05), 2), 0.01)
@@ -349,6 +382,8 @@ def close_trade(b, state, aid, pid, reason, qty=None):
             natural = round(float(lq.get("bp") or 0) - float(sq.get("ap") or 0), 2)
         except Exception:  # noqa: BLE001 - quotes are only a hint; fall back to marks
             pass
+        if natural is not None and natural <= 0:      # nobody is bidding: don't spend 80 seconds a round finding out again
+            return _exit_unfilled(aid, pos, f"{reason}; no bid right now (mark {mark:.2f}, natural {natural})")
         floor = 0.01
         low = max(natural if natural is not None else first * 0.6, floor)
         ladder = []
@@ -370,10 +405,9 @@ def close_trade(b, state, aid, pid, reason, qty=None):
             if o:
                 break
         if not o:
-            return store.journal({"type": "exit_unfilled", "agent": aid, "symbol": pos["symbol"],
-                                  "note": f"{reason} (tried {', '.join(f'{x:.2f}' for x in ladder)}; mark {mark:.2f}, natural {natural})"})
+            return _exit_unfilled(aid, pos, f"{reason} (tried {', '.join(f'{x:.2f}' for x in ladder)}; mark {mark:.2f}, natural {natural})")
         exit_px = min(abs(float(o.get("filled_avg_price") or limit)), pos["width"])
-        slip = min(half, 0.10) * 100 * nq if SLIP else 0
+        slip = option_slip(exit_px - natural, nq) if natural is not None else 0
         proceeds = round(max(exit_px * 100 * nq - slip, 0), 2)
     elif pos["kind"] == "option":
         quote = b.option_quotes([pos["symbol"]]).get(pos["symbol"]) or {}
@@ -384,7 +418,7 @@ def close_trade(b, state, aid, pid, reason, qty=None):
         if not o:
             return store.journal({"type": "exit_unfilled", "agent": aid, "symbol": pos["symbol"], "note": reason})
         exit_px = float(o["filled_avg_price"])
-        slip = (spr or 0) / 2 * 100 * nq if SLIP else 0
+        slip = option_slip(exit_px - bid, nq) if bid else 0
         proceeds = round(exit_px * 100 * nq - slip, 2)
     else:
         legs = [{"symbol": pos["legs"][0]["symbol"], "ratio_qty": "1", "side": "buy", "position_intent": "buy_to_close"},
@@ -395,7 +429,7 @@ def close_trade(b, state, aid, pid, reason, qty=None):
         if not o:
             return store.journal({"type": "exit_unfilled", "agent": aid, "symbol": pos["symbol"], "note": reason})
         exit_px = min(abs(float(o.get("filled_avg_price") or limit)), pos["width"])
-        slip = min(half, 0.10) * 100 * pos["qty"] if SLIP else 0
+        slip = option_slip(pos.get("mark", pos["credit"]) + half - exit_px, pos["qty"])
         proceeds = round(max(-(exit_px * 100 * pos["qty"]) - slip, -pos["width"] * 100 * pos["qty"]), 2)
         agent["reserved"] = round(max(agent["reserved"] - pos["width"] * 100 * pos["qty"], 0), 2)
     if nq < pos["qty"]:                                   # partial: keep the rest open
@@ -415,6 +449,14 @@ def close_trade(b, state, aid, pid, reason, qty=None):
                       "instrument": pos["kind"], "qty": nq, "entry": pos["entry"], "exit": exit_px, "pnl": pnl,
                       "opened": pos["opened"], "why_entered": pos.get("thesis"), "why_exited": reason})
         return None
+    if "stop" in reason and "time stop" not in reason and "trailing" not in reason:
+        agent.setdefault("stopped_out", {})[pos.get("underlying", pos["symbol"])] = store.today()
+    _book_close(state, aid, pid, proceeds, exit_px, reason)
+
+
+def _book_close(state, aid, pid, proceeds, exit_px, reason):
+    agent = state["agents"][aid]
+    pos = agent["positions"][pid]
     pnl = round(proceeds - pos["cost"] + pos.get("realized", 0), 2)       # whole trade, including earlier trims
     agent["cash"] = round(agent["cash"] + proceeds, 2)
     store.add_unsettled(agent, proceeds, f"sold {pos['symbol']}")
@@ -442,6 +484,16 @@ def liquidate(b, state, aid, reason):
 
 
 # ---------------- agent view ----------------
+def vs_spy(state, aid, prices):
+    """How far the firm is ahead of (or behind) SPY held since the start, in percentage points."""
+    bench = state["agents"].get(config.RACE["benchmark"])
+    if not bench:
+        return {}
+    start = config.RACE["start_balance"]
+    mine, spy = agent_equity(state["agents"][aid], prices) / start - 1, agent_equity(bench, prices) / start - 1
+    return {"return_pct": round(mine * 100, 2), "spy_return_pct": round(spy * 100, 2), "ahead_of_spy_pts": round((mine - spy) * 100, 2)}
+
+
 def agent_view(state, aid, cands, ctx, can_open, standings):
     agent = state["agents"][aid]
     eq = agent_equity(agent, ctx["prices"])
@@ -460,11 +512,12 @@ def agent_view(state, aid, cands, ctx, can_open, standings):
     journal = store.load("journal.json", [])
     return {
         "time_et": store.now_et().strftime("%Y-%m-%d %H:%M"),
-        "race": {"goal": config.RACE["goal"], "standings": standings},
+        "race": {"goal": "beat SPY", "standings": standings},
         "balance": {"cash": agent["cash"], "available": governor.available(agent), "settling": store.unsettled(agent),
                     "settlement_note": "available = settled cash. Sale proceeds settle the next trading day (cash account, "
                                        "T+1); you can't spend them until then.", "equity": eq,
-                    "start": config.RACE["start_balance"], "progress_to_goal_pct": round(eq / config.RACE["goal"] * 100, 2)},
+                    "start": config.RACE["start_balance"], **vs_spy(state, aid, ctx["prices"]),
+                    "spy_core": round(core.value(agent, ctx["prices"]), 2)},
         "can_open": can_open,
         "trades_today": governor.entries_today(state, aid),
         "positions": positions,
@@ -478,7 +531,7 @@ def agent_view(state, aid, cands, ctx, can_open, standings):
         "params": ctx["params"].get(aid, {}),
         "regime": ctx["regime"],
         "crash_radar": {k: (ctx.get("radar") or {}).get(k) for k in ("score", "tier", "parts", "facts", "economy")},
-        "recent_closed_trades": [j for j in journal if j.get("type") == "close" and j.get("agent") == aid][-8:],
+        "recent_closed_trades": store.closed_trades(aid)[-8:],
         "blocked_today": [{"symbol": j.get("symbol"), "why": j.get("note")} for j in journal
                           if j.get("agent") == aid and j.get("type") in ("rule_block", "unfilled", "error")
                           and j.get("time", "").startswith(store.today())][-6:],
@@ -560,7 +613,10 @@ def write_dashboard(state, regime, equities):
                        "equity": eq, "cash": a["cash"], "available": governor.available(a),
                        "settling": store.unsettled(a), "status": a["status"],
                        "status_reason": a["status_reason"], "multiple": round(eq / config.RACE["start_balance"], 2),
-                       "progress_pct": round(min(eq / config.RACE["goal"], 1) * 100, 2),
+                       "vs_spy_pts": round((eq - equities.get(config.RACE["benchmark"], eq)) / config.RACE["start_balance"] * 100, 2),
+                       "core": ({k: a["core"].get(k) for k in ("qty", "entry", "last", "cost", "realized")} | {"value": round(core.value(a), 2)}
+                                if (a.get("core") or {}).get("qty") else None),
+                       "paused": bool(config.AGENTS[aid].get("no_new_entries")),
                        "open": len(a["positions"]), "closed": a["closed"],
                        "win_rate": round(100 * a["wins"] / a["closed"], 1) if a["closed"] else None,
                        "max_dd_pct": round(a["max_dd"] * 100, 1),
@@ -574,7 +630,7 @@ def write_dashboard(state, regime, equities):
         for aid, a in state["agents"].items() for pid, p in a["positions"].items()]
     store.save("dashboard.json", {
         "updated": store.now_et().isoformat(timespec="minutes"),
-        "race": state["race"], "regime": regime, "start_balance": config.RACE["start_balance"],
+        "race": {**state["race"], "benchmark": config.RACE["benchmark"], "rebuilt": config.RACE.get("rebuilt")}, "regime": regime, "start_balance": config.RACE["start_balance"],
         "brain": "AI (" + config.BRAIN_MODEL + ")" if config.ANTHROPIC_API_KEY else "rules-only",
         "rules": config.RULES, "agents": agents, "equity_curve": curve, "positions": positions,
         "journal": store.load("journal.json", [])[-60:][::-1],
@@ -598,6 +654,8 @@ def write_dashboard(state, regime, equities):
 def check_finish(b, state, equities):
     race = state["race"]
     if race["status"] != "running":
+        return
+    if not config.RACE["goal"]:          # no finish line: the firms keep going and are ranked against SPY
         return
     leaders = [aid for aid, eq in equities.items()
                if config.AGENTS[aid]["competing"] and state["agents"][aid]["status"] == "active"
@@ -714,11 +772,12 @@ def main(force=False, broker=None):
             continue
         view = agent_view(state, aid, found, ctx, True if can_open else (why if (not ok or paused) else "outside entry window"), standings)
         d = brain.decide(aid, view)
-        for c in d.get("close", []):
+        by_rule = config.AGENTS[aid].get("exits_by_rule")       # this firm's stops do the selling, not its second thoughts
+        for c in [] if by_rule else d.get("close", []):
             pid = c.get("position_id")
             if pid in agent["positions"]:
                 close_trade(b, state, aid, pid, "agent: " + str(c.get("reason", ""))[:120])
-        for s in d.get("adjust_stops", []):
+        for s in [] if by_rule else d.get("adjust_stops", []):
             pos = agent["positions"].get(s.get("position_id"))
             if pos and s.get("stop") is not None:
                 new = float(s["stop"])
@@ -741,7 +800,11 @@ def main(force=False, broker=None):
             agent["notes"].append({"date": store.today(), "note": str(d["note"])[:300]})
             agent["notes"] = agent["notes"][-40:]
 
-    # 3) mark, fail rules, finish line
+    # 3) idle cash goes to work in SPY
+    for aid, agent in state["agents"].items():
+        core.rebalance(b, state, aid, prices, agent_equity(agent, prices))
+
+    # 4) mark, fail rules, finish line
     equities = {aid: agent_equity(a, prices) for aid, a in state["agents"].items()}
     for aid, a in state["agents"].items():
         min_cost = a.get("min_trade_seen", 50.0) if aid == "volsell" else config.RULES["min_stock_trade"]
@@ -752,7 +815,7 @@ def main(force=False, broker=None):
                 liquidate(b, state, aid, "eliminated")
                 equities[aid] = agent_equity(a, prices)
     for aid, a in state["agents"].items():           # exhibition firms can reach the goal without ending the race
-        if config.AGENTS[aid].get("exhibition") and not a.get("reached_goal") and equities[aid] >= config.RACE["goal"]:
+        if config.RACE["goal"] and config.AGENTS[aid].get("exhibition") and not a.get("reached_goal") and equities[aid] >= config.RACE["goal"]:
             a["reached_goal"] = store.now_et().isoformat(timespec="minutes")
             store.journal({"type": "exhibition_goal", "agent": aid, "note": f"{config.AGENTS[aid]['name']} reached "
                            f"${equities[aid]:,.2f} (exhibition: the race continues)"})

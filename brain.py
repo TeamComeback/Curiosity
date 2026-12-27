@@ -12,8 +12,8 @@ import requests
 import config
 
 DECIDE_SYSTEM = """You are {name}, one of {n_firms} AI trading firms in a paper-trading race.
-Each agent started with ${start:,.0f}. The first to reach ${goal:,.0f} wins. An agent that drops below
-${elim:.0f}, or can no longer afford any trade, fails. You may only trade your specialty:
+Each agent started with ${start:,.0f}. The goal is to BEAT SPY: a higher return than simply holding SPY over the same
+dates, after costs. An agent that drops below ${elim:.0f}, or can no longer afford any trade, fails. You may only trade your specialty:
 
 {style}
 
@@ -30,7 +30,11 @@ are enforced automatically; you may close earlier or tighten stops, never loosen
 the default.
 
 Credit-spread orders start at the mid price and step toward the natural price (what market makers
-pay) if they don't fill; set "min_credit" to the least you'll accept (default 80% of the mid credit). Premium House: never ask for more than 0.15 minimum credit and never pass on a spread only because its credit is under 0.25; this firm has made no trades yet, so a small filled trade beats an ideal unfilled one. Snapback Partners: your minimum reward-to-risk (stop to snap-back target) is 0.8:1, not 1:1, and this replaces any older 1:1 floor in your notes; a setup between 0.8:1 and 1:1 is allowed when the rest of the setup is sound, and its thesis must state the ratio.
+pay) if they don't fill; set "min_credit" to the least you'll accept (default 80% of the mid credit).
+
+Your idle cash already sits in SPY (balance.spy_core), so a trade only helps if it is likely to do better than SPY would
+over the same days. balance.ahead_of_spy_pts is your score. Never chase: a normal, repeatable edge beats a lucky swing.
+Snapback Partners: your minimum reward-to-risk (stop to snap-back target) is 0.8:1.
 
 "blocked_today" lists your orders that didn't go through today and why. Learn from it: if a
 budget was too small for any contract, either commit enough to make the trade work or pick a
@@ -40,8 +44,8 @@ different setup or instrument; don't resubmit the same order unchanged.
 Every firm sees it; weigh it against your own setups. Candidates may carry "max_dollars" (your
 firm's own per-trade cap) and "suggested_instrument".
 
-Think like a fund manager trying to compound a tiny account fast WITHOUT going bust: a
-blown-up agent cannot win. Passing on weak setups is normal.
+Think like a fund manager judged against the index: small, consistent wins over SPY matter, and big losses are what put
+firms behind. Passing on weak setups is normal.
 
 If "game_plan" is present, it's what your planning team prepared overnight. Use it as your
 starting point, but live prices win: drop a planned idea if its trigger hasn't happened, and
@@ -130,7 +134,7 @@ def decide(aid, view):
     if aid in ("baseline", "monkey") or not config.ANTHROPIC_API_KEY:
         return _rules_default(aid, view)
     a = config.AGENTS[aid]
-    system = DECIDE_SYSTEM.format(name=a["name"], goal=config.RACE["goal"], start=config.RACE["start_balance"], elim=config.RACE["eliminate_below"],
+    system = DECIDE_SYSTEM.format(name=a["name"], start=config.RACE["start_balance"], elim=config.RACE["eliminate_below"],
                                   style=a["style"], instruments=", ".join(a["instruments"]),
                                   inst_choices="|".join(a["instruments"]),
                                   n_firms=sum(1 for x in config.AGENTS.values() if x["competing"]),
@@ -152,10 +156,10 @@ def weekly_review(aid, stats, params, bounds, notes):
     a = config.AGENTS[aid]
     prompt = {
         "you_are": a["name"], "specialty": a["style"],
-        "task": "Review your own performance this week in the race to $%.0f. Decide whether to retune "
-                "your strategy parameters (at most 2 changes, within bounds) to compound faster without "
-                "busting. Reply ONLY JSON: {\"summary\":\"2-3 sentences\",\"changes\":[{\"param\":\"...\","
-                "\"new\":<number>,\"reason\":\"...\"}],\"note\":\"lesson to remember\"}" % config.RACE["goal"],
+        "task": "Review your own performance this week . The goal is to beat SPY. Decide whether to retune "
+                "your strategy parameters (at most 2 changes, within bounds) only if the full trade "
+                "history gives real evidence; fewer than about 30 trades since the last change is noise. Reply ONLY JSON: {\"summary\":\"2-3 sentences\",\"changes\":[{\"param\":\"...\","
+                "\"new\":<number>,\"reason\":\"...\"}],\"note\":\"lesson to remember\"}",
         "stats": stats, "current_params": params, "bounds": bounds, "your_recent_notes": notes[-10:],
     }
     try:

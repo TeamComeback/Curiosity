@@ -30,8 +30,10 @@ DEFAULT_WATCH = ["SPY", "QQQ", "IWM"]
 AGGRESSION = {"stand_down": 0.0, "defensive": 0.5, "normal": 1.0, "aggressive": 1.0}
 FIRST_ENTRY, NO_NEW_AFTER, FLAT_BY = "09:45", "15:30", "15:50"
 # Two firms run this playbook machinery: Rapid Fire (disciplined, racing) and Full Throttle (aggressive, exhibition).
+# Rapid Fire stops opening trades at 11:00. In a one-year test on 1-minute bars its setup made about +0.05% a trade
+# after costs before 11 and lost 0.02% after; its own 128 trades split the same way (+$4.65 / -$5.20).
 PROFILES = {
-    "scalper": {"first_entry": "09:45", "no_new_after": "15:30", "max_watch": 8, "entries_per_tick": 1,
+    "scalper": {"first_entry": "09:45", "no_new_after": "11:00", "max_watch": 8, "entries_per_tick": 1,
                 "forced_aggression": None, "momentum_pct": 0.004, "momentum_relv": 2.0, "extra": [],
                 "style": "Be a disciplined scalper: liquid names with real volume and clean trends; stand down when it's choppy."},
     "hyper": {"first_entry": "09:35", "no_new_after": "15:40", "max_watch": 12, "entries_per_tick": 2,
@@ -155,13 +157,13 @@ def manage(ctx, pos, aid="scalper"):
 
 
 PLAYBOOK_SYSTEM = """You are the strategist of {name}, an intraday scalper in a paper-trading race
-({n_firms} racing AI firms, each started with ${start:,.0f}; first to ${goal:,.0f} wins). You don't place trades
+({n_firms} racing AI firms, each started with ${start:,.0f}; the goal is to beat SPY held over the same time). You don't place trades
 yourself: code checks 1-minute charts every 2 minutes and executes YOUR playbook. Every 30 minutes you
 set it.
 
 Setups the code trades (long shares only): opening-range breakouts on heavy volume, pullbacks to VWAP in
 an uptrending stock, and volume-backed momentum bursts. Exits: your target, your stop, breakeven if a gain
-fades, losing VWAP, your time limit, and always flat by 3:50 PM.
+fades, losing VWAP, your time limit, and always flat by 3:50 PM. New trades are only taken from 9:45 to 11:00 AM.
 
 Cash account: sale proceeds settle the next trading day. The day's cash is split into "slices"; each slice
 can make one round trip a day. More slices = more, smaller trades. Fewer = bigger trades, fewer chances.
@@ -213,6 +215,8 @@ def update_playbook(ctx, state, b, aid="scalper"):
     """The AI strategist's 30-minute call: set the playbook the 2-minute loop will execute."""
     import brain
     agent, prof = state["agents"][aid], PROFILES[aid]
+    if store.now_et().strftime("%H:%M") > prof["no_new_after"]:
+        return                       # done opening trades for the day: no need to ask for a new playbook
     try:
         cands = candidates(b, state, aid)
     except Exception as e:  # noqa: BLE001
@@ -231,7 +235,7 @@ def update_playbook(ctx, state, b, aid="scalper"):
     old = playbook(state, aid)
     if config.ANTHROPIC_API_KEY:
         system = PLAYBOOK_SYSTEM.format(n_firms=sum(1 for x in config.AGENTS.values() if x["competing"]),
-                                        start=config.RACE["start_balance"], goal=config.RACE["goal"],
+                                        start=config.RACE["start_balance"],
                                         name=config.AGENTS[aid]["name"], max_watch=prof["max_watch"], style=prof["style"],
                                         bounds=json.dumps(config.PARAM_BOUNDS[aid]))
         try:
@@ -279,7 +283,8 @@ def tick(b, state, aid="scalper"):
     traded = False
     day = agent.get("scalp_day") or {}
     if day.get("date") != store.today():
-        eq = agent["cash"] + sum(prices.get(x["symbol"], x["entry"]) * x["qty"] for x in agent["positions"].values())
+        import core
+        eq = agent["cash"] + core.value(agent, prices) + sum(prices.get(x["symbol"], x["entry"]) * x["qty"] for x in agent["positions"].values())
         agent["scalp_day"] = day = {"date": store.today(), "equity": round(eq, 2)}
 
     for pid, pos in list(agent["positions"].items()):

@@ -9,21 +9,21 @@ def agent(cash, wins, closed, positions=()):
 
 
 def test_trend_half_size_while_losing():
-    d, why = governor.size_entry(agent(1000, 4, 23), "trend", 100)
-    assert d == 50 and "half size" in why
+    d, why = governor.size_entry(agent(1000, 4, 23), "trend", 150)
+    assert d == 75 and "half size" in why
 
 
 def test_trend_full_size_once_winning():
-    assert governor.size_entry(agent(1000, 8, 23), "trend", 100) == (100, "")
+    assert governor.size_entry(agent(1000, 8, 23), "trend", 150) == (150, "")
 
 
 def test_no_cut_on_small_sample():
-    assert governor.size_entry(agent(1000, 0, 5), "trend", 100)[0] == 100
+    assert governor.size_entry(agent(1000, 0, 5), "trend", 150)[0] == 150
 
 
 def test_entry_cap_keeps_cash_for_next_setup():
     d, why = governor.size_entry(agent(300, 13, 19, positions=(700,)), "meanrev", 600)
-    assert d == 200 and "20%" in why
+    assert d == 100 and "10%" in why
 
 
 def test_other_firms_untouched():

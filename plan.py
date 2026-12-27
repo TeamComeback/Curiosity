@@ -148,7 +148,8 @@ def scan(aid, bars, params, b=None, agent_for_scan=None):
 
 
 PLAN_SYSTEM = """You are the planning team (scout + strategist) of {name}, one of {n_firms} AI trading firms in a
-paper-trading race: each started with ${start:,.0f}, first to ${goal:,.0f} wins, below $10 is eliminated.
+paper-trading race: each started with ${start:,.0f}. The goal is to beat SPY held over the same dates; below $10 is eliminated.
+Idle cash sits in SPY, so only plan trades likely to do better than SPY.
 Your specialty: {style}
 Allowed instruments: {instruments}. Rules you cannot change: cash only (no margin, never more than
 available settled cash; sale proceeds settle the next trading day), no naked options. No daily trade limit or position cap: plan as many trades as the
@@ -216,7 +217,7 @@ def session_for(aid, session, state, scan_rows, news, prices, b):
                            for r in scan_rows[:3] if r.get("symbol")],
              "position_plans": [], "avoid": [], "brainstorm": ""}
     else:
-        system = PLAN_SYSTEM.format(name=a["name"], goal=config.RACE["goal"], start=config.RACE["start_balance"],
+        system = PLAN_SYSTEM.format(name=a["name"], start=config.RACE["start_balance"],
                                     sectors=", ".join(universe.SECTORS), style=a["style"],
                                     instruments=", ".join(a["instruments"]), session=SESSIONS[session],
                                     inst_choices="|".join(a["instruments"]),

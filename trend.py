@@ -1,5 +1,5 @@
-"""Trend agent's scanner: breakouts to N-day highs in uptrends (long stock or calls) and
-breakdowns to N-day lows in downtrends (puts only; no shorting without margin)."""
+"""Trend agent's scanner: breakouts to N-day highs in established uptrends, bought as shares and sold by a trailing
+stop. (Breakdown puts were dropped in Dec 2026: 13 trades, -$370.)"""
 from indicators import enrich
 from common import manage_long_option, session_fraction, split_today, today_volume
 
@@ -20,7 +20,6 @@ def entries(ctx):
             continue
         atr = float(last["atr20"])
         hi = float(hist["high"].tail(p["breakout_lookback"]).max())
-        lo = float(hist["low"].tail(p["breakout_lookback"]).min())
         base = {"agent": "trend", "symbol": sym, "price": price, "atr": round(atr, 3),
                 "signals": {"rel_volume": round(rel_vol, 2), "roc20_pct": round(float(last["roc20"]) * 100, 1),
                             "pct_vs_sma50": round((price / last["sma50"] - 1) * 100, 1),
@@ -29,10 +28,6 @@ def entries(ctx):
             out.append({**base, "direction": "long", "stop": round(price - p["stop_atr"] * atr, 2),
                         "level": round(hi, 2), "score": float(last["roc20"]) * rel_vol,
                         "rule_thesis": f"{p['breakout_lookback']}-day breakout above {hi:.2f} on {rel_vol:.1f}x volume"})
-        elif price < lo and last["sma50"] < last["sma200"] and price < last["sma50"]:
-            out.append({**base, "direction": "short", "stop": round(price + p["stop_atr"] * atr, 2),
-                        "level": round(lo, 2), "score": -float(last["roc20"]) * rel_vol,
-                        "rule_thesis": f"{p['breakout_lookback']}-day breakdown below {lo:.2f} on {rel_vol:.1f}x volume (puts)"})
     return sorted(out, key=lambda x: -x["score"])[:20]
 
 

@@ -45,6 +45,12 @@ def mid(q):
     return (bid + ask) / 2, ask - bid
 
 
+def too_wide(spread, price):
+    """True when the bid-ask gap is too big a share of the price to trade."""
+    cap = config.RULES.get("max_option_spread_pct")
+    return bool(cap) and (spread is None or not price or spread / price > cap)
+
+
 def pick_option(broker, underlying, opt_type, price, p, budget):
     """Single long call/put closest to the target delta inside the DTE window whose
     cost (ask x 100) fits the budget. Returns None if nothing affordable."""
@@ -63,6 +69,8 @@ def pick_option(broker, underlying, opt_type, price, p, budget):
         score = abs(abs(delta) - p["opt_delta"])
         if best is None or score < best["score"]:
             m, spr = mid(q)
+            if too_wide(spr, m):
+                continue
             best = {"symbol": sym, "ask": ask, "mid": m, "spread": spr, "delta": delta,
                     "expiry": meta["expiry"].isoformat(), "strike": meta["strike"], "type": opt_type, "score": score}
     return best
@@ -123,9 +131,13 @@ def pick_put_spread(broker, underlying, price, p, budget):
             debit = round(long["mid"] - short["mid"], 2)
             if width <= 0 or debit <= 0.05 or debit >= width * 0.9:
                 continue
-            if debit * 100 <= budget:
-                return {"long": long, "short": short, "width": width, "debit": debit, "expiry": expiry.isoformat(),
-                        "half_spread": round((long["spread"] + short["spread"]) / 2, 3)}
+            half = round((long["spread"] + short["spread"]) / 2, 3)
+            natural = round(debit + half, 2)                # what it costs to buy right now: pay the ask, sell the bid
+            if too_wide(half * 2, debit) or natural >= width * 0.9:
+                continue
+            if natural * 100 <= budget:                     # the budget has to cover the real price, not the midpoint
+                return {"long": long, "short": short, "width": width, "debit": debit, "natural": natural,
+                        "expiry": expiry.isoformat(), "half_spread": half}
     return None
 
 
