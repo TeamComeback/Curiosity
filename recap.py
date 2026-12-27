@@ -1,11 +1,10 @@
 """Daily recap, written after the close (and on demand): what each firm did today, the day's best
-and worst trades, the smartest and most efficient calls, and a pace projection to the goal.
+and worst trades, the smartest and most efficient calls, and how each firm stands against SPY.
 
 Numbers come straight from the books (ledger, equity history, open positions). The AI writes the
 headline and one line per firm, and judges the "smartest" trade; without the AI, simple rules fill in.
 Saved to data/recaps.json (last 60 days). Usage: python recap.py [YYYY-MM-DD]"""
 import json
-import math
 import sys
 from datetime import datetime
 
@@ -47,7 +46,8 @@ def build(day=None):
     today_eq = rows[-1]["agents"] if rows and rows[-1]["date"] == day else {}
     prev_eq = rows[-2]["agents"] if len(rows) >= 2 and rows[-1]["date"] == day else (rows[-1]["agents"] if rows else {})
     start = config.RACE["start_balance"]
-    goal = config.RACE["goal"]
+    bench = config.RACE["benchmark"]
+    spy_now, spy_prev = today_eq.get(bench), prev_eq.get(bench)
     trading_days = len([r for r in curve if r["date"] <= day])
 
     firms = {}
@@ -63,12 +63,15 @@ def build(day=None):
                 "opened": sum(1 for e in opened if e.get("agent") == aid), "closed": len(mine),
                 "wins": sum(1 for t in mine if t["pnl"] > 0), "realized": round(sum(t["pnl"] for t in mine), 2),
                 "open_positions": len(a.get("positions", {}))}
-        # pace projection: average daily growth so far, compounded to the goal (naive, for perspective only)
+        if eq is not None and spy_now:
+            firm["vs_spy_pts"] = round((eq - spy_now) / start * 100, 2)
+            if prev and spy_prev:
+                firm["day_vs_spy_pts"] = round((eq / prev - spy_now / spy_prev) * 100, 2)
+        # pace: average daily growth so far (naive, for perspective only)
         days = max(trading_days, 1)
         if eq and eq > 0:
             g = (eq / start) ** (1 / days) - 1
             firm["avg_daily_pct"] = round(g * 100, 3)
-            firm["days_to_goal"] = math.ceil(math.log(goal / eq) / math.log(1 + g)) if g > 0.0001 and eq < goal else None
             firm["projection_30d"] = round(eq * (1 + g) ** 21, 2)       # about one month of trading days
         firms[aid] = firm
 
@@ -91,7 +94,7 @@ def build(day=None):
 
 
 SYSTEM = """You write the end-of-day recap for a paper-trading race between AI trading firms (each started with
-${start:,.0f}; first to ${goal:,.0f} wins). Be concrete and brief, like a trading-desk wrap: plain English, numbers
+${start:,.0f}; the goal is to beat SPY held over the same dates, so say who gained or lost ground on SPY). Be concrete and brief, like a trading-desk wrap: plain English, numbers
 where they matter, no hype. Reply with ONLY JSON:
 {{"headline":"one or two sentences on the day",
  "firms":{{"<firm id>":"one sentence on what that firm did and how it went"}},
@@ -106,7 +109,7 @@ def narrate(recap, closed):
     view = {"date": recap["date"], "totals": recap["totals"], "firms": recap["firms"], "radar": recap["radar"],
             "closed_trades": closed[:60]}
     try:
-        d = brain._call(config.REVIEW_MODEL, SYSTEM.format(start=config.RACE["start_balance"], goal=config.RACE["goal"]),
+        d = brain._call(config.REVIEW_MODEL, SYSTEM.format(start=config.RACE["start_balance"]),
                         json.dumps(view, default=str), 1500, 120)
     except Exception as e:  # noqa: BLE001 - the numbers still stand without the write-up
         print(f"[recap] write-up failed: {type(e).__name__}")

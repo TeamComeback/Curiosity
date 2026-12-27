@@ -1,34 +1,37 @@
-# Agent Race: AI trading firms, $1,000 each, first to $10,000 wins
+# Beat SPY: AI trading firms, $1,000 each, on paper
 
-Five racing AI firms (Trend Co., Snapback Partners, Premium House, Black Swan & Co., Rapid Fire
-Trading) each get **$1,000** of paper money in a shared Alpaca paper account and race to
-**$10,000**, with exhibition and benchmark firms alongside.
+Each firm got **$1,000** of paper money in a shared Alpaca paper account. The goal is to **beat SPY** bought on the same
+day and held. There is no finish line: firms are ranked by how many points of return they are ahead of or behind SPY.
 
-> The stakes live in one place: `RACE` in `config.py` (currently $1,000 start, $10,000 goal,
-> eliminated below $10). If this README and `config.py` ever disagree, `config.py` wins. Each sticks to its specialty but has full control of its own balance: which setups to
-take, how many dollars, which instrument, where the stop goes, and when to get out.
+> Settings live in `config.py` (`RACE`, `AGENTS`, `RULES`). If this README and `config.py` disagree, `config.py` wins.
 
-| Agent | Specialty | Instruments |
+| Firm | What it does | Status |
 |---|---|---|
-| **Trend agent** | Breakouts to new highs in uptrends; breakdowns via puts | Fractional shares, long calls, long puts |
-| **Mean-reversion agent** | RSI(2) washouts in stocks above their 200-day | Fractional shares, long calls |
-| **Vol-selling agent** | Credit spreads on SPY/QQQ/IWM when implied vol is rich | $1-wide credit spreads |
-| **SPY benchmark** | Not racing. $1,000 in SPY, held | Fractional shares |
+| **Snapback Partners** | Buys sharp dips in stocks above their 200-day average, while SPY is above its own. 10% positions | Racing |
+| **Rapid Fire Trading** | Quick VWAP and opening-range trades, new entries 9:45 to 11:00 AM only | Racing |
+| **Trend Co.** | Buys 40-day breakouts on 1.2x volume; only its stops sell | Trading, not ranked |
+| **Premium House**, **Black Swan & Co.**, **Full Throttle** | Credit spreads, crash bets, aggressive scalps | Not trading |
+| **Index Booth (SPY)**, **Monkey Business** | Buy and hold; random picks | Yardsticks |
 
-## Rules of the race (the only things agents can't decide)
+## Rules (the only things firms can't decide)
 
-- **Cash only, no margin.** An agent can only spend its own available balance.
-- **Simple options only.** Long calls/puts and defined-risk spreads. Nothing naked.
-- **No overtrading.** At most 2 new trades per day and 4 open positions per agent; no re-buying a
-  symbol the day it was sold.
-- **Stops can be tightened, never loosened.** Default exits (trailing stops, option -50% stop,
-  +100% target, time exits, spread profit/loss limits) always run; agents may exit earlier.
-- **Failing:** below **$10** = eliminated (positions closed). Unable to afford its smallest trade
-  with nothing open = failed. Failed agents are frozen, not deleted.
-- **Finish:** the first agent to **$10,000** wins. All positions are then closed and every agent,
-  including failed ones, gets a written post-mortem.
-- Options results include a **slippage haircut** of half the bid-ask spread, so paper fills
-  aren't flattering.
+- **Cash account.** No margin, no naked options. Money from a sale can be spent the next trading day.
+- **Idle cash sits in SPY** (`core.py`). Each trading firm keeps a working reserve (`core_reserve_pct`) and sweeps the rest once a day.
+- **Orders are approved at the most they can cost**, and options with a bid-ask gap over 15% of their price are skipped.
+- **Stops can be tightened, never loosened.** Below **$10** a firm is eliminated.
+- A firm pauses for the day after 30 orders, in case of a software fault.
+- Self-tuning is locked until each racing firm has 30 new closed trades.
+
+## Testing a rule before using it
+
+`backtest.py` tests the rules against SPY and places no orders. *Actions → Trading agent race → Run workflow*, task `backtest`,
+agent `daily`, `final`, `fair` or `intraday`. Results land in `data/backtest.json`.
+
+What it showed in Dec 2026 (2016 to 2026, costs and next-day settlement included): **no rule tested reliably beats SPY.**
+Trend was about 1 point a year ahead on the 2016 large caps, but behind in the first half and sensitive to its settings.
+Snapback trailed on every list. What did hold up everywhere: selling breakouts quickly hurts, idle cash hurts, and smaller
+Snapback positions do better than bigger ones. Tests on today's large caps look much better than they should, because
+today's list leaves out the companies that failed.
 
 ## How a run works (every 30 min in market hours)
 
@@ -38,8 +41,8 @@ default exits run for every position
 -> the agent decides: close / tighten stops / open (dollars + instrument) / write a note
 -> the rulebook checks every order (cash, instrument, caps, cooldown)
 -> orders go to Alpaca paper; every agent's ledger is updated
--> fail and finish checks; dashboard data saved and committed
-Fridays after the close: each agent reviews its own week and may retune up to 2 of its own
+-> idle cash swept into SPY; fail checks; dashboard data saved and committed
+Fridays after the close: each racing firm reviews its full record and, once unlocked, may retune up to 2 of its own
 strategy settings (within hard bounds, max 25% of the range per week)
 ```
 
@@ -82,11 +85,6 @@ Keys live only in GitHub Secrets. The public repo shows paper trades and agent n
 
 ## Things to know
 
-- **The vol-selling agent starts at a disadvantage.** A $1-wide spread can lose ~$80–95 per
-  contract, so one bad trade costs close to a tenth of a $1,000 account. That's the real math of small-account
-  premium selling, and part of what the race will show.
-- **Watch the risk-adjusted score as well as the standings.** Getting from $1,000 to $10,000 (10×) usually
-  rewards the boldest bets. The "Risk-adj" number (return ÷ max drawdown) helps separate skill from luck.
 - **Paper fills are approximate.** The free data feeds are delayed or indicative, and GitHub Actions schedules can drift a few minutes.
-- All three agents share one Alpaca account, so two agents can't hold shares of the same stock at
+- All firms share one Alpaca account, so two agents can't hold shares of the same stock at
   the same time.

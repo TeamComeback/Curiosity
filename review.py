@@ -9,8 +9,8 @@ MAX_STEP = 0.25
 MAX_CHANGES = 2
 
 
-def agent_stats(aid, agent, journal, curve):
-    closes = [j for j in journal if j.get("type") == "close" and j.get("agent") == aid]
+def agent_stats(aid, agent, curve):
+    closes = store.closed_trades(aid)          # the whole record, not just what the journal still remembers
     week_ago = (store.now_et().date() - timedelta(days=7)).isoformat()
     week = [j for j in closes if j["time"][:10] >= week_ago]
     wins = [j["pnl"] for j in closes if j["pnl"] > 0]
@@ -21,6 +21,7 @@ def agent_stats(aid, agent, journal, curve):
         by_conf.setdefault(j.get("confidence") or 0, []).append(j["pnl"])
     return {
         "equity_now": series[-1] if series else agent["cash"],
+        "spy_now": next((r["agents"].get("baseline") for r in reversed(curve) if r.get("agents", {}).get("baseline")), None),
         "equity_week_ago": next((r["agents"].get(aid) for r in curve if r["date"] >= week_ago), None),
         "closed_trades": len(closes), "closed_this_week": len(week),
         "week_pnl": round(sum(j["pnl"] for j in week), 2),
@@ -67,15 +68,18 @@ def main():
     if any(r.get("date") == store.today() for r in store.load("reviews.json", [])):
         print("Weekly review already done today.")
         return
-    journal = store.load("journal.json", [])
     curve = store.load("equity.json", [])
     entry = {"date": store.today(), "agents": {}}
     for aid, agent in state["agents"].items():
         if not config.AGENTS[aid]["competing"] or agent["status"] != "active":
             continue
-        stats = agent_stats(aid, agent, journal, curve)
+        stats = agent_stats(aid, agent, curve)
         res = brain.weekly_review(aid, stats, store.load_params()[aid], config.PARAM_BOUNDS[aid], agent["notes"])
-        applied = apply_changes(aid, res.get("changes"))
+        until = config.AGENTS[aid].get("params_locked_until_closed", 0)
+        locked = agent.get("closed", 0) < until
+        applied = [] if locked else apply_changes(aid, res.get("changes"))
+        if locked:
+            res["summary"] = f"{res.get('summary', '')} Settings are locked until {until} closed trades ({agent.get('closed', 0)} so far).".strip()
         if res.get("note"):
             agent["notes"].append({"date": store.today(), "note": "[weekly] " + str(res["note"])[:300]})
         for a in applied:

@@ -70,12 +70,17 @@ tr:last-child td{border-bottom:0}
 .log .why{font-size:14px;margin-top:2px}
 .log .sub{font-size:13px;color:var(--ink2);margin-top:2px}
 .more{font:inherit;width:100%;padding:10px;background:none;border:0;border-top:1px solid var(--rule);color:var(--ink2);cursor:pointer}
+.why summary{font-size:13px;color:var(--ink2);cursor:pointer}.why p{font-size:13px;color:var(--ink2);margin:3px 0 0}
+.spark{display:block;width:100%;height:64px;overflow:visible}
+.spark path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0;animation:drawin 1s cubic-bezier(.2,.7,.2,1)}
+@keyframes drawin{from{stroke-dashoffset:1}}
+@media (prefers-reduced-motion:reduce){.spark path{animation:none}}
 .empty{padding:12px;color:var(--ink2)}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="bar"><h1>Portfolio book</h1><nav><a href="arena.html">The Street</a><a href="index.html">Dashboard</a></nav></div>
+  <div class="bar"><h1>Portfolio book</h1><nav><a href="arena.html">The Street</a><a href="index.html">Overview</a></nav></div>
   <p class="lede" id="lede">Every holding, every trade and every decision each firm made, with the reason it gave at the time.</p>
   <div class="chips" id="chips" role="group" aria-label="Show firm"></div>
   <div id="sheets"></div>
@@ -138,20 +143,24 @@ function sheet(id, start){
   const realized = closed.reduce((s, e) => s + (e.pnl || 0), 0) + pos.reduce((s, p) => s + (p.realized || 0), 0);
   const rd = (D.radar || {}).now;
   const pbk = (D.playbooks || {})[id];
-  const role = id === "hyper" ? `Exhibition: aggressive scalping, not racing${pbk ? ` · watching ${(pbk.watch || []).slice(0, 6).join(", ")}` : ""}` : id === "scalper" ? `Racing to $${(D.race.goal || 10000).toLocaleString()} with quick intraday trades${pbk ? ` · playbook: ${pbk.aggression}, watching ${(pbk.watch || []).slice(0, 5).join(", ")}` : ""}` : id === "blackswan" ? `Racing to $${(D.race.goal || 10000).toLocaleString()} by betting on falling prices${rd && rd.score != null ? ` · Crash Radar ${rd.score}/100 (${rd.tier})` : ""}` : id === "monkey" ? "Control group: random picks, same rules" : id === "baseline" ? "Benchmark: SPY bought and held" : `Racing to $${(D.race.goal || 10000).toLocaleString()}`;
+  const spyEq = (D.agents.find(x => x.id === "baseline") || {}).equity, vs = spyEq == null ? null : (a.equity - spyEq) / start * 100;
+  const score = vs == null ? "Aiming to beat SPY" : `${Math.abs(vs).toFixed(1)} points ${vs >= 0 ? "ahead of" : "behind"} SPY`;
+  const role = a.paused && a.paused_reason ? a.paused_reason : id === "hyper" ? `Not trading: merged into Rapid Fire${false && pbk ? ` · watching ${(pbk.watch || []).slice(0, 6).join(", ")}` : ""}` : id === "scalper" ? `${score}, with quick morning trades${pbk ? ` · playbook: ${pbk.aggression}, watching ${(pbk.watch || []).slice(0, 5).join(", ")}` : ""}` : id === "blackswan" ? `${score}, betting on falling prices${rd && rd.score != null ? ` · Crash Radar ${rd.score}/100 (${rd.tier})` : ""}` : id === "monkey" ? "Control group: random picks, same rules" : id === "baseline" ? "Benchmark: SPY bought and held" : score;
   return `<section class="sheet" aria-label="${esc(NAMES[id])}">
     <header><div><h2><i style="background:var(--${id})"></i>${esc(NAMES[id])}</h2><div class="muted" style="font-size:13px">${esc(role)} · ${esc(a.status)}</div></div>
       <div class="val">${money(a.equity)}<small class="${ret >= 0 ? "up" : "down"}">${ret >= 0 ? "+" : ""}${ret.toFixed(1)}% since start</small></div></header>
+    ${spark(id)}
     <div class="sec"><h3>Books</h3>
-      <p>Cash ${money(a.available)}${a.settling ? ` (+${money(a.settling)} settling)` : ""} · ${pos.length} open · ${a.closed} closed${a.win_rate != null ? ` · ${a.win_rate}% winners` : ""} · realized ${closed.length ? signed(realized) : "$0.00"}</p></div>
+      <p>Cash ${money(a.available)}${a.settling ? ` (+${money(a.settling)} settling)` : ""} · ${pos.length} open · ${a.closed} closed${a.win_rate != null ? ` · ${a.win_rate}% winners` : ""} · realized ${closed.length ? signed(realized) : "$0.00"}</p>
+      ${a.core ? `<p>Idle cash parked in SPY: ${money(a.core.value)} (${signed(a.core.value - a.core.cost)} so far)</p>` : ""}</div>
     ${["trend", "meanrev", "volsell", "blackswan", "scalper"].includes(id) ? `<div class="sec"><h3>Sector focus</h3>${f && (f.lean_in.length || f.avoid.length) ?
       `<p>${f.lean_in.map(s => `<span class="tag lean">${id === "blackswan" ? "Betting against" : "Leaning into"} ${esc(s)}</span>`).join("")}${f.avoid.map(s => `<span class="tag avoid">Avoiding ${esc(s)}</span>`).join("")}</p>
        <p class="muted">${esc(f.why)}${/[.!?]$/.test(f.why || "") ? "" : "."} Expires ${esc(f.expires)} unless renewed.</p>` : `<p class="muted">No sector focus yet. The planners set one once they see a sector working.</p>`}</div>` : ""}
-    <div class="sec"><h3>Holdings</h3>${pos.length ? `<table><thead><tr><th>Position</th><th>Sector</th><th class="n">Cost</th><th class="n">P&amp;L</th></tr></thead><tbody>${
+    <div class="sec"><h3>Holdings</h3>${pos.length ? `<table><thead><tr><th>Position</th><th class="n">Cost</th><th class="n">P&amp;L</th></tr></thead><tbody>${
       pos.map(p => { const v = pnl(p), o = opened[p.position_id] || opened[p.symbol] || {};
         return `<tr><td><b>${esc(nice(p.symbol))}</b>${p.kind === "stock" ? ` · ${Number(p.qty).toFixed(4)} sh` : p.structure ? ` · ${esc(p.structure)}` : ""}
-          <div class="when">Opened ${esc(stamp(p.opened))} · held ${esc(held(p.opened))}${p.expiry ? ` · expires ${esc(p.expiry)}` : ""}</div>
-          <div class="muted" style="font-size:13px">${esc(p.thesis || o.why || "")}</div></td><td>${esc(o.sector || "–")}</td>
+          <div class="when">Opened ${esc(stamp(p.opened))} · held ${esc(held(p.opened))}${o.sector ? ` · ${esc(o.sector)}` : ""}${p.expiry ? ` · expires ${esc(p.expiry)}` : ""}</div>
+          ${p.thesis || o.why ? `<details class="why"><summary>Why it bought</summary><p>${esc(p.thesis || o.why)}</p></details>` : ""}</td>
           <td class="n">${money(Math.abs(p.cost || 0))}</td><td class="n ${v == null ? "" : v >= 0 ? "up" : "down"}">${v == null ? "–" : signed(v)}</td></tr>`; }).join("")
       }</tbody></table>` : `<p class="muted">Nothing held right now.</p>`}</div>
     <div class="sec"><h3>Trade history${closed.length ? ` (${closed.length} closed)` : ""}</h3>${history(id)}</div>
@@ -159,6 +168,15 @@ function sheet(id, start){
       Object.entries(stats).map(([s, v]) => `<tr><td>${esc(s)}</td><td class="n">${v.trades}</td><td class="n">${v.win_rate_pct ?? "–"}%</td><td class="n ${v.pnl >= 0 ? "up" : "down"}">${signed(v.pnl)}</td></tr>`).join("")
     }</tbody></table></div>` : ""}
   </section>`;
+}
+
+function spark(id){                       // the firm against SPY, both from the same start
+  const c = (D.equity_curve || []).filter(r => r.agents && r.agents[id] != null && r.agents.baseline != null);
+  if (c.length < 3 || id === "baseline") return "";
+  const W = 320, H = 64, v = c.flatMap(r => [r.agents[id], r.agents.baseline]), lo = Math.min(...v), hi = Math.max(...v), y = n => 4 + (hi - n) / ((hi - lo) || 1) * (H - 8);
+  const path = k => c.map((r, i) => `${i ? "L" : "M"}${(i * W / (c.length - 1)).toFixed(1)} ${y(r.agents[k]).toFixed(1)}`).join("");
+  return `<div class="sec"><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(NAMES[id])} value against SPY since the start"><path pathLength="1" d="${path("baseline")}" stroke="var(--ink2)" stroke-width="1.5"/><path pathLength="1" d="${path(id)}" stroke="var(--${id})" stroke-width="2.5"/></svg>
+    <p class="muted" style="font-size:13px"><i style="display:inline-block;width:12px;height:3px;background:var(--${id});vertical-align:middle"></i> ${esc(NAMES[id])} &nbsp; <i style="display:inline-block;width:12px;height:2px;background:var(--ink2);vertical-align:middle"></i> SPY, from ${money(D.start_balance)}</p></div>`;
 }
 
 function history(id){
@@ -191,6 +209,7 @@ function entry(e){
       sub: [e.lean_in && e.lean_in.length ? "Leaning into " + e.lean_in.join(", ") : "", e.avoid && e.avoid.length ? "avoiding " + e.avoid.join(", ") : "", e.expires ? `until ${e.expires}` : ""].filter(Boolean).join(" · ")};
     case "playbook": return {what: `${c}${esc(who)} set its playbook: ${esc(e.aggression)}`, why: e.why,
       sub: (e.watch || []).length ? "Watching " + e.watch.join(", ") : ""};
+    case "core": return {what: `${c}${esc(who)} ${e.side === "sell" ? "sold" : "moved"} ${money(e.dollars)} ${e.side === "sell" ? "of SPY" : "of idle cash into SPY"}`, why: e.why, sub: ""};
     case "topup": return {what: "Every firm's starting balance raised", why: e.note, sub: ""};
     default: return null;
   }

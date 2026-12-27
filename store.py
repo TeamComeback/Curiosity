@@ -84,6 +84,17 @@ def apply_rejoin(state):
         cfg["competing"], cfg["exhibition"], cfg["paused_reason"] = True, False, None
 
 
+def closed_trades(aid):
+    """Every trade the firm has fully closed, oldest first, from the permanent ledger. (The journal only keeps the last
+    800 events, so anything built on it forgot most of a firm's history.)"""
+    led = load("ledger.json", [])
+    conf = {e.get("position_id"): e.get("confidence") for e in led if e.get("type") == "trade_opened" and e.get("position_id")}
+    return [{"time": e["time"], "symbol": e.get("symbol"), "sector": e.get("sector"), "pnl": e.get("pnl") or 0,
+             "return_pct": e.get("return_pct"), "opened": e.get("opened"), "note": e.get("why_exited"),
+             "thesis": (e.get("why_entered") or "")[:240], "confidence": conf.get(e.get("position_id"))}
+            for e in led if e.get("type") == "trade_closed" and e.get("agent") == aid and not e.get("partial")]
+
+
 def load_params():
     p = load("params.json", {})
     merged = copy.deepcopy(config.DEFAULT_PARAMS)

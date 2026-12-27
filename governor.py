@@ -48,11 +48,15 @@ def size_entry(agent, aid, dollars):
     Returns (dollars, note)."""
     cfg = config.AGENTS.get(aid, {})
     notes = []
-    firm = agent["cash"] + sum(float(p.get("cost") or 0) for p in agent["positions"].values())
+    firm = agent["cash"] + float((agent.get("core") or {}).get("cost") or 0) + sum(float(p.get("cost") or 0) for p in agent["positions"].values())
     pct = cfg.get("max_entry_pct")
     if pct and firm > 0 and dollars > firm * pct:
         dollars = firm * pct
         notes.append(f"capped at {pct:.0%} of the firm")
+    low = firm * pct * cfg.get("min_entry_share", 0) if pct else 0
+    if firm > 0 and dollars < low:
+        dollars = low
+        notes.append(f"raised to {cfg['min_entry_share']:.0%} of a full position")
     cut = cfg.get("risk_cut")
     closed = agent.get("closed") or 0
     if cut and closed >= cut.get("min_closed", 10) and (agent.get("wins") or 0) / closed < cut["below_win_rate"]:
@@ -120,6 +124,9 @@ def _check_order(state, aid, cand, instrument, cost):
         return False, "below minimum trade size"
     if aid != "baseline" and any(p.get("underlying", p["symbol"]) == cand["symbol"] for p in agent["positions"].values()):
         return False, f"already holding {cand['symbol']}"
+    cool, out = config.AGENTS[aid].get("stop_cooldown_days"), (agent.get("stopped_out") or {}).get(cand["symbol"])
+    if cool and out and (store.now_et().date() - date.fromisoformat(out)).days < cool:
+        return False, f"stopped out of {cand['symbol']} on {out}: waiting {cool} days before trying again"
     last = agent["last_exits"].get(cand["symbol"])
     if last and R.get("reentry_cooldown_days") and (store.now_et().date() - date.fromisoformat(last)).days < R["reentry_cooldown_days"]:
         return False, "re-entry cooldown"

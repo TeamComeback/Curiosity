@@ -32,6 +32,8 @@ def stop_cap_pct(ledger, rule=None):
 def entries(ctx):
     p = ctx["params"]["meanrev"]
     out = []
+    if (ctx.get("regime") or {}).get("spy_vs_sma200_pct", 0) < 0:
+        return out            # dip-buying only works in a rising market: no entries while SPY is under its 200-day
     cap = stop_cap_pct(store.load("ledger.json", []))
     for sym in ctx["candidates"]:
         df, price = ctx["bars"].get(sym), ctx["prices"].get(sym)

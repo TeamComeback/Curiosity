@@ -13,13 +13,13 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "day (trade all day), run (one cycle), review (weekly self-review), plan (game-plan session), universe (rebuild stock list), radar (Crash Radar reading) or alert (send a test phone alert)"
+        description: "day (trade all day), run (one cycle), review (weekly self-review), plan (game-plan session), universe (rebuild stock list), radar (Crash Radar reading), backtest (test the rules against SPY; places no orders) or alert (send a test phone alert)"
         default: "run"
       force:
         description: "Run even if the market is closed (true/false)"
         default: "false"
       agent:
-        description: "Plan only: limit to one agent (trend, meanrev, volsell, blackswan, scalper)"
+        description: "Plan only: limit to one agent (trend, meanrev, volsell, blackswan, scalper). Backtest only: daily, final or intraday"
         default: ""
 
 permissions:
@@ -69,6 +69,8 @@ jobs:
             python admin.py radar
           elif [ "${{ inputs.task }}" = "alert" ]; then
             python admin.py alert
+          elif [ "${{ inputs.task }}" = "backtest" ]; then
+            python backtest.py "${{ inputs.agent || 'all' }}"
           elif [ "${{ inputs.task }}" = "universe" ]; then
             python admin.py universe
           elif [ "${{ inputs.task }}" = "plan" ]; then
