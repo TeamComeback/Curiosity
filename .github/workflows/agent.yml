@@ -19,7 +19,7 @@ on:
         description: "Run even if the market is closed (true/false)"
         default: "false"
       agent:
-        description: "Plan only: limit to one agent (trend, meanrev, volsell, blackswan, scalper)"
+        description: "Plan only: limit to one agent (trend, meanrev, volsell, blackswan, scalper). Backtest only: daily, final or intraday"
         default: ""
 
 permissions:
@@ -70,7 +70,7 @@ jobs:
           elif [ "${{ inputs.task }}" = "alert" ]; then
             python admin.py alert
           elif [ "${{ inputs.task }}" = "backtest" ]; then
-            python backtest.py all
+            python backtest.py "${{ inputs.agent || 'all' }}"
           elif [ "${{ inputs.task }}" = "universe" ]; then
             python admin.py universe
           elif [ "${{ inputs.task }}" = "plan" ]; then

@@ -4,7 +4,7 @@ Signals use the day's close and trade at the NEXT day's open, with a cost on eve
 peeks ahead. Results are split into an earlier and a later half: a rule has to hold up in both.
 Stocks are today's large caps, so stock results are flattered by survivorship (losers that dropped out of
 the list are missing); use them to compare variants, not as a forecast. ETF results don't have that problem.
-Usage: python backtest.py [daily|intraday|all]   ->  prints tables, saves data/backtest.json"""
+Usage: python backtest.py [daily|final|intraday|all]   ->  prints tables, saves data/backtest.json"""
 import json
 import sys
 from datetime import datetime, timedelta, timezone
@@ -68,7 +68,7 @@ def stats(eq, spy):
     yr = {}
     for y, g in eq.groupby(eq.index.year):
         if len(g) > 20:
-            yr[str(y)] = round(((g.iloc[-1] / g.iloc[0]) - s[g.index].iloc[-1] / s[g.index].iloc[0]) * 100, 1)
+            yr[str(y)] = round(float((g.iloc[-1] / g.iloc[0]) - s[g.index].iloc[-1] / s[g.index].iloc[0]) * 100, 1)
     return {"all": one(eq, s), "early": one(eq[:SPLIT], s[:SPLIT]), "late": one(eq[SPLIT:], s[SPLIT:]), "vs_spy_by_year": yr}
 
 
@@ -125,7 +125,7 @@ def simulate(P, spy, entry, exit_, size, slots, park=False, start_i=260):
     t = np.array(trades) if trades else np.array([0.0])
     e = pd.Series(eq, index=dates[start_i:])
     r = stats(e, spy.c["SPY"])
-    r["trades"] = {"n": len(trades), "win": round((t > 0).mean() * 100), "avg_pct": round(t.mean() * 100, 2)}
+    r["trades"] = {"n": len(trades), "win": round(float((t > 0).mean() * 100)), "avg_pct": round(float(t.mean() * 100), 2)}
     return r
 
 
@@ -262,6 +262,73 @@ def daily(b):
     return out
 
 
+def live_book(P, spy, entry, exit_, size, slots, reserve, start_i=260):
+    """The book as the firms really run it: cash account (every sale settles the next day), a working reserve of
+    settled cash, and everything above the reserve held in SPY. reserve=1 means no SPY core (all cash)."""
+    dates, O, C = P.c.index, P.o.values, P.c.values
+    col = {s: k for k, s in enumerate(P.c.columns)}
+    so, sc = spy.o["SPY"].values, spy.c["SPY"].values
+    cash, due, core, pos, eq, trades, todo_x, todo_e = 1.0, 0.0, 0.0, {}, [], [], [], []
+    for i in range(start_i, len(dates)):
+        cash, due = cash + due, 0.0
+        for s in todo_x:
+            p = pos.pop(s)
+            px = O[i, col[s]] if not np.isnan(O[i, col[s]]) else C[i - 1, col[s]]
+            due += p["q"] * px * (1 - COST)
+            trades.append((px * (1 - COST)) / (p["e"] * (1 + COST)) - 1)
+        val = lambda px: sum(p["q"] * (px[col[s]] if not np.isnan(px[col[s]]) else p["e"]) for s, p in pos.items())
+        total = cash + due + core * so[i] + val(C[i - 1])
+        for s in todo_e:
+            if len(pos) >= slots or s in pos or np.isnan(O[i, col[s]]):
+                continue
+            d = min(total * size, cash)
+            if d < total * size * 0.4:
+                break
+            cash -= d
+            pos[s] = {"q": d / (O[i, col[s]] * (1 + COST)), "e": O[i, col[s]], "i": i, "hi": O[i, col[s]],
+                      "atr": P.atr.values[i - 1, col[s]], "lvl": P.h.values[max(i - 41, 0):i - 1, col[s]].max()}
+        total = cash + due + core * sc[i] + val(C[i])
+        want = reserve * total                                   # near the close: sweep or refill
+        if reserve < 1 and cash > want * 1.25:
+            core += (cash - want) * (1 - COST) / sc[i]; cash = want
+        elif reserve < 1 and cash + due < want * 0.5 and core > 0 and len(pos) < slots:
+            sell = min(core, (want - cash - due) / sc[i]); core -= sell; due += sell * sc[i] * (1 - COST)
+        eq.append(cash + due + core * sc[i] + val(C[i]))
+        todo_x = [s for s, p in pos.items() if exit_(s, p, i)]
+        todo_e = entry(i)
+    t = np.array(trades or [0.0])
+    r = stats(pd.Series(eq, index=dates[start_i:]), spy.c["SPY"])
+    r["trades"] = {"n": len(trades), "win": round(float((t > 0).mean() * 100)), "avg_pct": round(float(t.mean() * 100), 2)}
+    return r
+
+
+def final(b):
+    """The rules the firms actually run, with real cash-account settlement."""
+    fr, syms = {}, list(dict.fromkeys(BROAD + SECTORS + OTHER + STOCKS))
+    for i in range(0, len(syms), 20):
+        fr.update(fetch(b, syms[i:i + 20], "1Day", START))
+    cal = sorted(set(fr["SPY"].index.date))
+    E = Panel({s: fr[s] for s in BROAD + SECTORS + OTHER if s in fr}, cal)
+    S = Panel({s: fr[s] for s in STOCKS if s in fr}, cal)
+    global simulate
+    plain, out = simulate, {}
+    for label, res in (("no SPY core", 1), ("SPY core", None)):
+        def sim(P, spy, ent, ex, size, slots, park=False):
+            return live_book(P, spy, ent, ex, size, slots, res or size)
+        simulate = sim
+        for nm, f in (("trend 3x volume (old)", lambda: breakout(S, E, relv=3.0, size=.166)),
+                      ("trend 1.2x volume", lambda: breakout(S, E, relv=1.2, size=.166, fail_exit=False)),
+                      ("trend 1.2x volume, quick-fail exit", lambda: breakout(S, E, relv=1.2, size=.166)),
+                      ("trend 1.2x volume, half size", lambda: breakout(S, E, relv=1.2, size=.083, fail_exit=False)),
+                      ("snapback 1.5 ATR stop (old)", lambda: meanrev(S, E, stop=1.5, hold=5)),
+                      ("snapback 4 ATR stop", lambda: meanrev(S, E, stop=4, hold=5)),
+                      ("snapback 4 ATR stop, 10% size", lambda: meanrev(S, E, stop=4, hold=5, size=.1))):
+            out[f"{nm} / {label}"] = r = f()
+            line(f"{nm} / {label}", r)
+    simulate = plain
+    return out
+
+
 def intraday(b, days=365):
     """Rapid Fire's VWAP bounce on 1-minute bars, scored by hour. Mirrors scalper.find_setup / exit_reason."""
     syms = ["SPY", "QQQ", "IWM", "NVDA", "AMD", "TSLA", "AAPL", "MU", "META", "XLV"]
@@ -320,7 +387,9 @@ if __name__ == "__main__":
     b, res = Broker(), store.load("backtest.json", {})
     if what in ("daily", "all"):
         res["daily"] = daily(b)
+    if what in ("final", "all"):
+        res["final"] = final(b)
     if what in ("intraday", "all"):
         res["intraday"] = intraday(b)
     res["made_at"] = store.now_et().isoformat(timespec="minutes")
-    store.save("backtest.json", res)
+    store.save("backtest.json", json.loads(json.dumps(res, default=float)))
