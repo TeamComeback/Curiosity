@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-12-03T11:01:27-05:00",
-  "type": "close",
-  "agent": "scalper",
-  "symbol": "QQQ",
-  "qty": 0.3728,
-  "entry": 668.726,
-  "exit": 672.474,
-  "pnl": 1.4,
-  "note": "target hit (+0.56%)",
-  "opened": "2026-12-03T10:28:44-05:00",
-  "confidence": 3,
-  "thesis": "VWAP pullback bounce on QQQ: 1.55x volume, +0.31% vs VWAP; target +0.4%, stop -0.3%"
- },
- {
-  "time": "2026-12-03T11:06:29-05:00",
-  "type": "exit_unfilled",
-  "agent": "blackswan",
-  "symbol": "AGCO",
-  "note": "spread stop (-91%) (tried 0.26, 0.17, 0.09, 0.01; mark 0.31, natural -0.95)"
- },
- {
   "time": "2026-12-03T11:06:49-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6132,5 +6111,19 @@
   "agent": "scalper",
   "note": "After-close review: keep. Today's four trades were all Technology or broad-market ETFs (MU, SPY, AMD, QQQ) and lost a net $1.28 on stops and time exits, which supports the existing Technology avoid. Health Care is still the only sector with a clean record (4 for 4), and the fresh scan shows no new setup strong enough to justify changing the plan.",
   "symbol": "XLV"
+ },
+ {
+  "time": "2026-12-27T21:55:36-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "note": "Evening check-in: keep. Sunday evening with an empty fresh scan and no news, so there is no new evidence to change the plan. The ICE and CME triggers are still conditional and wait for live RSI(2) confirmation at the next session.",
+  "symbol": "ICE, CME"
+ },
+ {
+  "time": "2026-12-27T21:55:46-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "note": "Evening check-in: revise. The fresh scan shows Technology, Communication Services, and Consumer Discretionary still carrying the high-volatility and headline risk that has cost the most, while Health Care is 4 for 4 and XLV had a 0.96% move in the right direction on 12/24. The old plan's max_dollars of $0.22 reflects only today's settled cash, not the roughly $999 settling for tomorrow, so the sizing needs to be fixed.",
+  "symbol": "XLV, IWM"
  }
 ]

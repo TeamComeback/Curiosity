@@ -31607,5 +31607,57 @@
     "conviction": 2
    }
   ]
+ },
+ {
+  "time": "2026-12-27T21:55:36-05:00",
+  "type": "plan",
+  "agent": "meanrev",
+  "session": "Evening check-in",
+  "for_day": "2026-12-28",
+  "decision": "keep",
+  "why": "Sunday evening with an empty fresh scan and no news, so there is no new evidence to change the plan. The ICE and CME triggers are still conditional and wait for live RSI(2) confirmation at the next session.",
+  "summary": "Stay flat with $981.28 settled cash. At the next open, buy ICE or CME only if each trades at or below its trigger price, SPY is still above its 200-day, and RSI(2) is under 10 on fresh daily data. Otherwise pass.",
+  "watchlist": [
+   {
+    "symbol": "ICE",
+    "setup": "Financials exchange pullback. Last RSI(2) was 17.5, so it must be re-measured on fresh candles before any entry.",
+    "trigger": "SPY above its 200-day AND ICE at or below 173.07 AND RSI(2) under 10. Stop 169.27, target 176.11 (about 0.8:1, so skip if the fill is worse than 173.07).",
+    "instrument": "stock",
+    "conviction": 2
+   },
+   {
+    "symbol": "CME",
+    "setup": "Financials exchange washout. Last RSI(2) was 2.0, so it must be re-measured on fresh candles before any entry.",
+    "trigger": "SPY above its 200-day AND CME at or below 306.10 AND RSI(2) under 10. Stop 299.74, target 311.24 (about 0.81:1, so skip if the fill is worse than 306.10).",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
+ },
+ {
+  "time": "2026-12-27T21:55:46-05:00",
+  "type": "plan",
+  "agent": "scalper",
+  "session": "Evening check-in",
+  "for_day": "2026-12-28",
+  "decision": "revise",
+  "why": "The fresh scan shows Technology, Communication Services, and Consumer Discretionary still carrying the high-volatility and headline risk that has cost the most, while Health Care is 4 for 4 and XLV had a 0.96% move in the right direction on 12/24. The old plan's max_dollars of $0.22 reflects only today's settled cash, not the roughly $999 settling for tomorrow, so the sizing needs to be fixed.",
+  "summary": "Trade only Health Care (XLV) and, at lower conviction, Industrials (IWM), using shallow-pullback VWAP reclaims on at least 1.5x relative volume with a 0.4% target, 0.3% stop, and 45-minute limit. Size each entry at one slice (about $250) from tomorrow's settled cash. Stay out of Technology, Consumer Discretionary, and Communication Services, and flat by the close.",
+  "watchlist": [
+   {
+    "symbol": "XLV",
+    "setup": "Shallow pullback to VWAP then reclaim in Health Care, the sector with the best recent record",
+    "trigger": "Price pulls back shallowly and reclaims VWAP on at least 1.5x relative volume, with no broad risk-off selloff in the first 30 minutes and no entry after 11:00 ET",
+    "instrument": "stock",
+    "conviction": 3
+   },
+   {
+    "symbol": "IWM",
+    "setup": "Opening-range breakout or VWAP reclaim in Industrials-linked small caps, sized down because the sector edge is marginal (46% win rate)",
+    "trigger": "Price holds above VWAP after a shallow pullback on at least 1.5x relative volume, with SPY above its early-session low and crash_radar still under 40",
+    "instrument": "stock",
+    "conviction": 2
+   }
+  ]
  }
 ]
