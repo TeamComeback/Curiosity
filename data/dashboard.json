@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:38-05:00",
+ "updated": "2026-12-28T09:35-05:00",
  "race": {
   "status": "running",
   "goal": null,
@@ -11,10 +11,10 @@
   "rebuilt": "2026-12-28"
  },
  "regime": {
-  "spy_trend": "up",
-  "spy_vs_sma200_pct": 0.4,
-  "spy_roc20_pct": 2.2,
-  "crash_radar": 19
+  "spy_trend": "down",
+  "spy_vs_sma200_pct": -0.1,
+  "spy_roc20_pct": 3.3,
+  "crash_radar": 30
  },
  "start_balance": 1000.0,
  "brain": "AI (claude-haiku-5-5)",
@@ -31,7 +31,8 @@
   "reentry_cooldown_days": 0,
   "malfunction_guard_trades_per_day": 30,
   "min_stock_trade": 2.0,
-  "slippage_half_spread": true
+  "slippage_half_spread": true,
+  "max_option_spread_pct": 0.15
  },
  "agents": [
   {
@@ -41,13 +42,16 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Exhibition since Nov 24: 16% win rate over 25 closed trades. Rejoins the race once its closed-trade win rate tops 30%.",
-   "equity": 523.81,
+   "equity": 522.85,
    "cash": 359.06,
    "available": 359.06,
    "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 0.52,
+   "vs_spy_pts": -42.97,
+   "core": null,
+   "paused": false,
    "open": 3,
    "closed": 34,
    "win_rate": 14.7,
@@ -68,22 +72,19 @@
    "risk_adj": -0.78,
    "notes": [
     {
+     "date": "2026-12-28",
+     "note": "No candidates at 09:35 and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
+    },
+    {
      "date": "2026-12-24",
      "note": "No candidates and no 3x-volume breakout in an established uptrend; holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
     },
     {
      "date": "2026-12-24",
      "note": "No candidates and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
-    },
-    {
-     "date": "2026-12-24",
-     "note": "No candidates and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
     }
    ],
-   "thesis_review": null,
-   "paused": false,
-   "vs_spy_pts": -43.32,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "meanrev",
@@ -99,6 +100,9 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.98,
+   "vs_spy_pts": 2.87,
+   "core": null,
+   "paused": false,
    "open": 0,
    "closed": 43,
    "win_rate": 53.5,
@@ -119,22 +123,19 @@
    "risk_adj": -0.3,
    "notes": [
     {
+     "date": "2026-12-25",
+     "note": "[weekly] Staying flat was the system working as designed, not a failure. Don't loosen rsi_entry or widen stops just to force activity after an idle week. Wait for at least 20-30 closed trades before retuning. The negative expectancy on 10 trades is a warning to watch, especially confidence-3 setups averaging"
+    },
+    {
      "date": "2026-12-24",
      "note": "Pass on INDA: reward-to-risk is about 0.64:1 (0.47 reward vs 0.73 risk), below the 0.8:1 floor, and Broad market/other is an avoided sector. ICE, CME and HAS have no live triggers, so stay flat with $981.28 settled cash."
     },
     {
      "date": "2026-12-24",
      "note": "Pass on INDA: reward-to-risk is about 0.65:1 (0.475 reward vs 0.735 risk), under the 0.8:1 floor, and Broad market/other is an avoided sector. ICE, CME and HAS have no live triggers, and the holiday half-session is thin. Stay flat with $981.28 settled cash."
-    },
-    {
-     "date": "2026-12-24",
-     "note": "Stay flat with $981.28 settled cash. INDA is 0.63:1 reward-to-risk (under the 0.8:1 floor) and Broad market is an avoided sector. Re-check ICE, CME and HAS at live prices only when their triggers fire with SPY above its 200-day."
     }
    ],
-   "thesis_review": null,
-   "paused": false,
-   "vs_spy_pts": 2.43,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "volsell",
@@ -150,6 +151,9 @@
    "status": "active",
    "status_reason": "",
    "multiple": 0.87,
+   "vs_spy_pts": -8.66,
+   "core": null,
+   "paused": true,
    "open": 0,
    "closed": 8,
    "win_rate": 12.5,
@@ -182,10 +186,7 @@
      "note": "Stay at one contract per spread while the crash radar is in the warning zone, and keep the 0.15 credit floor for fills."
     }
    ],
-   "thesis_review": null,
-   "paused": true,
-   "vs_spy_pts": -9.1,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "baseline",
@@ -194,24 +195,24 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 957.02,
+   "equity": 952.58,
    "cash": 5.02,
    "available": 5.02,
    "settling": 0,
    "status": "active",
    "status_reason": "",
-   "multiple": 0.96,
+   "multiple": 0.95,
+   "vs_spy_pts": 0.0,
+   "core": null,
+   "paused": false,
    "open": 3,
    "closed": 0,
    "win_rate": null,
    "max_dd_pct": 11.0,
    "win_loss": null,
-   "risk_adj": -0.39,
+   "risk_adj": -0.43,
    "notes": [],
-   "thesis_review": null,
-   "paused": false,
-   "vs_spy_pts": 0.0,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "monkey",
@@ -220,36 +221,36 @@
    "exhibition": false,
    "reached_goal": null,
    "paused_reason": null,
-   "equity": 847.83,
-   "cash": 443.18,
-   "available": 443.18,
-   "settling": 0,
+   "equity": 849.17,
+   "cash": 518.71,
+   "available": 320.93,
+   "settling": 197.78,
    "status": "active",
    "status_reason": "",
    "multiple": 0.85,
+   "vs_spy_pts": -10.34,
+   "core": null,
+   "paused": false,
    "open": 2,
-   "closed": 20,
-   "win_rate": 55.0,
+   "closed": 21,
+   "win_rate": 57.1,
    "max_dd_pct": 19.3,
    "win_loss": {
     "win": {
-     "n": 11,
-     "usd": 6.39,
-     "pct": 2.9
+     "n": 12,
+     "usd": 6.15,
+     "pct": 2.8
     },
     "loss": {
      "n": 9,
      "usd": -25.18,
      "pct": -7.9
     },
-    "ratio": 0.25
+    "ratio": 0.24
    },
-   "risk_adj": -0.79,
+   "risk_adj": -0.78,
    "notes": [],
-   "thesis_review": null,
-   "paused": false,
-   "vs_spy_pts": -10.92,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "blackswan",
@@ -258,13 +259,16 @@
    "exhibition": true,
    "reached_goal": null,
    "paused_reason": "Out since Nov 9: one oversized put spread took it below zero. The sizing bug is fixed.",
-   "equity": -315.26,
+   "equity": -411.26,
    "cash": -411.26,
    "available": -411.26,
    "settling": 0,
    "status": "eliminated",
    "status_reason": "equity $-202.19 fell below $10",
-   "multiple": -0.32,
+   "multiple": -0.41,
+   "vs_spy_pts": -136.38,
+   "core": null,
+   "paused": true,
    "open": 1,
    "closed": 6,
    "win_rate": 16.7,
@@ -282,7 +286,7 @@
     },
     "ratio": 0.01
    },
-   "risk_adj": -0.93,
+   "risk_adj": -1.0,
    "notes": [
     {
      "date": "2026-11-09",
@@ -297,10 +301,7 @@
      "note": "Passing again: the ~$28 per-trade cap is below the cost of any bear put spread or TLT share. Hold ASTS, APLD, PSQ and AGCO to their stops and expiries, and verify AGCO's zero mark against a live quote. Next time, scan for one-contract spreads that fit the cap before building a thesis around them."
     }
    ],
-   "thesis_review": null,
-   "paused": true,
-   "vs_spy_pts": -127.23,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "scalper",
@@ -311,11 +312,14 @@
    "paused_reason": null,
    "equity": 999.45,
    "cash": 999.45,
-   "available": 0.22,
-   "settling": 999.23,
+   "available": 999.45,
+   "settling": 0,
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
+   "vs_spy_pts": 4.69,
+   "core": null,
+   "paused": false,
    "open": 0,
    "closed": 128,
    "win_rate": 46.1,
@@ -336,22 +340,19 @@
    "risk_adj": -0.01,
    "notes": [
     {
+     "date": "2026-12-25",
+     "note": "[weekly] [weekly] No retune at 26 closed trades (win rate 50%, avg win 0.46 vs avg loss -0.42, week -$1.98). Most exits are time limits near 0%, and stops slip about 0.05% past the 0.3% setting. Losses come mostly from a few stop-outs (MU -1.00, AMD -0.49 and -0.69), not from frequent small losses. Wait for "
+    },
+    {
      "date": "2026-12-18",
      "note": "[weekly] [weekly] No retune at 18 closed trades (4 this week, all wins, +$1.93). The one real target hit was ANT, which had a tighter 0.5% target, and the three time-limit exits made only 0.05-0.19%, so the 0.4% target and 45 min hold look roughly balanced. Avg loss (-0.83) still exceeds avg win (0.67) becau"
     },
     {
      "date": "2026-12-11",
      "note": "[weekly] [weekly] No retune at 15 closed trades. Stop slippage persists (-0.31% to -0.46% vs a 0.3% setting), and the two weakest entries were near VWAP (+0.03% and +0.06%) and both lost. Rel volume of 1.9x or more showed 3 wins in 4 trades, but that is too small a sample to act on. If this holds at about 40"
-    },
-    {
-     "date": "2026-12-04",
-     "note": "[weekly] Sample is only 14 closed trades and the edge is unproven, so don't over-tune. Stop slippage is getting worse (-0.46% to -0.54% vs 0.3% setting) and is making the average loss larger than the average win. If it persists, consider whether a wider stop with smaller size would help, or whether stops are"
     }
    ],
-   "thesis_review": null,
-   "paused": false,
-   "vs_spy_pts": 4.24,
-   "core": null
+   "thesis_review": null
   },
   {
    "id": "hyper",
@@ -367,6 +368,9 @@
    "status": "active",
    "status_reason": "",
    "multiple": 1.0,
+   "vs_spy_pts": 4.71,
+   "core": null,
+   "paused": true,
    "open": 0,
    "closed": 90,
    "win_rate": 43.3,
@@ -386,10 +390,7 @@
    },
    "risk_adj": -0.01,
    "notes": [],
-   "thesis_review": null,
-   "paused": true,
-   "vs_spy_pts": 4.27,
-   "core": null
+   "thesis_review": null
   }
  ],
  "equity_curve": [
@@ -1063,6 +1064,19 @@
     "scalper": 999.45,
     "hyper": 999.71
    }
+  },
+  {
+   "date": "2026-12-28",
+   "agents": {
+    "trend": 522.85,
+    "meanrev": 981.28,
+    "volsell": 866.0,
+    "baseline": 952.58,
+    "monkey": 849.17,
+    "blackswan": -411.26,
+    "scalper": 999.45,
+    "hyper": 999.71
+   }
   }
  ],
  "positions": [
@@ -1076,7 +1090,7 @@
    "opt_type": null,
    "qty": 0.2569,
    "entry": 194.932,
-   "last": 202.35,
+   "last": 200.61,
    "mark": null,
    "stop": 175.34,
    "expiry": null,
@@ -1098,7 +1112,7 @@
    "opt_type": null,
    "qty": 0.1254,
    "entry": 477.71,
-   "last": 451.93,
+   "last": 451.37,
    "mark": null,
    "stop": 432.95,
    "expiry": null,
@@ -1120,7 +1134,7 @@
    "opt_type": null,
    "qty": 0.7209,
    "entry": 77.498,
-   "last": 77.81,
+   "last": 77.2,
    "mark": null,
    "stop": 69.89,
    "expiry": null,
@@ -1142,7 +1156,7 @@
    "opt_type": null,
    "qty": 0.1271,
    "entry": 778.436,
-   "last": 739.88,
+   "last": 736.425,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1164,7 +1178,7 @@
    "opt_type": null,
    "qty": 0.5132,
    "entry": 773.586,
-   "last": 739.88,
+   "last": 736.425,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1186,7 +1200,7 @@
    "opt_type": null,
    "qty": 0.6464,
    "entry": 772.036,
-   "last": 739.88,
+   "last": 736.425,
    "mark": null,
    "stop": 0,
    "expiry": null,
@@ -1194,28 +1208,6 @@
    "thesis": "Benchmark: buy and hold SPY",
    "confidence": 3,
    "cost": 499.04,
-   "realized": null,
-   "play": null,
-   "width": null
-  },
-  {
-   "agent": "monkey",
-   "position_id": "pos-859c201525",
-   "kind": "stock",
-   "symbol": "PGR",
-   "underlying": null,
-   "structure": null,
-   "opt_type": null,
-   "qty": 0.8571,
-   "entry": 226.696,
-   "last": 229.68,
-   "mark": null,
-   "stop": 218.15,
-   "expiry": null,
-   "opened": "2026-12-22T09:36:43-05:00",
-   "thesis": "Dart landed on PGR",
-   "confidence": 0,
-   "cost": 194.3,
    "realized": null,
    "play": null,
    "width": null
@@ -1230,7 +1222,7 @@
    "opt_type": null,
    "qty": 3.1011,
    "entry": 66.496449,
-   "last": 67.005,
+   "last": 67.15,
    "mark": null,
    "stop": 64.11,
    "expiry": null,
@@ -1238,6 +1230,28 @@
    "thesis": "Dart landed on D",
    "confidence": 0,
    "cost": 206.21,
+   "realized": null,
+   "play": null,
+   "width": null
+  },
+  {
+   "agent": "monkey",
+   "position_id": "pos-ce74075dfc",
+   "kind": "stock",
+   "symbol": "XBI",
+   "underlying": null,
+   "structure": null,
+   "opt_type": null,
+   "qty": 0.7813,
+   "entry": 156.47,
+   "last": 156.43,
+   "mark": null,
+   "stop": 149.62,
+   "expiry": null,
+   "opened": "2026-12-28T09:35:17-05:00",
+   "thesis": "Dart landed on XBI",
+   "confidence": 0,
+   "cost": 122.25,
    "realized": null,
    "play": null,
    "width": null
@@ -1253,7 +1267,7 @@
    "qty": 2,
    "entry": 4.15,
    "last": null,
-   "mark": 0.48,
+   "mark": 0,
    "stop": 175.6,
    "expiry": "2027-01-15",
    "opened": "2026-11-09T09:38:36-05:00",
@@ -1266,6 +1280,47 @@
   }
  ],
  "journal": [
+  {
+   "time": "2026-12-28T09:35:21-05:00",
+   "type": "playbook",
+   "agent": "scalper",
+   "symbol": "XLV, IWM",
+   "note": "defensive: SPY is slightly down with calm crash radar (30), and both candidates are near VWAP with weak 1-minute trends, so only VWAP reclaims at half size make sense. I'm keeping the overnight plan's $250-per-name cap and sizing down on IWM because its Industrials link and 46% sector edge are weakly supported"
+  },
+  {
+   "time": "2026-12-28T09:35:17-05:00",
+   "type": "open",
+   "agent": "monkey",
+   "symbol": "XBI",
+   "instrument": "stock",
+   "qty": 0.7813,
+   "price": 156.47,
+   "cost": 122.25,
+   "stop": 149.62,
+   "thesis": "Dart landed on XBI",
+   "confidence": 0
+  },
+  {
+   "time": "2026-12-28T09:35:14-05:00",
+   "type": "exit_unfilled",
+   "agent": "blackswan",
+   "symbol": "ALNY",
+   "note": "spread stop (-100%); no bid right now (mark 0.00, natural -1.55)"
+  },
+  {
+   "time": "2026-12-28T09:35:14-05:00",
+   "type": "close",
+   "agent": "monkey",
+   "symbol": "PGR",
+   "qty": 0.8571,
+   "entry": 226.696,
+   "exit": 230.758,
+   "pnl": 3.48,
+   "note": "random holding period over (6 days)",
+   "opened": "2026-12-22T09:36:43-05:00",
+   "confidence": 0,
+   "thesis": "Dart landed on PGR"
+  },
   {
    "time": "2026-12-28T07:40:29-05:00",
    "type": "plan",
@@ -1707,47 +1762,6 @@
    "agent": "blackswan",
    "symbol": "ALNY",
    "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.68)"
-  },
-  {
-   "time": "2026-12-23T12:09:41-05:00",
-   "type": "open",
-   "agent": "scalper",
-   "symbol": "AVGO",
-   "instrument": "stock",
-   "qty": 0.3163,
-   "price": 395.718,
-   "cost": 125.17,
-   "stop": 394.33,
-   "thesis": "VWAP pullback bounce on AVGO: 1.9x volume, +0.26% vs VWAP; target +0.5%, stop -0.35%",
-   "confidence": 3
-  },
-  {
-   "time": "2026-12-23T12:05:27-05:00",
-   "type": "exit_unfilled",
-   "agent": "blackswan",
-   "symbol": "ALNY",
-   "note": "spread stop (-100%) (tried 0.01; mark 0.00, natural -1.68)"
-  },
-  {
-   "time": "2026-12-23T11:59:52-05:00",
-   "type": "close",
-   "agent": "scalper",
-   "symbol": "TSM",
-   "qty": 0.3633,
-   "entry": 344.64,
-   "exit": 344.418,
-   "pnl": -0.08,
-   "note": "time limit, 46 min (-0.05%)",
-   "opened": "2026-12-23T11:13:43-05:00",
-   "confidence": 3,
-   "thesis": "VWAP pullback bounce on TSM: 2.03x volume, +0.21% vs VWAP; target +0.4%, stop -0.3%"
-  },
-  {
-   "time": "2026-12-23T11:43:44-05:00",
-   "type": "skip",
-   "agent": "scalper",
-   "symbol": "AVGO",
-   "note": "VWAP pullback bounce skipped: 0.8x volume < 1.5x"
   }
  ],
  "reviews": [
@@ -3357,40 +3371,40 @@
  ],
  "radar": {
   "now": {
-   "score": 19,
+   "score": 30,
    "tier": "calm",
-   "market_score": 21,
+   "market_score": 36,
    "economy_score": 12,
    "parts": {
-    "trend": 0,
-    "drawdown": 36,
+    "trend": 75,
+    "drawdown": 39,
     "volatility": 39,
-    "breadth": 43,
-    "credit": 8,
+    "breadth": 45,
+    "credit": 0,
     "safety": 0,
     "economy": 12
    },
    "facts": {
-    "spy_vs_sma50_pct": 0.1,
-    "spy_vs_sma200_pct": 0.4,
-    "spy_off_high_pct": 5.3,
-    "spy_iv_pct": 13.0,
+    "spy_vs_sma50_pct": -0.3,
+    "spy_vs_sma200_pct": -0.1,
+    "spy_off_high_pct": 5.8,
+    "spy_iv_pct": 12.8,
     "spy_realized_vol_pct": 21.0,
-    "pct_above_50d": 47.7,
-    "breadth_sample": 514,
-    "junk_vs_treasuries_20d_pct": 0.68,
-    "havens_vs_spy_20d_pct": -2.3
+    "pct_above_50d": 46.9,
+    "breadth_sample": 512,
+    "junk_vs_treasuries_20d_pct": 1.31,
+    "havens_vs_spy_20d_pct": -4.0
    },
    "economy": {
     "status": "on",
-    "as_of": "2026-12-24",
-    "yield_curve_10y_2y": 0.17,
+    "as_of": "2026-12-28",
+    "yield_curve_10y_2y": 0.19,
     "jobless_claims_4wk": 184500,
     "claims_vs_1yr_low_pct": 0.0,
-    "junk_bond_spread_pct": 3.58,
+    "junk_bond_spread_pct": 3.55,
     "sahm_indicator": -0.03
    },
-   "at": "2026-12-24T12:37-05:00"
+   "at": "2026-12-28T09:35-05:00"
   },
   "history": [
    {
@@ -3652,6 +3666,11 @@
     "date": "2026-12-24",
     "score": 19,
     "tier": "calm"
+   },
+   {
+    "date": "2026-12-28",
+    "score": 30,
+    "tier": "calm"
    }
   ],
   "labels": {
@@ -3665,24 +3684,24 @@
   }
  },
  "compliance_today": {
-  "approved": 4,
+  "approved": 1,
   "denied": 0,
   "last_denied": null
  },
  "playbooks": {
   "scalper": {
-   "date": "2026-12-24",
-   "made_at": "2026-12-24T12:38-05:00",
+   "date": "2026-12-28",
+   "made_at": "2026-12-28T09:35-05:00",
    "watch": [
-    "SPY",
-    "QQQ"
+    "XLV",
+    "IWM"
    ],
-   "aggression": "stand_down",
-   "why": "It's 12:38 on a half day, past the 11:00 entry cutoff, with all four slices used and only $0.22 settled cash, so no new trades are possible this session. I'm holding SPY and QQQ on the watch list, and the other parameters stay as they are for tomorrow's playbook.",
+   "aggression": "defensive",
+   "why": "SPY is slightly down with calm crash radar (30), and both candidates are near VWAP with weak 1-minute trends, so only VWAP reclaims at half size make sense. I'm keeping the overnight plan's $250-per-name cap and sizing down on IWM because its Industrials link and 46% sector edge are weakly supported",
    "slices": 4,
-   "target_pct": 0.5,
+   "target_pct": 0.4,
    "stop_pct": 0.3,
-   "max_hold_min": 30
+   "max_hold_min": 45
   },
   "hyper": {
    "date": "2026-10-29",
@@ -3938,11 +3957,11 @@
     "avg_pnl": -1.06
    },
    "Consumer Staples": {
-    "trades": 1,
-    "wins": 0,
-    "pnl": -15.11,
-    "win_rate_pct": 0,
-    "avg_pnl": -15.11
+    "trades": 2,
+    "wins": 1,
+    "pnl": -11.63,
+    "win_rate_pct": 50,
+    "avg_pnl": -5.82
    },
    "Technology": {
     "trades": 14,
@@ -4110,7 +4129,5 @@
   "built": "2026-12-22T07:40-05:00",
   "pool_size": 7429,
   "core_size": 501
- },
- "recap_updated": "2026-12-24T16:40-05:00",
- "plans_updated": "2026-12-28T07:40-05:00"
+ }
 }

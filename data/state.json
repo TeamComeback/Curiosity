@@ -2,16 +2,16 @@
  "created": "2026-10-13T15:49:33-04:00",
  "race": {
   "status": "running",
-  "goal": 10000.0,
+  "goal": null,
   "winner": null,
   "finished_at": null,
   "final_standings": null,
   "start_balance": 1000.0
  },
  "entries": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "counts": {
-   "scalper": 4
+   "monkey": 1
   }
  },
  "agents": {
@@ -38,7 +38,7 @@
       "pct_vs_sma200": 40.0
      },
      "sector": "Technology",
-     "last": 202.35,
+     "last": 200.61,
      "high_water": 203.815
     },
     "pos-7032ccee16": {
@@ -60,7 +60,7 @@
       "pct_vs_sma200": 26.7
      },
      "sector": "Technology",
-     "last": 451.93,
+     "last": 451.37,
      "high_water": 473.18
     },
     "pos-8202b91f08": {
@@ -82,7 +82,7 @@
       "pct_vs_sma200": 54.0
      },
      "sector": "Communication Services",
-     "last": 77.81,
+     "last": 77.2,
      "high_water": 79.23
     }
    },
@@ -94,10 +94,6 @@
    "peak": 1340.54,
    "max_dd": 0.6114,
    "notes": [
-    {
-     "date": "2026-12-21",
-     "note": "No candidates and SPY is in a downtrend with crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops and waiting for a 3x-volume breakout in an established uptrend."
-    },
     {
      "date": "2026-12-21",
      "note": "No candidates and SPY is in a downtrend with crash radar at 43. Holding FTNT, FFIV, RBLX, and the NKE put to their existing stops. Stay selective and wait for a 3x-volume breakout in an established uptrend."
@@ -253,6 +249,10 @@
     {
      "date": "2026-12-24",
      "note": "No candidates and no 3x-volume breakout in an established uptrend; holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
+    },
+    {
+     "date": "2026-12-28",
+     "note": "No candidates at 09:35 and no 3x-volume breakout in an established uptrend. Holding FTNT, FFIV, and RBLX to their existing stops and keeping settled cash ready."
     }
    ],
    "last_exits": {
@@ -2945,7 +2945,7 @@
      "thesis": "Benchmark: buy and hold SPY",
      "confidence": 3,
      "signals": {},
-     "last": 739.88
+     "last": 736.425
     },
     "pos-aa166577d2": {
      "kind": "stock",
@@ -2961,7 +2961,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 739.88
+     "last": 736.425
     },
     "pos-d99c404220": {
      "kind": "stock",
@@ -2977,7 +2977,7 @@
      "confidence": 3,
      "signals": {},
      "sector": "Technology",
-     "last": 739.88
+     "last": 736.425
     }
    },
    "status": "active",
@@ -2992,26 +2992,9 @@
    "unsettled": []
   },
   "monkey": {
-   "cash": 443.18,
+   "cash": 518.71,
    "reserved": 0.0,
    "positions": {
-    "pos-859c201525": {
-     "kind": "stock",
-     "symbol": "PGR",
-     "qty": 0.8571,
-     "entry": 226.696,
-     "cost": 194.3,
-     "hold_days": 3,
-     "direction": "long",
-     "stop": 218.15,
-     "atr": 4.525,
-     "opened": "2026-12-22T09:36:43-05:00",
-     "thesis": "Dart landed on PGR",
-     "confidence": 0,
-     "signals": {},
-     "sector": "Consumer Staples",
-     "last": 229.68
-    },
     "pos-256f269f4e": {
      "kind": "stock",
      "symbol": "D",
@@ -3027,14 +3010,31 @@
      "confidence": 0,
      "signals": {},
      "sector": "Utilities",
-     "last": 67.005
+     "last": 67.15
+    },
+    "pos-ce74075dfc": {
+     "kind": "stock",
+     "symbol": "XBI",
+     "qty": 0.7813,
+     "entry": 156.47,
+     "cost": 122.25,
+     "hold_days": 7,
+     "direction": "long",
+     "stop": 149.62,
+     "atr": 3.406,
+     "opened": "2026-12-28T09:35:17-05:00",
+     "thesis": "Dart landed on XBI",
+     "confidence": 0,
+     "signals": {},
+     "sector": "Health Care",
+     "last": 156.43
     }
    },
    "status": "active",
    "status_reason": "",
    "status_at": null,
-   "closed": 20,
-   "wins": 11,
+   "closed": 21,
+   "wins": 12,
    "peak": 1000.67,
    "max_dd": 0.1933,
    "notes": [],
@@ -3056,10 +3056,17 @@
     "OKTA": "2026-12-18",
     "MMM": "2026-12-21",
     "DRAM": "2026-12-22",
-    "PFF": "2026-12-22"
+    "PFF": "2026-12-22",
+    "PGR": "2026-12-28"
    },
    "joined": "2026-10-13T19:21:59-04:00",
-   "unsettled": []
+   "unsettled": [
+    {
+     "amount": 197.78,
+     "settles": "2026-12-29",
+     "note": "sold PGR"
+    }
+   ]
   },
   "blackswan": {
    "cash": -411.26,
@@ -3087,7 +3094,7 @@
      "structure": "bear put spread",
      "expiry": "2027-01-15",
      "entry": 4.15,
-     "mark": 0.48,
+     "mark": 0,
      "width": 5.0,
      "long_strike": 120.0,
      "short_strike": 115.0,
@@ -3107,8 +3114,9 @@
       "downtrend": true
      },
      "sector": "Broad market / other",
-     "exit_half_spread": 2.915,
-     "peak_mark": 1.09
+     "exit_half_spread": 1.5,
+     "peak_mark": 1.09,
+     "stuck_logged": "2026-12-28"
     }
    },
    "status": "eliminated",
@@ -3696,18 +3704,18 @@
    "joined": "2026-10-14T12:09:57-04:00",
    "unsettled": [],
    "playbook": {
-    "date": "2026-12-24",
-    "made_at": "2026-12-24T12:38-05:00",
+    "date": "2026-12-28",
+    "made_at": "2026-12-28T09:35-05:00",
     "watch": [
-     "SPY",
-     "QQQ"
+     "XLV",
+     "IWM"
     ],
-    "aggression": "stand_down",
-    "why": "It's 12:38 on a half day, past the 11:00 entry cutoff, with all four slices used and only $0.22 settled cash, so no new trades are possible this session. I'm holding SPY and QQQ on the watch list, and the other parameters stay as they are for tomorrow's playbook.",
+    "aggression": "defensive",
+    "why": "SPY is slightly down with calm crash radar (30), and both candidates are near VWAP with weak 1-minute trends, so only VWAP reclaims at half size make sense. I'm keeping the overnight plan's $250-per-name cap and sizing down on IWM because its Industrials link and 46% sector edge are weakly supported",
     "slices": 4,
-    "target_pct": 0.5,
+    "target_pct": 0.4,
     "stop_pct": 0.3,
-    "max_hold_min": 30
+    "max_hold_min": 45
    },
    "scalp_day": {
     "date": "2026-12-24",
