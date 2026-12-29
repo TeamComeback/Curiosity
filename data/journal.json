@@ -1,18 +1,5 @@
 [
  {
-  "time": "2026-12-03T13:38:21-05:00",
-  "type": "unfilled",
-  "agent": "trend",
-  "symbol": "KRE270115P00058000"
- },
- {
-  "time": "2026-12-03T13:38:30-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "SPY, QQQ, NVDA, MU, AMD",
-  "note": "defensive: Crash radar is calm at 31 and SPY is above VWAP, but most 1-minute trends have rolled over since the morning, so I'm dropping to defensive with VWAP bounces at half size. I'm keeping the 0.4%/0.3% bracket since both of today's bounces hit target, and I'm leaving out PG and GE because the live feed h"
- },
- {
   "time": "2026-12-03T14:06:29-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6127,5 +6114,17 @@
   "agent": "scalper",
   "note": "After-close review: revise. The last-day picks went the wrong way (XLV -0.08%, IWM -0.30%), and IWM's 1.47% ATR makes a 0.3% stop mostly noise. Health Care's 4-for-4 record is still too small to justify more than one cautious slice.",
   "symbol": "XLV"
+ },
+ {
+  "time": "2026-12-28T20:10:10-05:00",
+  "type": "plan_error",
+  "agent": "meanrev",
+  "note": "Evening check-in failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
+ },
+ {
+  "time": "2026-12-28T20:10:12-05:00",
+  "type": "plan_error",
+  "agent": "scalper",
+  "note": "Evening check-in failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
  }
 ]
