@@ -1,26 +1,5 @@
 [
  {
-  "time": "2026-12-04T10:38:02-05:00",
-  "type": "rule_block",
-  "agent": "trend",
-  "symbol": "ORCL",
-  "note": "no put affordable within $56.90"
- },
- {
-  "time": "2026-12-04T10:38:11-05:00",
-  "type": "playbook",
-  "agent": "scalper",
-  "symbol": "RSP, XLP, MU, SNDK, SOXX",
-  "note": "defensive: SPY is down and below its 200-day average, and most names are under VWAP on down 1-minute trends, so I'm keeping only half-size VWAP bounces. RSP and XLP are above VWAP and their opening range, and MU and SNDK are in 1-minute uptrends near VWAP, so those are the only pullback candidates; GE and PG a"
- },
- {
-  "time": "2026-12-04T10:42:14-05:00",
-  "type": "skip",
-  "agent": "scalper",
-  "symbol": "RSP",
-  "note": "VWAP pullback bounce skipped: 1.18x volume < 1.5x"
- },
- {
   "time": "2026-12-04T10:44:15-05:00",
   "type": "open",
   "agent": "scalper",
@@ -6109,5 +6088,22 @@
   "opened": "2026-12-31T10:03:29-05:00",
   "confidence": 3,
   "thesis": "VWAP pullback bounce on SPY: 1.67x volume, +0.10% vs VWAP; target +0.4%, stop -0.3%"
+ },
+ {
+  "time": "2026-12-31T16:40:04-05:00",
+  "type": "recap",
+  "note": "2 trades opened and 1 closed (0 winners), realized -$0.84. Best day among the racers: Rapid Fire Trading (-5.15)."
+ },
+ {
+  "time": "2026-12-31T16:40:06-05:00",
+  "type": "plan_error",
+  "agent": "meanrev",
+  "note": "After-close review failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
+ },
+ {
+  "time": "2026-12-31T16:40:08-05:00",
+  "type": "plan_error",
+  "agent": "scalper",
+  "note": "After-close review failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
  }
 ]
