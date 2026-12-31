@@ -1,32 +1,5 @@
 [
  {
-  "time": "2026-12-04T10:44:15-05:00",
-  "type": "open",
-  "agent": "scalper",
-  "symbol": "MU",
-  "instrument": "stock",
-  "qty": 0.1738,
-  "price": 719.234,
-  "cost": 125.0,
-  "stop": 717.0,
-  "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%",
-  "confidence": 3
- },
- {
-  "time": "2026-12-04T10:46:16-05:00",
-  "type": "close",
-  "agent": "scalper",
-  "symbol": "MU",
-  "qty": 0.1738,
-  "entry": 719.234,
-  "exit": 715.266,
-  "pnl": -0.69,
-  "note": "stop (-0.46%)",
-  "opened": "2026-12-04T10:44:15-05:00",
-  "confidence": 3,
-  "thesis": "VWAP pullback bounce on MU: 1.66x volume, +0.47% vs VWAP; target +0.4%, stop -0.3%"
- },
- {
   "time": "2026-12-04T11:06:30-05:00",
   "type": "exit_unfilled",
   "agent": "blackswan",
@@ -6102,6 +6075,18 @@
  },
  {
   "time": "2026-12-31T16:40:08-05:00",
+  "type": "plan_error",
+  "agent": "scalper",
+  "note": "After-close review failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
+ },
+ {
+  "time": "2026-12-31T16:40:36-05:00",
+  "type": "plan_error",
+  "agent": "meanrev",
+  "note": "After-close review failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
+ },
+ {
+  "time": "2026-12-31T16:40:37-05:00",
   "type": "plan_error",
   "agent": "scalper",
   "note": "After-close review failed (HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages); kept the previous plan"
