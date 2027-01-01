@@ -2645,5 +2645,67 @@
     }
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "agents": {
+   "meanrev": {
+    "summary": "Review failed (HTTPError). Settings are locked until 73 closed trades (43 so far).",
+    "applied": [],
+    "stats": {
+     "equity_now": 966.36,
+     "spy_now": 935.51,
+     "equity_week_ago": 983.05,
+     "closed_trades": 43,
+     "closed_this_week": 0,
+     "week_pnl": 0,
+     "win_rate": 53.5,
+     "avg_win": 3.17,
+     "avg_loss": -4.58,
+     "max_drawdown_pct": 6.4,
+     "avg_pnl_by_confidence": {
+      "0": -6.1,
+      "2": -0.29,
+      "3": -0.33
+     },
+     "this_week_trades": []
+    }
+   },
+   "scalper": {
+    "summary": "Review failed (HTTPError). Settings are locked until 158 closed trades (130 so far).",
+    "applied": [],
+    "stats": {
+     "equity_now": 988.47,
+     "spy_now": 935.51,
+     "equity_week_ago": 1000.57,
+     "closed_trades": 130,
+     "closed_this_week": 2,
+     "week_pnl": -1.48,
+     "win_rate": 45.4,
+     "avg_win": 0.63,
+     "avg_loss": -0.55,
+     "max_drawdown_pct": 2.1,
+     "avg_pnl_by_confidence": {
+      "3": -0.02
+     },
+     "this_week_trades": [
+      {
+       "symbol": "QQQ",
+       "pnl": -0.64,
+       "note": "time limit, 46 min (-0.26%)",
+       "thesis": "VWAP pullback bounce on QQQ: 1.9x volume, +0.12% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      },
+      {
+       "symbol": "SPY",
+       "pnl": -0.84,
+       "note": "stop (-0.31%)",
+       "thesis": "VWAP pullback bounce on SPY: 1.67x volume, +0.10% vs VWAP; target +0.4%, stop -0.3%",
+       "confidence": 3
+      }
+     ]
+    }
+   }
+  }
  }
 ]
